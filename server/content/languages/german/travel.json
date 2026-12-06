@@ -7,7 +7,14 @@
     "correctAnswer": "Wo ist der Bahnhof?",
     "hints": [
       "'Der Bahnhof' = train station; 'wo ist' = where is."
-    ]
+    ],
+    "translation": "Where is the station?",
+    "wordGlossary": {
+      "wo": "where",
+      "ist": "is",
+      "der": "the",
+      "bahnhof": "station"
+    }
   },
   {
     "id": "de-tr-2",
@@ -21,7 +28,15 @@
     "acceptedAnswers": [
       "Wie viel kostet dieses Ticket?",
       "Wie viel kostet die Fahrkarte?"
-    ]
+    ],
+    "translation": "How much does the ticket cost?",
+    "wordGlossary": {
+      "wie": "how",
+      "viel": "much",
+      "kostet": "costs",
+      "das": "the",
+      "ticket": "ticket"
+    }
   },
   {
     "id": "de-tr-9",
@@ -31,7 +46,17 @@
     "correctAnswer": "Von welchem Gleis fährt der Zug ab?",
     "hints": [
       "'Gleis' = platform/track; 'abfahren' = to depart."
-    ]
+    ],
+    "translation": "Which track does the train leave from?",
+    "wordGlossary": {
+      "von": "from",
+      "welchem": "which",
+      "gleis": "track",
+      "fährt": "leaves",
+      "der": "the",
+      "zug": "train",
+      "ab": "leaves"
+    }
   },
   {
     "id": "de-tr-13",
@@ -42,7 +67,15 @@
     "hints": [
       "Use 'where is' for location questions."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Where is the nearest bus stop?",
+    "wordGlossary": {
+      "wo": "where",
+      "ist": "is",
+      "die": "the",
+      "nächste": "nearest",
+      "bushaltestelle": "bus stop"
+    }
   },
   {
     "id": "de-tr-14",
@@ -53,7 +86,14 @@
     "hints": [
       "Simple possession statement."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I have a suitcase.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "einen": "a",
+      "koffer": "suitcase"
+    }
   },
   {
     "id": "de-tr-15",
@@ -63,7 +103,18 @@
     "correctAnswer": "Ist das der richtige Bus für den Flughafen?",
     "hints": [
       "Yes/no questions start with the verb in German."
-    ]
+    ],
+    "translation": "Is this the right bus for the airport?",
+    "wordGlossary": {
+      "ist": "is",
+      "das": "this",
+      "der": "the",
+      "richtige": "correct",
+      "bus": "bus",
+      "für": "for",
+      "den": "the",
+      "flughafen": "airport"
+    }
   },
   {
     "id": "de-tr-16",
@@ -77,7 +128,12 @@
     "exerciseType": "flashcard",
     "acceptedAnswers": [
       "Flughafen"
-    ]
+    ],
+    "translation": "the airport",
+    "wordGlossary": {
+      "der": "the",
+      "flughafen": "airport"
+    }
   },
   {
     "id": "de-tr-17",
@@ -87,7 +143,15 @@
     "correctAnswer": "Ich brauche ein Taxi, bitte.",
     "hints": [
       "A polite way to ask for transport."
-    ]
+    ],
+    "translation": "I need a taxi, please.",
+    "wordGlossary": {
+      "ich": "I",
+      "brauche": "need",
+      "ein": "a",
+      "taxi": "taxi",
+      "bitte": "please"
+    }
   },
   {
     "id": "de-tr-18",
@@ -97,7 +161,16 @@
     "correctAnswer": "Wo kann ich ein Ticket kaufen?",
     "hints": [
       "Use 'where can I' for asking about possibilities."
-    ]
+    ],
+    "translation": "Where can I buy a ticket?",
+    "wordGlossary": {
+      "wo": "where",
+      "kann": "can",
+      "ich": "I",
+      "ein": "a",
+      "ticket": "ticket",
+      "kaufen": "buy"
+    }
   },
   {
     "id": "de-tr-19",
@@ -111,7 +184,14 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Ich habe mich verirrt."
-    ]
+    ],
+    "translation": "I am lost.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "mich": "myself",
+      "verlaufen": "lost"
+    }
   },
   {
     "level": "a1",
@@ -121,7 +201,16 @@
     "hints": [
       "Basic transport sentence."
     ],
-    "id": "de-tr-a1-40"
+    "id": "de-tr-a1-40",
+    "translation": "I need a ticket to the city center.",
+    "wordGlossary": {
+      "ich": "I",
+      "brauche": "need",
+      "ein": "a",
+      "ticket": "ticket",
+      "ins": "into the",
+      "stadtzentrum": "city center"
+    }
   },
   {
     "level": "a1",
@@ -132,7 +221,18 @@
       "Location phrase."
     ],
     "exerciseType": "flashcard",
-    "id": "de-tr-a1-42"
+    "id": "de-tr-a1-42",
+    "translation": "My hotel is near the museum.",
+    "wordGlossary": {
+      "mein": "my",
+      "hotel": "hotel",
+      "liegt": "lies",
+      "in": "near",
+      "der": "near",
+      "nähe": "near",
+      "des": "of the",
+      "museums": "museum"
+    }
   },
   {
     "id": "de-tr-3",
@@ -142,7 +242,17 @@
     "correctAnswer": "Ich brauche ein Zimmer für zwei Nächte.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "I need a room for two nights.",
+    "wordGlossary": {
+      "ich": "I",
+      "brauche": "need",
+      "ein": "a",
+      "zimmer": "room",
+      "für": "for",
+      "zwei": "two",
+      "nächte": "nights"
+    }
   },
   {
     "id": "de-tr-4",
@@ -152,7 +262,15 @@
     "correctAnswer": "Geht dieser Bus ins Stadtzentrum?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Does this bus go to the city center?",
+    "wordGlossary": {
+      "geht": "goes",
+      "dieser": "this",
+      "bus": "bus",
+      "ins": "into the",
+      "stadtzentrum": "city center"
+    }
   },
   {
     "id": "de-tr-10",
@@ -165,7 +283,16 @@
     ],
     "acceptedAnswers": [
       "Ich habe reserviert und möchte einchecken."
-    ]
+    ],
+    "translation": "I would like to check in, I have a reservation.",
+    "wordGlossary": {
+      "ich": "I",
+      "möchte": "would like",
+      "einchecken": "to check in",
+      "habe": "have",
+      "eine": "a",
+      "reservierung": "reservation"
+    }
   },
   {
     "id": "de-tr-20",
@@ -179,7 +306,15 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Ich möchte etwas Geld umtauschen."
-    ]
+    ],
+    "translation": "I would like to exchange some money.",
+    "wordGlossary": {
+      "ich": "I",
+      "möchte": "would like",
+      "etwas": "some",
+      "geld": "money",
+      "wechseln": "to exchange"
+    }
   },
   {
     "id": "de-tr-21",
@@ -189,7 +324,16 @@
     "correctAnswer": "Gibt es Führungen durch die Altstadt?",
     "hints": [
       "Use 'are there any' to ask about availability."
-    ]
+    ],
+    "translation": "Are there guided tours through the old town?",
+    "wordGlossary": {
+      "gibt": "there are",
+      "es": "there are",
+      "führungen": "guided tours",
+      "durch": "through",
+      "die": "the",
+      "altstadt": "old town"
+    }
   },
   {
     "id": "de-tr-22",
@@ -199,7 +343,19 @@
     "correctAnswer": "Mein Hotel liegt etwa zwanzig Minuten von hier entfernt.",
     "hints": [
       "Use 'about' to give an approximate time."
-    ]
+    ],
+    "translation": "My hotel is about twenty minutes away from here.",
+    "wordGlossary": {
+      "mein": "my",
+      "hotel": "hotel",
+      "liegt": "is located",
+      "etwa": "about",
+      "zwanzig": "twenty",
+      "minuten": "minutes",
+      "von": "from",
+      "hier": "here",
+      "entfernt": "away"
+    }
   },
   {
     "id": "de-tr-23",
@@ -209,7 +365,15 @@
     "correctAnswer": "Wie oft fährt der Flughafen-Shuttle?",
     "hints": [
       "Use 'how often' to ask about frequency."
-    ]
+    ],
+    "translation": "How often does the airport shuttle run?",
+    "wordGlossary": {
+      "wie": "how",
+      "oft": "often",
+      "fährt": "runs",
+      "der": "the",
+      "flughafen-shuttle": "airport shuttle"
+    }
   },
   {
     "id": "de-tr-24",
@@ -223,7 +387,16 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Ich möchte zwei Taschen aufgeben."
-    ]
+    ],
+    "translation": "I have two pieces of luggage to check in.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "zwei": "two",
+      "gepäckstücke": "pieces of luggage",
+      "zum": "to",
+      "aufgeben": "check"
+    }
   },
   {
     "id": "de-tr-25",
@@ -233,7 +406,15 @@
     "correctAnswer": "Kann ich einen Fensterplatz bekommen?",
     "hints": [
       "A simple 'can I' request."
-    ]
+    ],
+    "translation": "Can I get a window seat?",
+    "wordGlossary": {
+      "kann": "can",
+      "ich": "I",
+      "einen": "a",
+      "fensterplatz": "window seat",
+      "bekommen": "get"
+    }
   },
   {
     "id": "de-tr-26",
@@ -246,7 +427,16 @@
     ],
     "acceptedAnswers": [
       "Das Zimmer muss bis elf Uhr geräumt werden."
-    ]
+    ],
+    "translation": "Check-out is at eleven o'clock.",
+    "wordGlossary": {
+      "der": "the",
+      "check-out": "check-out",
+      "ist": "is",
+      "um": "at",
+      "elf": "eleven",
+      "uhr": "o'clock"
+    }
   },
   {
     "level": "a2",
@@ -256,7 +446,14 @@
     "hints": [
       "Hotel check-in phrase."
     ],
-    "id": "de-tr-a2-50"
+    "id": "de-tr-a2-50",
+    "translation": "I would like to check in, please.",
+    "wordGlossary": {
+      "ich": "I",
+      "möchte": "would like",
+      "einchecken": "to check in",
+      "bitte": "please"
+    }
   },
   {
     "level": "a2",
@@ -267,7 +464,15 @@
       "Travel time question."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-tr-a2-51"
+    "id": "de-tr-a2-51",
+    "translation": "How long does the bus ride take?",
+    "wordGlossary": {
+      "wie": "how",
+      "lange": "long",
+      "dauert": "takes",
+      "die": "the",
+      "busfahrt": "bus ride"
+    }
   },
   {
     "level": "a2",
@@ -285,7 +490,16 @@
       "Speisekarte",
       "Postkarte",
       "Landkarte"
-    ]
+    ],
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "heute": "today",
+      "morgen": "morning",
+      "meine": "my",
+      "bordkarte": "boarding pass",
+      "verloren": "lost"
+    }
   },
   {
     "id": "de-tr-5",
@@ -295,7 +509,17 @@
     "correctAnswer": "Mein Flug wurde wegen schlechten Wetters verzögert.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "My flight was delayed due to bad weather.",
+    "wordGlossary": {
+      "mein": "my",
+      "flug": "flight",
+      "wurde": "was",
+      "wegen": "due to",
+      "schlechten": "bad",
+      "wetters": "weather",
+      "verzögert": "delayed"
+    }
   },
   {
     "id": "de-tr-6",
@@ -305,7 +529,19 @@
     "correctAnswer": "Ich habe meinen Pass verloren und brauche sofort Hilfe.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "I have lost my passport and need help immediately.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "meinen": "my",
+      "pass": "passport",
+      "verloren": "lost",
+      "und": "and",
+      "brauche": "need",
+      "sofort": "immediately",
+      "hilfe": "help"
+    }
   },
   {
     "id": "de-tr-11",
@@ -315,7 +551,19 @@
     "correctAnswer": "Das Museum ist nur wenige Gehminuten vom Hotel entfernt.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "The museum is just a few minutes' walk from the hotel.",
+    "wordGlossary": {
+      "das": "the",
+      "museum": "museum",
+      "ist": "is",
+      "nur": "just",
+      "wenige": "few",
+      "gehminuten": "minutes of walking",
+      "vom": "from the",
+      "hotel": "hotel",
+      "entfernt": "away"
+    }
   },
   {
     "id": "de-tr-27",
@@ -325,7 +573,22 @@
     "correctAnswer": "Könnten Sie mir vielleicht ein gutes Restaurant hier in der Gegend empfehlen?",
     "hints": [
       "Use 'I was wondering if' for polite, indirect requests."
-    ]
+    ],
+    "translation": "Could you perhaps recommend a good restaurant here in the area?",
+    "wordGlossary": {
+      "könnten": "could",
+      "sie": "you",
+      "mir": "me",
+      "vielleicht": "perhaps",
+      "ein": "a",
+      "gutes": "good",
+      "restaurant": "restaurant",
+      "hier": "here",
+      "in": "in",
+      "der": "the",
+      "gegend": "area",
+      "empfehlen": "recommend"
+    }
   },
   {
     "id": "de-tr-28",
@@ -335,7 +598,21 @@
     "correctAnswer": "Gibt es einen Rabatt, wenn ich Hin- und Rückfahrt zusammen buche?",
     "hints": [
       "Conditional question using 'if'."
-    ]
+    ],
+    "translation": "Is there a discount if I book a round trip together?",
+    "wordGlossary": {
+      "gibt": "there is",
+      "es": "there is",
+      "einen": "a",
+      "rabatt": "discount",
+      "wenn": "if",
+      "ich": "I",
+      "hin": "round trip",
+      "und": "and",
+      "rückfahrt": "round trip",
+      "zusammen": "together",
+      "buche": "book"
+    }
   },
   {
     "id": "de-tr-29",
@@ -346,7 +623,19 @@
     "hints": [
       "Use 'about' for an approximation."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "The journey takes about three hours with one transfer.",
+    "wordGlossary": {
+      "die": "the",
+      "fahrt": "journey",
+      "dauert": "takes",
+      "etwa": "about",
+      "drei": "three",
+      "stunden": "hours",
+      "mit": "with",
+      "einmal": "once",
+      "umsteigen": "transfer"
+    }
   },
   {
     "id": "de-tr-30",
@@ -356,7 +645,17 @@
     "correctAnswer": "Wenn möglich, reise ich mit leichtem Gepäck.",
     "hints": [
       "'Travel light' is an idiom for packing minimally."
-    ]
+    ],
+    "translation": "If possible, I travel light.",
+    "wordGlossary": {
+      "wenn": "if",
+      "möglich": "possible",
+      "reise": "travel",
+      "ich": "I",
+      "mit": "with",
+      "leichtem": "light",
+      "gepäck": "luggage"
+    }
   },
   {
     "id": "de-tr-31",
@@ -366,7 +665,17 @@
     "correctAnswer": "Welche Dokumente benötige ich für den Grenzübergang?",
     "hints": [
       "Use 'what do I need' to ask about requirements."
-    ]
+    ],
+    "translation": "What documents do I need for the border crossing?",
+    "wordGlossary": {
+      "welche": "what",
+      "dokumente": "documents",
+      "benötige": "need",
+      "ich": "I",
+      "für": "for",
+      "den": "the",
+      "grenzübergang": "border crossing"
+    }
   },
   {
     "id": "de-tr-32",
@@ -376,7 +685,24 @@
     "correctAnswer": "Ich musste zu einem höheren Tarif umbuchen, nachdem mein ursprünglicher Flug gestrichen worden war.",
     "hints": [
       "Use 'had to' for past obligation."
-    ]
+    ],
+    "translation": "I had to rebook to a higher fare after my original flight was canceled.",
+    "wordGlossary": {
+      "ich": "I",
+      "musste": "had to",
+      "zu": "to",
+      "einem": "a",
+      "höheren": "higher",
+      "tarif": "fare",
+      "umbuchen": "rebook",
+      "nachdem": "after",
+      "mein": "my",
+      "ursprünglicher": "original",
+      "flug": "flight",
+      "gestrichen": "canceled",
+      "worden": "been",
+      "war": "was"
+    }
   },
   {
     "id": "de-tr-33",
@@ -387,7 +713,20 @@
     "hints": [
       "Stay calm and polite; offer evidence."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I have a confirmation email — could you please check once more?",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "eine": "a",
+      "bestätigungs-e-mail": "confirmation email",
+      "können": "can",
+      "sie": "you",
+      "bitte": "please",
+      "noch": "once again",
+      "einmal": "once again",
+      "überprüfen": "check"
+    }
   },
   {
     "level": "b1",
@@ -397,7 +736,18 @@
     "hints": [
       "Reason clause in travel context."
     ],
-    "id": "de-tr-b1-60"
+    "id": "de-tr-b1-60",
+    "translation": "We changed our route because of the weather.",
+    "wordGlossary": {
+      "wir": "we",
+      "haben": "have",
+      "unsere": "our",
+      "route": "route",
+      "wegen": "because of",
+      "des": "the",
+      "wetters": "weather",
+      "geändert": "changed"
+    }
   },
   {
     "level": "b1",
@@ -408,7 +758,18 @@
       "Recommendation question."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-tr-b1-61"
+    "id": "de-tr-b1-61",
+    "translation": "Which neighborhood is best for regional cuisine?",
+    "wordGlossary": {
+      "welches": "which",
+      "viertel": "neighborhood",
+      "ist": "is",
+      "am": "best",
+      "besten": "best",
+      "für": "for",
+      "regionale": "regional",
+      "küche": "cuisine"
+    }
   },
   {
     "level": "b1",
@@ -429,7 +790,16 @@
     ],
     "acceptedAnswers": [
       "selbstständiger"
-    ]
+    ],
+    "wordGlossary": {
+      "alleinreisen": "traveling alone",
+      "hat": "has",
+      "mir": "me",
+      "geholfen": "helped",
+      "unabhängiger": "more independent",
+      "zu": "to",
+      "werden": "become"
+    }
   },
   {
     "id": "de-tr-7",
@@ -439,7 +809,21 @@
     "correctAnswer": "Könnten Sie mir ein sicheres Viertel in der Nähe der Innenstadt empfehlen?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "Could you recommend a safe neighborhood near the city center?",
+    "wordGlossary": {
+      "könnten": "could",
+      "sie": "you",
+      "mir": "me",
+      "ein": "a",
+      "sicheres": "safe",
+      "viertel": "neighborhood",
+      "in": "near",
+      "der": "the",
+      "nähe": "near",
+      "innenstadt": "city center",
+      "empfehlen": "recommend"
+    }
   },
   {
     "id": "de-tr-8",
@@ -449,7 +833,21 @@
     "correctAnswer": "Ich würde eine ruhigere Route bevorzugen, auch wenn es länger dauert.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I would prefer a quieter route, even if it takes longer.",
+    "wordGlossary": {
+      "ich": "I",
+      "würde": "would",
+      "eine": "a",
+      "ruhigere": "quieter",
+      "route": "route",
+      "bevorzugen": "prefer",
+      "auch": "even",
+      "wenn": "if",
+      "es": "it",
+      "länger": "longer",
+      "dauert": "takes"
+    }
   },
   {
     "id": "de-tr-12",
@@ -459,7 +857,19 @@
     "correctAnswer": "Gibt es eine schnellere Verbindung, wenn ich einmal umsteige?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "Is there a faster connection if I make one transfer?",
+    "wordGlossary": {
+      "gibt": "there is",
+      "es": "there is",
+      "eine": "a",
+      "schnellere": "faster",
+      "verbindung": "connection",
+      "wenn": "if",
+      "ich": "I",
+      "einmal": "once",
+      "umsteige": "transfer"
+    }
   },
   {
     "id": "de-tr-34",
@@ -469,7 +879,23 @@
     "correctAnswer": "Trotz der Verspätungen habe ich meinen Anschluss mit ein paar Minuten Puffer erreicht.",
     "hints": [
       "'Despite' introduces a concession; 'with minutes to spare' is idiomatic."
-    ]
+    ],
+    "translation": "Despite the delays, I made my connection with a few minutes to spare.",
+    "wordGlossary": {
+      "trotz": "despite",
+      "der": "the",
+      "verspätungen": "delays",
+      "habe": "have",
+      "ich": "I",
+      "meinen": "my",
+      "anschluss": "connection",
+      "mit": "with",
+      "ein": "a",
+      "paar": "few",
+      "minuten": "minutes",
+      "puffer": "buffer",
+      "erreicht": "reached"
+    }
   },
   {
     "id": "de-tr-35",
@@ -479,7 +905,20 @@
     "correctAnswer": "Könnten Sie die Storno- und Erstattungsrichtlinie für diese Tarifklasse erläutern?",
     "hints": [
       "'Outline' here means 'explain briefly'. 'Fare class' is a travel-specific term."
-    ]
+    ],
+    "translation": "Could you explain the cancellation and refund policy for this fare class?",
+    "wordGlossary": {
+      "könnten": "could",
+      "sie": "you",
+      "die": "the",
+      "storno": "cancellation",
+      "und": "and",
+      "erstattungsrichtlinie": "refund policy",
+      "für": "for",
+      "diese": "this",
+      "tarifklasse": "fare class",
+      "erläutern": "explain"
+    }
   },
   {
     "id": "de-tr-36",
@@ -489,7 +928,22 @@
     "correctAnswer": "Mir wurde zu Unrecht eine Übergepäckgebühr berechnet, und ich möchte sie anfechten.",
     "hints": [
       "Passive voice for what happened to you; 'dispute' means formally challenge."
-    ]
+    ],
+    "translation": "I was wrongfully charged an excess baggage fee, and I want to contest it.",
+    "wordGlossary": {
+      "mir": "I",
+      "wurde": "was",
+      "zu": "wrongfully",
+      "unrecht": "wrongfully",
+      "eine": "an",
+      "übergepäckgebühr": "excess baggage fee",
+      "berechnet": "charged",
+      "und": "and",
+      "ich": "I",
+      "möchte": "want",
+      "sie": "it",
+      "anfechten": "contest"
+    }
   },
   {
     "id": "de-tr-37",
@@ -500,7 +954,19 @@
     "hints": [
       "Gerund subject ('Having...') with 'considerably' as an intensifier."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Having a local SIM card makes navigation much easier.",
+    "wordGlossary": {
+      "eine": "a",
+      "lokale": "local",
+      "sim-karte": "SIM card",
+      "zu": "to",
+      "haben": "have",
+      "erleichtert": "facilitates",
+      "die": "the",
+      "navigation": "navigation",
+      "erheblich": "considerably"
+    }
   },
   {
     "id": "de-tr-38",
@@ -510,7 +976,24 @@
     "correctAnswer": "Bei Reisen unter fünf Stunden nehme ich meistens lieber den Zug als das Flugzeug.",
     "hints": [
       "'I tend to' softens a personal preference naturally."
-    ]
+    ],
+    "translation": "For trips under five hours, I usually prefer taking the train rather than the plane.",
+    "wordGlossary": {
+      "bei": "for",
+      "reisen": "trips",
+      "unter": "under",
+      "fünf": "five",
+      "stunden": "hours",
+      "nehme": "take",
+      "ich": "I",
+      "meistens": "usually",
+      "lieber": "prefer",
+      "den": "the",
+      "zug": "train",
+      "als": "than",
+      "das": "the",
+      "flugzeug": "plane"
+    }
   },
   {
     "id": "de-tr-39",
@@ -522,7 +1005,28 @@
       "'Clear customs' and 'recheck luggage' are standard travel phrases.",
       "A layover is a stop between flights."
     ],
-    "culturalNote": "In the US and many countries, you must collect and recheck your luggage on international connections even if your final destination is domestic."
+    "culturalNote": "In the US and many countries, you must collect and recheck your luggage on international connections even if your final destination is domestic.",
+    "translation": "The layover gives me just enough time to go through customs and check my luggage again.",
+    "wordGlossary": {
+      "der": "the",
+      "zwischenstopp": "layover",
+      "gibt": "gives",
+      "mir": "me",
+      "gerade": "just",
+      "genug": "enough",
+      "zeit": "time",
+      "um": "to",
+      "durch": "through",
+      "den": "the",
+      "zoll": "customs",
+      "zu": "to",
+      "gehen": "go",
+      "und": "and",
+      "mein": "my",
+      "gepäck": "luggage",
+      "neu": "newly",
+      "aufzugeben": "check in"
+    }
   },
   {
     "level": "b2",
@@ -532,7 +1036,18 @@
     "hints": [
       "B2 travel perspective."
     ],
-    "id": "de-tr-b2-70"
+    "id": "de-tr-b2-70",
+    "translation": "Efficient public transportation made the entire journey more sustainable.",
+    "wordGlossary": {
+      "effiziente": "efficient",
+      "öffentliche": "public",
+      "verkehrsmittel": "transportation",
+      "machten": "made",
+      "die": "the",
+      "gesamte": "entire",
+      "reise": "journey",
+      "nachhaltiger": "more sustainable"
+    }
   },
   {
     "level": "b2",
@@ -550,7 +1065,20 @@
       "schadet",
       "geschadet",
       "helfen"
-    ]
+    ],
+    "wordGlossary": {
+      "wie": "how",
+      "kann": "can",
+      "der": "the",
+      "tourismus": "tourism",
+      "lokale": "local",
+      "gemeinschaften": "communities",
+      "unterstützen": "support",
+      "ohne": "without",
+      "ihnen": "them",
+      "zu": "to",
+      "schaden": "harm"
+    }
   },
   {
     "level": "b2",
@@ -561,6 +1089,22 @@
       "Advanced planning phrase."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "de-tr-b2-72"
+    "id": "de-tr-b2-72",
+    "translation": "I had a Plan B in case the flights were delayed.",
+    "wordGlossary": {
+      "ich": "I",
+      "hatte": "had",
+      "einen": "a",
+      "plan": "plan",
+      "b": "b",
+      "für": "for",
+      "den": "the",
+      "fall": "case",
+      "dass": "that",
+      "die": "the",
+      "flüge": "flights",
+      "verspätung": "delay",
+      "haben": "have"
+    }
   }
 ]

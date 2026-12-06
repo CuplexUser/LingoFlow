@@ -7,7 +7,14 @@
     "correctAnswer": "Wie viel kostet das?",
     "hints": [
       "'Wie viel kostet...?' = how much does ... cost?"
-    ]
+    ],
+    "translation": "How much does that cost?",
+    "wordGlossary": {
+      "wie": "how",
+      "viel": "much",
+      "kostet": "costs",
+      "das": "that"
+    }
   },
   {
     "id": "de-mf-a1-2",
@@ -17,7 +24,15 @@
     "correctAnswer": "Ich habe nicht genug Geld.",
     "hints": [
       "'Nicht genug' + noun = not enough."
-    ]
+    ],
+    "translation": "I don't have enough money.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "nicht": "not",
+      "genug": "enough",
+      "geld": "money"
+    }
   },
   {
     "id": "de-mf-a1-3",
@@ -31,7 +46,16 @@
     "acceptedAnswers": [
       "Kann ich mit Karte zahlen?",
       "Kann ich mit Karte bezahlen?"
-    ]
+    ],
+    "translation": "Can I pay with the card?",
+    "wordGlossary": {
+      "kann": "can",
+      "ich": "I",
+      "mit": "with",
+      "der": "the",
+      "karte": "card",
+      "bezahlen": "pay"
+    }
   },
   {
     "id": "de-mf-a1-4",
@@ -41,7 +65,15 @@
     "correctAnswer": "Der Preis ist zu hoch.",
     "hints": [
       "Use 'too + adjective' for something excessive."
-    ]
+    ],
+    "translation": "The price is too high.",
+    "wordGlossary": {
+      "der": "the",
+      "preis": "price",
+      "ist": "is",
+      "zu": "too",
+      "hoch": "high"
+    }
   },
   {
     "id": "de-mf-a1-5",
@@ -55,7 +87,13 @@
     "acceptedAnswers": [
       "Kann ich bar bezahlen?",
       "Nehmen Sie Bargeld?"
-    ]
+    ],
+    "translation": "Do you accept cash?",
+    "wordGlossary": {
+      "akzeptieren": "accept",
+      "sie": "you",
+      "bargeld": "cash"
+    }
   },
   {
     "id": "de-mf-a1-6",
@@ -71,7 +109,12 @@
       "Debitkarte",
       "die EC-Karte",
       "die Girocard"
-    ]
+    ],
+    "translation": "the debit card",
+    "wordGlossary": {
+      "die": "the",
+      "debitkarte": "debit card"
+    }
   },
   {
     "id": "de-mf-a1-7",
@@ -81,7 +124,14 @@
     "correctAnswer": "Ich muss zum Geldautomaten.",
     "hints": [
       "An ATM is an automatic cash machine."
-    ]
+    ],
+    "translation": "I need to go to the ATM.",
+    "wordGlossary": {
+      "ich": "I",
+      "muss": "must",
+      "zum": "to the",
+      "geldautomaten": "ATM"
+    }
   },
   {
     "id": "de-mf-a1-8",
@@ -94,7 +144,16 @@
     ],
     "acceptedAnswers": [
       "Ich bekomme mein Gehalt jeden Monat."
-    ]
+    ],
+    "translation": "My salary is paid out every month.",
+    "wordGlossary": {
+      "mein": "my",
+      "gehalt": "salary",
+      "wird": "is",
+      "jeden": "every",
+      "monat": "month",
+      "ausgezahlt": "paid out"
+    }
   },
   {
     "id": "de-mf-a1-9",
@@ -107,7 +166,16 @@
     ],
     "acceptedAnswers": [
       "Kann ich bitte den Kassenbon haben?"
-    ]
+    ],
+    "translation": "Can I please have a receipt?",
+    "wordGlossary": {
+      "kann": "can",
+      "ich": "I",
+      "bitte": "please",
+      "eine": "a",
+      "quittung": "receipt",
+      "haben": "have"
+    }
   },
   {
     "id": "de-mf-a1-10",
@@ -117,7 +185,16 @@
     "correctAnswer": "Ich spare jeden Monat etwas Geld.",
     "hints": [
       "'Sparen' = to save (money); 'etwas' = a little."
-    ]
+    ],
+    "translation": "I save some money every month.",
+    "wordGlossary": {
+      "ich": "I",
+      "spare": "save",
+      "jeden": "every",
+      "monat": "month",
+      "etwas": "some",
+      "geld": "money"
+    }
   },
   {
     "level": "a1",
@@ -127,7 +204,16 @@
     "hints": [
       "Basic finance phrase."
     ],
-    "id": "de-mo-a1-39"
+    "id": "de-mo-a1-39",
+    "translation": "I have to save money this month.",
+    "wordGlossary": {
+      "ich": "I",
+      "muss": "have to",
+      "diesen": "this",
+      "monat": "month",
+      "geld": "money",
+      "sparen": "save"
+    }
   },
   {
     "level": "a1",
@@ -138,7 +224,15 @@
       "Price sentence."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-mo-a1-40"
+    "id": "de-mo-a1-40",
+    "translation": "The coffee costs three dollars.",
+    "wordGlossary": {
+      "der": "the",
+      "kaffee": "coffee",
+      "kostet": "costs",
+      "drei": "three",
+      "dollar": "dollars"
+    }
   },
   {
     "id": "de-mf-a2-1",
@@ -148,7 +242,17 @@
     "correctAnswer": "Ich habe ein Sparkonto bei der Bank.",
     "hints": [
       "A savings account earns interest on deposits."
-    ]
+    ],
+    "translation": "I have a savings account at the bank.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "ein": "a",
+      "sparkonto": "savings account",
+      "bei": "at",
+      "der": "the",
+      "bank": "bank"
+    }
   },
   {
     "id": "de-mf-a2-2",
@@ -158,7 +262,19 @@
     "correctAnswer": "Gibt es eine Gebühr für die Nutzung dieses Dienstes?",
     "hints": [
       "'A charge' means a fee or cost."
-    ]
+    ],
+    "translation": "Is there a fee for using this service?",
+    "wordGlossary": {
+      "gibt": "there is",
+      "es": "there is",
+      "eine": "a",
+      "gebühr": "fee",
+      "für": "for",
+      "die": "the",
+      "nutzung": "use",
+      "dieses": "this",
+      "dienstes": "service"
+    }
   },
   {
     "id": "de-mf-a2-3",
@@ -168,7 +284,18 @@
     "correctAnswer": "Ich gebe zu viel Geld fürs Essengehen aus.",
     "hints": [
       "'Spend money on' + noun/gerund."
-    ]
+    ],
+    "translation": "I spend too much money on eating out.",
+    "wordGlossary": {
+      "ich": "I",
+      "gebe": "spend",
+      "zu": "too",
+      "viel": "much",
+      "geld": "money",
+      "fürs": "on",
+      "essengehen": "eating out",
+      "aus": "spend"
+    }
   },
   {
     "id": "de-mf-a2-4",
@@ -178,7 +305,17 @@
     "correctAnswer": "Was ist der aktuelle Wechselkurs für Euro?",
     "hints": [
       "The exchange rate is how much one currency is worth in another."
-    ]
+    ],
+    "translation": "What is the current exchange rate for euros?",
+    "wordGlossary": {
+      "was": "what",
+      "ist": "is",
+      "der": "the",
+      "aktuelle": "current",
+      "wechselkurs": "exchange rate",
+      "für": "for",
+      "euro": "euros"
+    }
   },
   {
     "id": "de-mf-a2-5",
@@ -188,7 +325,18 @@
     "correctAnswer": "Ich habe das Geld heute Morgen online überwiesen.",
     "hints": [
       "'Transferred' = moved money from one account to another."
-    ]
+    ],
+    "translation": "I transferred the money online this morning.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "das": "the",
+      "geld": "money",
+      "heute": "today",
+      "morgen": "morning",
+      "online": "online",
+      "überwiesen": "transferred"
+    }
   },
   {
     "id": "de-mf-a2-6",
@@ -198,7 +346,21 @@
     "correctAnswer": "Die Miete wird am Ersten des Monats von meinem Konto abgebucht.",
     "hints": [
       "'Comes out of' means is deducted from."
-    ]
+    ],
+    "translation": "The rent is debited from my account on the first of the month.",
+    "wordGlossary": {
+      "die": "the",
+      "miete": "rent",
+      "wird": "is",
+      "am": "on the",
+      "ersten": "first",
+      "des": "of the",
+      "monats": "month",
+      "von": "from",
+      "meinem": "my",
+      "konto": "account",
+      "abgebucht": "debited"
+    }
   },
   {
     "id": "de-mf-a2-7",
@@ -208,7 +370,18 @@
     "correctAnswer": "Kann ich eine Lastschrift für diese Zahlung einrichten?",
     "hints": [
       "A direct debit is an automatic recurring bank payment."
-    ]
+    ],
+    "translation": "Can I set up a direct debit for this payment?",
+    "wordGlossary": {
+      "kann": "can",
+      "ich": "I",
+      "eine": "a",
+      "lastschrift": "direct debit",
+      "für": "for",
+      "diese": "this",
+      "zahlung": "payment",
+      "einrichten": "set up"
+    }
   },
   {
     "id": "de-mf-a2-8",
@@ -218,7 +391,15 @@
     "correctAnswer": "Ich versuche, unnötige Ausgaben einzuschränken.",
     "hints": [
       "'Cut back on' means reduce."
-    ]
+    ],
+    "translation": "I try to cut down on unnecessary expenses.",
+    "wordGlossary": {
+      "ich": "I",
+      "versuche": "try",
+      "unnötige": "unnecessary",
+      "ausgaben": "expenses",
+      "einzuschränken": "to cut down"
+    }
   },
   {
     "id": "de-mf-a2-9",
@@ -228,7 +409,21 @@
     "correctAnswer": "Ich habe einen Kredit aufgenommen, um mein erstes Auto zu kaufen.",
     "hints": [
       "'Take out a loan' means borrow money from a bank."
-    ]
+    ],
+    "translation": "I took out a loan to buy my first car.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "einen": "a",
+      "kredit": "loan",
+      "aufgenommen": "taken out",
+      "um": "to",
+      "mein": "my",
+      "erstes": "first",
+      "auto": "car",
+      "zu": "to",
+      "kaufen": "buy"
+    }
   },
   {
     "id": "de-mf-a2-10",
@@ -238,7 +433,18 @@
     "correctAnswer": "Muss ich eine Steuer auf dieses Einkommen zahlen?",
     "hints": [
       "Income tax is paid on money you earn."
-    ]
+    ],
+    "translation": "Do I have to pay tax on this income?",
+    "wordGlossary": {
+      "muss": "must",
+      "ich": "I",
+      "eine": "a",
+      "steuer": "tax",
+      "auf": "on",
+      "dieses": "this",
+      "einkommen": "income",
+      "zahlen": "pay"
+    }
   },
   {
     "level": "a2",
@@ -248,7 +454,19 @@
     "hints": [
       "Budget vocabulary."
     ],
-    "id": "de-mo-a2-49"
+    "id": "de-mo-a2-49",
+    "translation": "I set a budget for groceries every week.",
+    "wordGlossary": {
+      "ich": "I",
+      "lege": "set",
+      "jede": "every",
+      "woche": "week",
+      "ein": "a",
+      "budget": "budget",
+      "für": "for",
+      "lebensmittel": "groceries",
+      "fest": "set"
+    }
   },
   {
     "level": "a2",
@@ -259,7 +477,16 @@
       "Past simple for changes."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-mo-a2-50"
+    "id": "de-mo-a2-50",
+    "translation": "My rent went up last year.",
+    "wordGlossary": {
+      "meine": "my",
+      "miete": "rent",
+      "stieg": "rose",
+      "im": "in",
+      "letzten": "last",
+      "jahr": "year"
+    }
   },
   {
     "level": "a2",
@@ -280,7 +507,16 @@
     ],
     "acceptedAnswers": [
       "zurücklegen"
-    ]
+    ],
+    "wordGlossary": {
+      "wie": "how",
+      "viel": "much",
+      "sollte": "should",
+      "ich": "I",
+      "jeden": "every",
+      "monat": "month",
+      "sparen": "save"
+    }
   },
   {
     "id": "de-mf-b1-1",
@@ -290,7 +526,25 @@
     "correctAnswer": "Ich versuche seit einiger Zeit, einen Notgroschen aufzubauen, der die Ausgaben von drei Monaten abdeckt.",
     "hints": [
       "'Build up' = accumulate gradually; an emergency fund is money set aside for unexpected costs."
-    ]
+    ],
+    "translation": "I've been trying for some time to build up an emergency fund that covers three months of expenses.",
+    "wordGlossary": {
+      "ich": "I",
+      "versuche": "try",
+      "seit": "since",
+      "einiger": "some",
+      "zeit": "time",
+      "einen": "an",
+      "notgroschen": "emergency fund",
+      "aufzubauen": "to build up",
+      "der": "that",
+      "die": "the",
+      "ausgaben": "expenses",
+      "von": "of",
+      "drei": "three",
+      "monaten": "months",
+      "abdeckt": "covers"
+    }
   },
   {
     "id": "de-mf-b1-2",
@@ -300,7 +554,23 @@
     "correctAnswer": "Lohnt es sich, Sondertilgungen auf meine Hypothek zu leisten, um die Laufzeit zu verkürzen?",
     "hints": [
       "'Overpaying' = paying more than the minimum; 'term' = the length of the mortgage."
-    ]
+    ],
+    "translation": "Is it worth making extra payments on my mortgage to shorten the term?",
+    "wordGlossary": {
+      "lohnt": "is it worth",
+      "es": "is it worth",
+      "sich": "is it worth",
+      "sondertilgungen": "extra payments",
+      "auf": "on",
+      "meine": "my",
+      "hypothek": "mortgage",
+      "zu": "to",
+      "leisten": "make",
+      "um": "in order",
+      "die": "the",
+      "laufzeit": "term",
+      "verkürzen": "to shorten"
+    }
   },
   {
     "id": "de-mf-b1-3",
@@ -310,7 +580,23 @@
     "correctAnswer": "Ich versuche, mehrere Einkommensquellen aufzubauen, anstatt mich nur auf mein Gehalt zu verlassen.",
     "hints": [
       "'Diversify' = spread; 'income streams' = different sources of money."
-    ]
+    ],
+    "translation": "I try to build multiple streams of income instead of relying only on my salary.",
+    "wordGlossary": {
+      "ich": "I",
+      "versuche": "try",
+      "mehrere": "multiple",
+      "einkommensquellen": "streams of income",
+      "aufzubauen": "to build up",
+      "anstatt": "instead of",
+      "mich": "myself",
+      "nur": "only",
+      "auf": "on",
+      "mein": "my",
+      "gehalt": "salary",
+      "zu": "to",
+      "verlassen": "rely"
+    }
   },
   {
     "id": "de-mf-b1-4",
@@ -320,7 +606,24 @@
     "correctAnswer": "Der Zinseszins bewirkt, dass Ihre Ersparnisse umso schneller wachsen, je länger Sie sie angelegt lassen.",
     "hints": [
       "'Compound interest' = interest earned on both the original amount and previous interest."
-    ]
+    ],
+    "translation": "Compound interest causes your savings to grow faster the longer you leave them invested.",
+    "wordGlossary": {
+      "der": "the",
+      "zinseszins": "compound interest",
+      "bewirkt": "causes",
+      "dass": "that",
+      "ihre": "your",
+      "ersparnisse": "savings",
+      "umso": "the",
+      "schneller": "faster",
+      "wachsen": "grow",
+      "je": "the",
+      "länger": "longer",
+      "sie": "you",
+      "angelegt": "invested",
+      "lassen": "leave"
+    }
   },
   {
     "id": "de-mf-b1-5",
@@ -333,7 +636,18 @@
     ],
     "acceptedAnswers": [
       "Was kostet es, dieses Darlehen vorzeitig zurückzuzahlen?"
-    ]
+    ],
+    "translation": "What is the prepayment penalty for this loan?",
+    "wordGlossary": {
+      "wie": "how",
+      "hoch": "high",
+      "ist": "is",
+      "die": "the",
+      "vorfälligkeitsentschädigung": "prepayment penalty",
+      "für": "for",
+      "dieses": "this",
+      "darlehen": "loan"
+    }
   },
   {
     "id": "de-mf-b1-6",
@@ -343,7 +657,22 @@
     "correctAnswer": "Ich führe ein monatliches Haushaltsbuch, um zu sehen, wohin mein Geld fließt.",
     "hints": [
       "'Keep a budget' = maintain a record; 'track' = monitor."
-    ]
+    ],
+    "translation": "I keep a monthly household budget to see where my money goes.",
+    "wordGlossary": {
+      "ich": "I",
+      "führe": "keep",
+      "ein": "a",
+      "monatliches": "monthly",
+      "haushaltsbuch": "household budget",
+      "um": "to",
+      "zu": "to",
+      "sehen": "see",
+      "wohin": "where",
+      "mein": "my",
+      "geld": "money",
+      "fließt": "flows"
+    }
   },
   {
     "id": "de-mf-b1-7",
@@ -353,7 +682,19 @@
     "correctAnswer": "Meine Rentenbeiträge werden vor Steuern von meinem Gehalt abgezogen.",
     "hints": [
       "'Deducted' = removed; 'before tax' = pre-tax; passive voice here."
-    ]
+    ],
+    "translation": "My pension contributions are deducted from my salary before taxes.",
+    "wordGlossary": {
+      "meine": "my",
+      "rentenbeiträge": "pension contributions",
+      "werden": "are",
+      "vor": "before",
+      "steuern": "taxes",
+      "von": "from",
+      "meinem": "my",
+      "gehalt": "salary",
+      "abgezogen": "deducted"
+    }
   },
   {
     "id": "de-mf-b1-8",
@@ -364,7 +705,26 @@
     "hints": [
       "Give a practical, specific strategy."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I paid off the debts with the highest interest rates first and kept a small rainy-day fund in the process.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "zuerst": "first",
+      "die": "the",
+      "schulden": "debts",
+      "mit": "with",
+      "den": "the",
+      "höchsten": "highest",
+      "zinsen": "interest rates",
+      "abbezahlt": "paid off",
+      "und": "and",
+      "dabei": "in the process",
+      "einen": "a",
+      "kleinen": "small",
+      "notgroschen": "rainy-day fund",
+      "behalten": "kept"
+    }
   },
   {
     "id": "de-mf-b1-9",
@@ -374,7 +734,20 @@
     "correctAnswer": "Ich habe meine Abos durchgesehen und die gekündigt, die ich nicht genutzt habe.",
     "hints": [
       "'Reviewed' = went through carefully; 'subscriptions' = regular paid services."
-    ]
+    ],
+    "translation": "I went through my subscriptions and canceled the ones I didn't use.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "meine": "my",
+      "abos": "subscriptions",
+      "durchgesehen": "looked through",
+      "und": "and",
+      "die": "the ones",
+      "gekündigt": "canceled",
+      "nicht": "not",
+      "genutzt": "used"
+    }
   },
   {
     "id": "de-mf-b1-10",
@@ -384,7 +757,19 @@
     "correctAnswer": "Was ist der Unterschied zwischen einem Sparkonto und einem Depot?",
     "hints": [
       "'Depot' = securities/brokerage account."
-    ]
+    ],
+    "translation": "What is the difference between a savings account and a brokerage account?",
+    "wordGlossary": {
+      "was": "what",
+      "ist": "is",
+      "der": "the",
+      "unterschied": "difference",
+      "zwischen": "between",
+      "einem": "a",
+      "sparkonto": "savings account",
+      "und": "and",
+      "depot": "brokerage account"
+    }
   },
   {
     "level": "b1",
@@ -394,7 +779,21 @@
     "hints": [
       "Purpose clause at B1."
     ],
-    "id": "de-mo-b1-59"
+    "id": "de-mo-b1-59",
+    "translation": "I keep an eye on my expenses to avoid unnecessary costs.",
+    "wordGlossary": {
+      "ich": "I",
+      "behalte": "keep an eye on",
+      "meine": "my",
+      "ausgaben": "expenses",
+      "im": "keep an eye on",
+      "blick": "keep an eye on",
+      "um": "to",
+      "unnötige": "unnecessary",
+      "kosten": "costs",
+      "zu": "to",
+      "vermeiden": "avoid"
+    }
   },
   {
     "level": "b1",
@@ -405,7 +804,19 @@
       "Common finance concept."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-mo-b1-60"
+    "id": "de-mo-b1-60",
+    "translation": "Interest rates influence how much money people borrow.",
+    "wordGlossary": {
+      "die": "the",
+      "zinssätze": "interest rates",
+      "beeinflussen": "influence",
+      "wie": "how",
+      "viel": "much",
+      "geld": "money",
+      "sich": "themselves",
+      "leute": "people",
+      "leihen": "borrow"
+    }
   },
   {
     "level": "b1",
@@ -426,7 +837,17 @@
       "Notfall",
       "Kredit",
       "Schuldenberg"
-    ]
+    ],
+    "wordGlossary": {
+      "wie": "how",
+      "baut": "builds up",
+      "man": "one",
+      "am": "most",
+      "sichersten": "securely",
+      "einen": "a",
+      "notgroschen": "rainy-day fund",
+      "auf": "builds up"
+    }
   },
   {
     "id": "de-mf-b2-1",
@@ -436,7 +857,20 @@
     "correctAnswer": "Die Korrelation zwischen Finanzkompetenz und langfristiger Vermögensanhäufung ist gut dokumentiert.",
     "hints": [
       "'Correlation' = a relationship between two things; 'wealth accumulation' = building up assets."
-    ]
+    ],
+    "translation": "The correlation between financial literacy and long-term wealth accumulation is well documented.",
+    "wordGlossary": {
+      "die": "the",
+      "korrelation": "correlation",
+      "zwischen": "between",
+      "finanzkompetenz": "financial literacy",
+      "und": "and",
+      "langfristiger": "long-term",
+      "vermögensanhäufung": "wealth accumulation",
+      "ist": "is",
+      "gut": "well",
+      "dokumentiert": "documented"
+    }
   },
   {
     "id": "de-mf-b2-2",
@@ -446,7 +880,19 @@
     "correctAnswer": "Inwieweit erklärt die Verhaltensökonomie Ihrer Meinung nach irrationale Finanzentscheidungen?",
     "hints": [
       "'Verhaltensökonomie' (behavioral economics) studies how psychology affects economic choices."
-    ]
+    ],
+    "translation": "To what extent does behavioral economics explain irrational financial decisions in your opinion?",
+    "wordGlossary": {
+      "inwieweit": "to what extent",
+      "erklärt": "explains",
+      "die": "the",
+      "verhaltensökonomie": "behavioral economics",
+      "ihrer": "your",
+      "meinung": "in your opinion",
+      "nach": "in your opinion",
+      "irrationale": "irrational",
+      "finanzentscheidungen": "financial decisions"
+    }
   },
   {
     "id": "de-mf-b2-3",
@@ -456,7 +902,21 @@
     "correctAnswer": "Bei der quantitativen Lockerung erhöhen Zentralbanken die Geldmenge, um die Wirtschaft anzukurbeln.",
     "hints": [
       "'Quantitative easing' = QE; a monetary policy tool used in financial crises."
-    ]
+    ],
+    "translation": "In quantitative easing, central banks increase the money supply to stimulate the economy.",
+    "wordGlossary": {
+      "bei": "in",
+      "der": "the",
+      "quantitativen": "quantitative",
+      "lockerung": "easing",
+      "erhöhen": "increase",
+      "zentralbanken": "central banks",
+      "die": "the",
+      "geldmenge": "money supply",
+      "um": "in order",
+      "wirtschaft": "economy",
+      "anzukurbeln": "to stimulate"
+    }
   },
   {
     "id": "de-mf-b2-4",
@@ -466,7 +926,25 @@
     "correctAnswer": "Der regulatorische Rahmen für die Fintech-Innovation bemüht sich, mit dem technologischen Wandel Schritt zu halten.",
     "hints": [
       "'Fintech' = financial technology; 'regulatory framework' = the rules and laws that govern an area."
-    ]
+    ],
+    "translation": "The regulatory framework for fintech innovation strives to keep pace with technological change.",
+    "wordGlossary": {
+      "der": "the",
+      "regulatorische": "regulatory",
+      "rahmen": "framework",
+      "für": "for",
+      "die": "the",
+      "fintech-innovation": "fintech innovation",
+      "bemüht": "strives",
+      "sich": "strives",
+      "mit": "with",
+      "dem": "the",
+      "technologischen": "technological",
+      "wandel": "change",
+      "schritt": "keep pace",
+      "zu": "to",
+      "halten": "keep pace"
+    }
   },
   {
     "id": "de-mf-b2-5",
@@ -476,7 +954,21 @@
     "correctAnswer": "Staatsschuldenkrisen können ganze Regionalwirtschaften destabilisieren, wenn die Gläubiger das Vertrauen verlieren.",
     "hints": [
       "'Sovereign debt' = money owed by a government; 'creditors' = those who lend money."
-    ]
+    ],
+    "translation": "Sovereign debt crises can destabilize entire regional economies if creditors lose confidence.",
+    "wordGlossary": {
+      "staatsschuldenkrisen": "sovereign debt crises",
+      "können": "can",
+      "ganze": "entire",
+      "regionalwirtschaften": "regional economies",
+      "destabilisieren": "destabilize",
+      "wenn": "if",
+      "die": "the",
+      "gläubiger": "creditors",
+      "das": "the",
+      "vertrauen": "confidence",
+      "verlieren": "lose"
+    }
   },
   {
     "id": "de-mf-b2-6",
@@ -486,7 +978,17 @@
     "correctAnswer": "Was unterscheidet Value-Investing von Growth-Investing als Anlagestrategien?",
     "hints": [
       "'Value investing' = buying undervalued assets; 'growth investing' = buying high-growth-potential companies."
-    ]
+    ],
+    "translation": "What distinguishes value investing from growth investing as investment strategies?",
+    "wordGlossary": {
+      "was": "what",
+      "unterscheidet": "distinguishes",
+      "value-investing": "value investing",
+      "von": "from",
+      "growth-investing": "growth investing",
+      "als": "as",
+      "anlagestrategien": "investment strategies"
+    }
   },
   {
     "id": "de-mf-b2-7",
@@ -496,7 +998,24 @@
     "correctAnswer": "Der Inflationsdruck hat die reale Kaufkraft geschmälert und trifft Haushalte mit niedrigem Einkommen überproportional.",
     "hints": [
       "'Real purchasing power' = what money can actually buy; 'disproportionately' = more than one would expect."
-    ]
+    ],
+    "translation": "Inflationary pressure has diminished real purchasing power and hits low-income households disproportionately.",
+    "wordGlossary": {
+      "der": "the",
+      "inflationsdruck": "inflationary pressure",
+      "hat": "has",
+      "die": "the",
+      "reale": "real",
+      "kaufkraft": "purchasing power",
+      "geschmälert": "diminished",
+      "und": "and",
+      "trifft": "hits",
+      "haushalte": "households",
+      "mit": "with",
+      "niedrigem": "low",
+      "einkommen": "income",
+      "überproportional": "disproportionately"
+    }
   },
   {
     "id": "de-mf-b2-8",
@@ -507,7 +1026,18 @@
     "hints": [
       "ESG = Environmental, Social, Governance — factors for ethical investing."
     ],
-    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates."
+    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates.",
+    "translation": "ESG criteria are increasingly influencing institutional investment decisions across all asset classes.",
+    "wordGlossary": {
+      "esg-kriterien": "ESG criteria",
+      "beeinflussen": "influence",
+      "zunehmend": "increasingly",
+      "institutionelle": "institutional",
+      "investitionsentscheidungen": "investment decisions",
+      "in": "in",
+      "allen": "all",
+      "anlageklassen": "asset classes"
+    }
   },
   {
     "level": "b2",
@@ -517,7 +1047,22 @@
     "hints": [
       "Formal financial wording."
     ],
-    "id": "de-mo-b2-69"
+    "id": "de-mo-b2-69",
+    "translation": "Long-term financial stability depends on disciplined saving and broadly diversified investments.",
+    "wordGlossary": {
+      "langfristige": "long-term",
+      "finanzielle": "financial",
+      "stabilität": "stability",
+      "hängt": "depends",
+      "von": "on",
+      "diszipliniertem": "disciplined",
+      "sparen": "saving",
+      "und": "and",
+      "breit": "broadly",
+      "gestreuten": "diversified",
+      "anlagen": "investments",
+      "ab": "depends"
+    }
   },
   {
     "level": "b2",
@@ -535,7 +1080,18 @@
       "Arbeitskraft",
       "Kaufpreise",
       "Steuerlast"
-    ]
+    ],
+    "wordGlossary": {
+      "die": "the",
+      "inflation": "inflation",
+      "schmälert": "erodes",
+      "kaufkraft": "purchasing power",
+      "wenn": "when",
+      "löhne": "wages",
+      "nicht": "not",
+      "schritt": "keep pace",
+      "halten": "keep pace"
+    }
   },
   {
     "level": "b2",
@@ -546,6 +1102,21 @@
       "Policy-level question."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "de-mo-b2-71"
+    "id": "de-mo-b2-71",
+    "translation": "Which measures are most effective to reduce the risk of household debt?",
+    "wordGlossary": {
+      "welche": "which",
+      "maßnahmen": "measures",
+      "sind": "are",
+      "am": "most",
+      "wirksamsten": "effective",
+      "um": "to",
+      "das": "the",
+      "risiko": "risk",
+      "der": "of the",
+      "haushaltsverschuldung": "household debt",
+      "zu": "to",
+      "senken": "reduce"
+    }
   }
 ]

@@ -10,7 +10,13 @@
     ],
     "acceptedAnswers": [
       "Wie heißen Sie?"
-    ]
+    ],
+    "translation": "What is your name?",
+    "wordGlossary": {
+      "wie": "how",
+      "heißt": "are called",
+      "du": "you"
+    }
   },
   {
     "id": "de-co-2",
@@ -24,7 +30,21 @@
     "acceptedAnswers": [
       "Ich heiße Alex und komme aus den USA.",
       "Mein Name ist Alex und ich komme aus den Vereinigten Staaten."
-    ]
+    ],
+    "translation": "My name is Alex and I am from the United States.",
+    "wordGlossary": {
+      "mein": "my",
+      "name": "name",
+      "ist": "is",
+      "alex": "Alex",
+      "und": "and",
+      "ich": "I",
+      "bin": "am",
+      "aus": "from",
+      "den": "the",
+      "vereinigten": "United",
+      "staaten": "States"
+    }
   },
   {
     "id": "de-co-9",
@@ -38,7 +58,14 @@
     "acceptedAnswers": [
       "Woher kommst du?",
       "Woher kommen Sie?"
-    ]
+    ],
+    "translation": "Where are you from?",
+    "wordGlossary": {
+      "wo": "where",
+      "kommst": "come from",
+      "du": "you",
+      "her": "come from"
+    }
   },
   {
     "id": "de-cv-a1-4",
@@ -52,7 +79,15 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Ich freue mich, dich kennenzulernen."
-    ]
+    ],
+    "translation": "Nice to meet you.",
+    "wordGlossary": {
+      "ich": "I",
+      "freue": "am glad",
+      "mich": "am glad",
+      "sie": "you",
+      "kennenzulernen": "to meet"
+    }
   },
   {
     "id": "de-cv-a1-5",
@@ -67,7 +102,11 @@
     "imageUrl": "/images/placeholder.svg",
     "acceptedAnswers": [
       "auf Wiedersehen"
-    ]
+    ],
+    "translation": "Bye",
+    "wordGlossary": {
+      "tschüss": "bye"
+    }
   },
   {
     "id": "de-cv-a1-6",
@@ -78,7 +117,14 @@
     "hints": [
       "Ask about someone's age."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "How old are you?",
+    "wordGlossary": {
+      "wie": "how",
+      "alt": "old",
+      "bist": "are",
+      "du": "you"
+    }
   },
   {
     "id": "de-cv-a1-7",
@@ -89,7 +135,13 @@
     "hints": [
       "Reply with a friendly greeting."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "Hello, how is it going?",
+    "wordGlossary": {
+      "hallo": "hello",
+      "wie": "how",
+      "geht's": "is it going"
+    }
   },
   {
     "id": "de-cv-a1-8",
@@ -107,7 +159,12 @@
       "ist",
       "bist",
       "sind"
-    ]
+    ],
+    "wordGlossary": {
+      "ich": "I",
+      "bin": "am",
+      "student": "student"
+    }
   },
   {
     "id": "de-cv-a1-9",
@@ -118,7 +175,16 @@
     "hints": [
       "Talk about where you live."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I live in a small town.",
+    "wordGlossary": {
+      "ich": "I",
+      "lebe": "live",
+      "in": "in",
+      "einer": "a",
+      "kleinen": "small",
+      "stadt": "town"
+    }
   },
   {
     "id": "de-cv-a1-10",
@@ -128,7 +194,15 @@
     "correctAnswer": "Ich mag Musik und Filme.",
     "hints": [
       "Share your interests simply."
-    ]
+    ],
+    "translation": "I like music and movies.",
+    "wordGlossary": {
+      "ich": "I",
+      "mag": "like",
+      "musik": "music",
+      "und": "and",
+      "filme": "movies"
+    }
   },
   {
     "id": "de-cv-a1-11",
@@ -139,7 +213,11 @@
     "hints": [
       "Which word means someone who lives near you?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "Neighbor",
+    "wordGlossary": {
+      "nachbar": "neighbor"
+    }
   },
   {
     "id": "de-cv-a1-12",
@@ -150,7 +228,12 @@
     "hints": [
       "A casual farewell."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "See you tomorrow!",
+    "wordGlossary": {
+      "bis": "until",
+      "morgen": "tomorrow"
+    }
   },
   {
     "level": "a1",
@@ -160,7 +243,13 @@
     "hints": [
       "Polite first-meeting phrase."
     ],
-    "id": "de-co-a1-49"
+    "id": "de-co-a1-49",
+    "translation": "Nice to meet you.",
+    "wordGlossary": {
+      "schön": "nice",
+      "sie": "you",
+      "kennenzulernen": "to meet"
+    }
   },
   {
     "level": "a1",
@@ -171,7 +260,15 @@
       "Common opener."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-co-a1-50"
+    "id": "de-co-a1-50",
+    "translation": "How are you today?",
+    "wordGlossary": {
+      "wie": "how are you",
+      "geht": "how are you",
+      "es": "how are you",
+      "dir": "how are you",
+      "heute": "today"
+    }
   },
   {
     "level": "a1",
@@ -182,7 +279,14 @@
       "Simple personal information."
     ],
     "exerciseType": "flashcard",
-    "id": "de-co-a1-51"
+    "id": "de-co-a1-51",
+    "translation": "I am from Sweden.",
+    "wordGlossary": {
+      "ich": "I",
+      "bin": "am",
+      "aus": "from",
+      "schweden": "Sweden"
+    }
   },
   {
     "id": "de-co-3",
@@ -192,7 +296,14 @@
     "correctAnswer": "Schön, Sie persönlich kennenzulernen.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Nice to meet you in person.",
+    "wordGlossary": {
+      "schön": "nice",
+      "sie": "you",
+      "persönlich": "personally",
+      "kennenzulernen": "to meet"
+    }
   },
   {
     "id": "de-co-4",
@@ -205,7 +316,16 @@
     ],
     "acceptedAnswers": [
       "Was machst du normalerweise am Wochenende?"
-    ]
+    ],
+    "translation": "What do you normally do on the weekend?",
+    "wordGlossary": {
+      "was": "what",
+      "machen": "do",
+      "sie": "you",
+      "normalerweise": "normally",
+      "am": "on the",
+      "wochenende": "weekend"
+    }
   },
   {
     "id": "de-co-10",
@@ -218,7 +338,19 @@
     ],
     "acceptedAnswers": [
       "Ich verbringe meine Abende normalerweise mit Lesen oder Spazierengehen."
-    ]
+    ],
+    "translation": "I normally spend my evenings reading or going for walks.",
+    "wordGlossary": {
+      "meine": "my",
+      "abende": "evenings",
+      "verbringe": "spend",
+      "ich": "I",
+      "normalerweise": "normally",
+      "mit": "with",
+      "lesen": "reading",
+      "oder": "or",
+      "spazierengehen": "walking"
+    }
   },
   {
     "id": "de-cv-a2-4",
@@ -230,7 +362,17 @@
       "Use the past tense.",
       "Talk about when you arrived."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I moved here two years ago.",
+    "wordGlossary": {
+      "ich": "I",
+      "bin": "have",
+      "vor": "ago",
+      "zwei": "two",
+      "jahren": "years",
+      "hierher": "here",
+      "gezogen": "moved"
+    }
   },
   {
     "id": "de-cv-a2-5",
@@ -248,7 +390,14 @@
       "sprechen",
       "sprecht",
       "sprichst"
-    ]
+    ],
+    "wordGlossary": {
+      "sie": "she",
+      "spricht": "speaks",
+      "drei": "three",
+      "sprachen": "languages",
+      "fließend": "fluently"
+    }
   },
   {
     "id": "de-cv-a2-6",
@@ -262,7 +411,14 @@
     "exerciseType": "roleplay",
     "acceptedAnswers": [
       "Ich arbeite als Ingenieurin."
-    ]
+    ],
+    "translation": "I work as an engineer.",
+    "wordGlossary": {
+      "ich": "I",
+      "arbeite": "work",
+      "als": "as",
+      "ingenieur": "engineer"
+    }
   },
   {
     "id": "de-cv-a2-7",
@@ -277,7 +433,13 @@
     "acceptedAnswers": [
       "Hast du Geschwister?",
       "Haben Sie Brüder oder Schwestern?"
-    ]
+    ],
+    "translation": "Do you have siblings?",
+    "wordGlossary": {
+      "haben": "have",
+      "sie": "you",
+      "geschwister": "siblings"
+    }
   },
   {
     "id": "de-cv-a2-8",
@@ -288,7 +450,17 @@
     "hints": [
       "Use the past tense for a completed event."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I visited my grandparents last summer.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "letzten": "last",
+      "sommer": "summer",
+      "meine": "my",
+      "großeltern": "grandparents",
+      "besucht": "visited"
+    }
   },
   {
     "id": "de-cv-a2-9",
@@ -299,7 +471,12 @@
     "hints": [
       "An activity you enjoy in your free time."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "a hobby",
+    "wordGlossary": {
+      "ein": "a",
+      "hobby": "hobby"
+    }
   },
   {
     "id": "de-cv-a2-10",
@@ -310,7 +487,11 @@
     "hints": [
       "Which word means not common or typical?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "unusual",
+    "wordGlossary": {
+      "ungewöhnlich": "unusual"
+    }
   },
   {
     "id": "de-cv-a2-11",
@@ -323,7 +504,19 @@
     ],
     "acceptedAnswers": [
       "Wir trafen uns letzten Monat auf einer Party."
-    ]
+    ],
+    "translation": "We met each other at a party last month.",
+    "wordGlossary": {
+      "wir": "we",
+      "haben": "have",
+      "uns": "each other",
+      "letzten": "last",
+      "monat": "month",
+      "auf": "at",
+      "einer": "a",
+      "party": "party",
+      "kennengelernt": "met"
+    }
   },
   {
     "id": "de-cv-a2-12",
@@ -337,7 +530,16 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Wie lange wohnst du schon hier?"
-    ]
+    ],
+    "translation": "How long have you been living here?",
+    "wordGlossary": {
+      "wie": "how",
+      "lange": "long",
+      "wohnen": "live",
+      "sie": "you",
+      "schon": "already",
+      "hier": "here"
+    }
   },
   {
     "level": "a2",
@@ -350,7 +552,18 @@
     "id": "de-co-a2-57",
     "acceptedAnswers": [
       "Entschuldigung, das habe ich nicht mitbekommen."
-    ]
+    ],
+    "translation": "I'm sorry, I didn't understand that.",
+    "wordGlossary": {
+      "tut": "I'm sorry",
+      "mir": "I'm sorry",
+      "leid": "I'm sorry",
+      "das": "that",
+      "habe": "have",
+      "ich": "I",
+      "nicht": "not",
+      "verstanden": "understood"
+    }
   },
   {
     "level": "a2",
@@ -361,7 +574,15 @@
       "Useful listening support."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-co-a2-58"
+    "id": "de-co-a2-58",
+    "translation": "Can you speak a bit slower?",
+    "wordGlossary": {
+      "können": "can",
+      "sie": "you",
+      "etwas": "somewhat",
+      "langsamer": "slower",
+      "sprechen": "speak"
+    }
   },
   {
     "level": "a2",
@@ -379,7 +600,16 @@
       "vor",
       "bei",
       "seit"
-    ]
+    ],
+    "wordGlossary": {
+      "was": "what",
+      "machst": "do",
+      "du": "you",
+      "normalerweise": "normally",
+      "nach": "after",
+      "der": "the",
+      "arbeit": "work"
+    }
   },
   {
     "id": "de-co-5",
@@ -392,7 +622,19 @@
     ],
     "acceptedAnswers": [
       "Ich unterhalte mich gerne über Bücher und aktuelle Themen."
-    ]
+    ],
+    "translation": "I like talking about books and current events.",
+    "wordGlossary": {
+      "ich": "I",
+      "spreche": "speak",
+      "gerne": "like to",
+      "über": "about",
+      "bücher": "books",
+      "und": "and",
+      "das": "the",
+      "aktuelle": "current",
+      "geschehen": "events"
+    }
   },
   {
     "id": "de-co-6",
@@ -405,7 +647,18 @@
     ],
     "acceptedAnswers": [
       "Meiner Meinung nach ist Beständigkeit wichtiger als Intensität."
-    ]
+    ],
+    "translation": "In my opinion, consistency is more important than intensity.",
+    "wordGlossary": {
+      "meiner": "in my opinion",
+      "meinung": "in my opinion",
+      "nach": "in my opinion",
+      "ist": "is",
+      "regelmäßigkeit": "consistency",
+      "wichtiger": "more important",
+      "als": "than",
+      "intensität": "intensity"
+    }
   },
   {
     "id": "de-co-11",
@@ -419,7 +672,15 @@
     "acceptedAnswers": [
       "Über welche Themen sprichst du gerne?",
       "Welche Themen besprichst du gerne?"
-    ]
+    ],
+    "translation": "What topics do you like to discuss?",
+    "wordGlossary": {
+      "welche": "what",
+      "themen": "topics",
+      "besprechen": "discuss",
+      "sie": "you",
+      "gerne": "like to"
+    }
   },
   {
     "id": "de-cv-b1-4",
@@ -430,7 +691,20 @@
     "hints": [
       "Contrast past and present with 'used to' and present perfect."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I used to be very shy, but by now I have become more open.",
+    "wordGlossary": {
+      "früher": "earlier",
+      "war": "was",
+      "ich": "I",
+      "sehr": "very",
+      "schüchtern": "shy",
+      "aber": "but",
+      "inzwischen": "meanwhile",
+      "bin": "have",
+      "offener": "more open",
+      "geworden": "become"
+    }
   },
   {
     "id": "de-cv-b1-5",
@@ -448,7 +722,16 @@
       "haben",
       "hatte",
       "habe"
-    ]
+    ],
+    "wordGlossary": {
+      "ich": "I",
+      "wäre": "would have",
+      "mitgekommen": "come along",
+      "wenn": "if",
+      "zeit": "time",
+      "gehabt": "had",
+      "hätte": "had"
+    }
   },
   {
     "id": "de-cv-b1-6",
@@ -460,7 +743,18 @@
       "Express a balanced opinion."
     ],
     "exerciseType": "dialogue_turn",
-    "culturalNote": "Germans are often fairly direct with criticism; a brief positive remark first is polite but not strictly expected."
+    "culturalNote": "Germans are often fairly direct with criticism; a brief positive remark first is polite but not strictly expected.",
+    "translation": "I find it interesting, although I have some concerns.",
+    "wordGlossary": {
+      "ich": "I",
+      "finde": "find",
+      "es": "it",
+      "interessant": "interesting",
+      "obwohl": "although",
+      "einige": "some",
+      "bedenken": "concerns",
+      "habe": "have"
+    }
   },
   {
     "id": "de-cv-b1-7",
@@ -474,7 +768,17 @@
     "exerciseType": "pronunciation",
     "acceptedAnswers": [
       "Wir sollten uns öfter treffen."
-    ]
+    ],
+    "translation": "We should meet and exchange views more often.",
+    "wordGlossary": {
+      "wir": "we",
+      "sollten": "should",
+      "uns": "each other",
+      "öfter": "more often",
+      "treffen": "meet",
+      "und": "and",
+      "austauschen": "exchange views"
+    }
   },
   {
     "id": "de-cv-b1-8",
@@ -485,7 +789,17 @@
     "hints": [
       "'Wollte' (simple past of 'wollen') expresses the intention you had."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I wanted to call you the whole week.",
+    "wordGlossary": {
+      "ich": "I",
+      "wollte": "wanted",
+      "dich": "you",
+      "die": "the",
+      "ganze": "whole",
+      "woche": "week",
+      "anrufen": "to call"
+    }
   },
   {
     "id": "de-cv-b1-9",
@@ -496,7 +810,11 @@
     "hints": [
       "Which word describes a situation that feels uncomfortable?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "embarrassing",
+    "wordGlossary": {
+      "peinlich": "embarrassing"
+    }
   },
   {
     "id": "de-cv-b1-10",
@@ -507,7 +825,11 @@
     "hints": [
       "To stop someone while they are speaking."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to interrupt",
+    "wordGlossary": {
+      "unterbrechen": "to interrupt"
+    }
   },
   {
     "id": "de-cv-b1-11",
@@ -517,7 +839,19 @@
     "correctAnswer": "Ich verstehe aber Ihren Standpunkt und stimme teilweise zu.",
     "hints": [
       "Use 'however' to introduce a different perspective."
-    ]
+    ],
+    "translation": "I understand your point of view, however, and partially agree.",
+    "wordGlossary": {
+      "ich": "I",
+      "verstehe": "understand",
+      "aber": "however",
+      "ihren": "your",
+      "standpunkt": "point of view",
+      "und": "and",
+      "stimme": "agree",
+      "teilweise": "partially",
+      "zu": "agree"
+    }
   },
   {
     "id": "de-cv-b1-12",
@@ -528,7 +862,15 @@
     "hints": [
       "A polite way to redirect a conversation."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Could we change the subject?",
+    "wordGlossary": {
+      "könnten": "could",
+      "wir": "we",
+      "das": "the",
+      "thema": "subject",
+      "ändern": "change"
+    }
   },
   {
     "level": "b1",
@@ -538,7 +880,18 @@
     "hints": [
       "Balanced disagreement."
     ],
-    "id": "de-co-b1-65"
+    "id": "de-co-b1-65",
+    "translation": "I understand your point of view, but I am of a different opinion.",
+    "wordGlossary": {
+      "ich": "I",
+      "verstehe": "understand",
+      "ihren": "your",
+      "standpunkt": "point of view",
+      "aber": "but",
+      "bin": "am",
+      "anderer": "different",
+      "meinung": "opinion"
+    }
   },
   {
     "level": "b1",
@@ -549,7 +902,18 @@
       "Follow-up question."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-co-b1-66"
+    "id": "de-co-b1-66",
+    "translation": "What made you decide to do that?",
+    "wordGlossary": {
+      "was": "what",
+      "hat": "has",
+      "dich": "you",
+      "dazu": "made",
+      "gebracht": "made",
+      "das": "that",
+      "zu": "to",
+      "entscheiden": "decide"
+    }
   },
   {
     "level": "b1",
@@ -567,7 +931,17 @@
       "entspannen",
       "entspannte",
       "aufgeregt"
-    ]
+    ],
+    "wordGlossary": {
+      "zuerst": "at first",
+      "war": "was",
+      "ich": "I",
+      "nervös": "nervous",
+      "dann": "then",
+      "habe": "have",
+      "mich": "myself",
+      "entspannt": "relaxed"
+    }
   },
   {
     "id": "de-co-7",
@@ -577,7 +951,21 @@
     "correctAnswer": "Früher war ich schüchtern, aber jetzt drücke ich meine Ideen selbstbewusst aus.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I used to be shy, but now I express my ideas confidently.",
+    "wordGlossary": {
+      "früher": "earlier",
+      "war": "was",
+      "ich": "I",
+      "schüchtern": "shy",
+      "aber": "but",
+      "jetzt": "now",
+      "drücke": "express",
+      "meine": "my",
+      "ideen": "ideas",
+      "selbstbewusst": "confidently",
+      "aus": "express"
+    }
   },
   {
     "id": "de-co-8",
@@ -587,7 +975,20 @@
     "correctAnswer": "Obwohl wir nicht einer Meinung sind, respektiere ich Ihre Sichtweise.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "Although we do not agree, I respect your perspective.",
+    "wordGlossary": {
+      "obwohl": "although",
+      "wir": "we",
+      "nicht": "not",
+      "einer": "in agreement",
+      "meinung": "in agreement",
+      "sind": "are",
+      "respektiere": "respect",
+      "ich": "I",
+      "ihre": "your",
+      "sichtweise": "perspective"
+    }
   },
   {
     "id": "de-co-12",
@@ -597,7 +998,19 @@
     "correctAnswer": "Ich schätze ehrliche Gespräche, auch wenn sie schwierig sind.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I appreciate honest conversations, even when they are difficult.",
+    "wordGlossary": {
+      "ich": "I",
+      "schätze": "appreciate",
+      "ehrliche": "honest",
+      "gespräche": "conversations",
+      "auch": "even",
+      "wenn": "when",
+      "sie": "they",
+      "schwierig": "difficult",
+      "sind": "are"
+    }
   },
   {
     "id": "de-cv-b2-4",
@@ -608,7 +1021,21 @@
     "hints": [
       "'Mir fällt auf, dass...' = it strikes me that..."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I notice that we have more in common than we originally thought.",
+    "wordGlossary": {
+      "mir": "I",
+      "fällt": "notice",
+      "auf": "notice",
+      "dass": "that",
+      "wir": "we",
+      "mehr": "more",
+      "gemeinsam": "in common",
+      "haben": "have",
+      "als": "than",
+      "ursprünglich": "originally",
+      "dachten": "thought"
+    }
   },
   {
     "id": "de-cv-b2-5",
@@ -626,7 +1053,19 @@
       "ausdrücken",
       "ausdrückte",
       "ausgedacht"
-    ]
+    ],
+    "wordGlossary": {
+      "hätte": "had",
+      "sie": "she",
+      "sich": "herself",
+      "klarer": "more clearly",
+      "ausgedrückt": "expressed",
+      "wäre": "would have",
+      "das": "the",
+      "missverständnis": "misunderstanding",
+      "nicht": "not",
+      "entstanden": "arisen"
+    }
   },
   {
     "id": "de-cv-b2-6",
@@ -639,7 +1078,18 @@
       "Consider the register."
     ],
     "exerciseType": "dialogue_turn",
-    "culturalNote": "In German workplaces, acknowledging the other view briefly and then stating your own clearly is considered professional."
+    "culturalNote": "In German workplaces, acknowledging the other view briefly and then stating your own clearly is considered professional.",
+    "translation": "I understand your point, but see it differently.",
+    "wordGlossary": {
+      "ich": "I",
+      "verstehe": "understand",
+      "deinen": "your",
+      "standpunkt": "point of view",
+      "sehe": "see",
+      "das": "that",
+      "aber": "but",
+      "anders": "differently"
+    }
   },
   {
     "id": "de-cv-b2-7",
@@ -650,7 +1100,18 @@
     "hints": [
       "Focus on natural phrasing and word order."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Meaningful dialogue requires active listening and genuine curiosity.",
+    "wordGlossary": {
+      "sinnvoller": "meaningful",
+      "dialog": "dialogue",
+      "erfordert": "requires",
+      "aktives": "active",
+      "zuhören": "listening",
+      "und": "and",
+      "echte": "genuine",
+      "neugier": "curiosity"
+    }
   },
   {
     "id": "de-cv-b2-8",
@@ -661,7 +1122,19 @@
     "hints": [
       "Past subjunctive in both clauses."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I would have expressed it differently if I had known the context.",
+    "wordGlossary": {
+      "ich": "I",
+      "hätte": "would have",
+      "es": "it",
+      "anders": "differently",
+      "ausgedrückt": "expressed",
+      "wenn": "if",
+      "den": "the",
+      "kontext": "context",
+      "gekannt": "known"
+    }
   },
   {
     "id": "de-cv-b2-9",
@@ -672,7 +1145,11 @@
     "hints": [
       "Which word means a subtle difference in meaning?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "Nuance",
+    "wordGlossary": {
+      "nuance": "nuance"
+    }
   },
   {
     "id": "de-cv-b2-10",
@@ -683,7 +1160,12 @@
     "hints": [
       "To understand and share another person's feelings."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to empathize",
+    "wordGlossary": {
+      "sich": "oneself",
+      "einfühlen": "empathize"
+    }
   },
   {
     "id": "de-cv-b2-11",
@@ -693,7 +1175,19 @@
     "correctAnswer": "Der springende Punkt ist, dass wir klarer kommunizieren müssen.",
     "hints": [
       "'Der springende Punkt' = the crux of the matter."
-    ]
+    ],
+    "translation": "The crux of the matter is that we need to communicate more clearly.",
+    "wordGlossary": {
+      "der": "the",
+      "springende": "crux of the matter",
+      "punkt": "crux of the matter",
+      "ist": "is",
+      "dass": "that",
+      "wir": "we",
+      "klarer": "more clearly",
+      "kommunizieren": "communicate",
+      "müssen": "must"
+    }
   },
   {
     "id": "de-cv-b2-12",
@@ -704,7 +1198,20 @@
     "hints": [
       "Use 'rather than' to present an alternative."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Instead of arguing, we should try to find a common ground.",
+    "wordGlossary": {
+      "anstatt": "instead of",
+      "zu": "to",
+      "streiten": "argue",
+      "sollten": "should",
+      "wir": "we",
+      "versuchen": "try",
+      "eine": "a",
+      "gemeinsame": "common",
+      "basis": "basis",
+      "finden": "to find"
+    }
   },
   {
     "level": "b2",
@@ -714,7 +1221,22 @@
     "hints": [
       "Advanced conversation control."
     ],
-    "id": "de-co-b2-73"
+    "id": "de-co-b2-73",
+    "translation": "Let me phrase that differently so it becomes clearer what I mean.",
+    "wordGlossary": {
+      "lassen": "let",
+      "sie": "you",
+      "mich": "me",
+      "das": "that",
+      "anders": "differently",
+      "formulieren": "formulate",
+      "damit": "so that",
+      "klarer": "clearer",
+      "wird": "becomes",
+      "was": "what",
+      "ich": "I",
+      "meine": "mean"
+    }
   },
   {
     "level": "b2",
@@ -736,7 +1258,16 @@
     "acceptedAnswers": [
       "erläutern",
       "erklären"
-    ]
+    ],
+    "wordGlossary": {
+      "würden": "would",
+      "sie": "you",
+      "dieses": "this",
+      "argument": "argument",
+      "bitte": "please",
+      "näher": "closer",
+      "ausführen": "elaborate"
+    }
   },
   {
     "level": "b2",
@@ -747,6 +1278,16 @@
       "High-level feedback phrase."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "de-co-b2-75"
+    "id": "de-co-b2-75",
+    "translation": "I appreciate the nuance in your explanation.",
+    "wordGlossary": {
+      "ich": "I",
+      "schätze": "appreciate",
+      "die": "the",
+      "nuance": "nuance",
+      "in": "in",
+      "ihrer": "your",
+      "erklärung": "explanation"
+    }
   }
 ]

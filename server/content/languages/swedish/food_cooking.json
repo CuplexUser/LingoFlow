@@ -7,7 +7,13 @@
     "correctAnswer": "Jag är hungrig.",
     "hints": [
       "'Hungrig' agrees with the speaker; casually Swedes also say 'Jag är sugen på mat'."
-    ]
+    ],
+    "translation": "I am hungry.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "hungrig": "hungry"
+    }
   },
   {
     "id": "sv-fo-2",
@@ -21,7 +27,17 @@
     "acceptedAnswers": [
       "Kan jag få ett glas vatten?",
       "Kan jag få ett glas vatten, snälla?"
-    ]
+    ],
+    "translation": "Can I have a glass of water, please?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "få": "have",
+      "ett": "a",
+      "glas": "glass",
+      "vatten": "water",
+      "tack": "please"
+    }
   },
   {
     "id": "sv-fo-3",
@@ -35,7 +51,18 @@
     "acceptedAnswers": [
       "Jag vill ha en kaffe med mjölk.",
       "Kan jag få en kaffe med mjölk?"
-    ]
+    ],
+    "translation": "I would like to have a coffee with milk.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "ha": "have",
+      "en": "a",
+      "kaffe": "coffee",
+      "med": "with",
+      "mjölk": "milk"
+    }
   },
   {
     "id": "sv-fo-13",
@@ -48,7 +75,14 @@
     ],
     "acceptedAnswers": [
       "Är den här rätten vegetarisk?"
-    ]
+    ],
+    "translation": "Is this vegetarian?",
+    "wordGlossary": {
+      "är": "is",
+      "det": "this",
+      "här": "this",
+      "vegetariskt": "vegetarian"
+    }
   },
   {
     "id": "sv-fo-14",
@@ -58,7 +92,13 @@
     "correctAnswer": "Maten är utsökt.",
     "hints": [
       "A great compliment to give in a restaurant."
-    ]
+    ],
+    "translation": "The food is delicious.",
+    "wordGlossary": {
+      "maten": "the food",
+      "är": "is",
+      "utsökt": "delicious"
+    }
   },
   {
     "id": "sv-fo-15",
@@ -69,7 +109,11 @@
     "hints": [
       "It comes after the appetizer ('förrätt')."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "main course",
+    "wordGlossary": {
+      "huvudrätt": "main course"
+    }
   },
   {
     "id": "sv-fo-16",
@@ -79,7 +123,14 @@
     "correctAnswer": "Vad är dagens soppa?",
     "hints": [
       "A common restaurant question."
-    ]
+    ],
+    "translation": "What is the soup of the day?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "dagens": "today's",
+      "soppa": "soup"
+    }
   },
   {
     "id": "sv-fo-17",
@@ -89,7 +140,14 @@
     "correctAnswer": "Jag äter inte kött.",
     "hints": [
       "A simple dietary restriction statement."
-    ]
+    ],
+    "translation": "I do not eat meat.",
+    "wordGlossary": {
+      "jag": "I",
+      "äter": "eat",
+      "inte": "not",
+      "kött": "meat"
+    }
   },
   {
     "id": "sv-fo-18",
@@ -100,7 +158,14 @@
     "hints": [
       "A polite first request in a restaurant."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Can we see the menu?",
+    "wordGlossary": {
+      "kan": "can",
+      "vi": "we",
+      "se": "see",
+      "menyn": "the menu"
+    }
   },
   {
     "id": "sv-fo-19",
@@ -110,7 +175,15 @@
     "correctAnswer": "Jag föredrar te framför kaffe.",
     "hints": [
       "'Föredra X framför Y' = prefer X to Y."
-    ]
+    ],
+    "translation": "I prefer tea over coffee.",
+    "wordGlossary": {
+      "jag": "I",
+      "föredrar": "prefer",
+      "te": "tea",
+      "framför": "over",
+      "kaffe": "coffee"
+    }
   },
   {
     "level": "a1",
@@ -124,7 +197,17 @@
     "acceptedAnswers": [
       "Jag vill ha en skål soppa.",
       "Jag vill ha en skål med soppa."
-    ]
+    ],
+    "translation": "I would like to have a bowl of soup.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "ha": "have",
+      "en": "a",
+      "skål": "bowl",
+      "soppa": "soup"
+    }
   },
   {
     "level": "a1",
@@ -139,7 +222,14 @@
     "acceptedAnswers": [
       "Är den här rätten stark?",
       "Är den här rätten kryddig?"
-    ]
+    ],
+    "translation": "Is this dish spicy?",
+    "wordGlossary": {
+      "är": "is",
+      "denna": "this",
+      "maträtt": "dish",
+      "kryddig": "spicy"
+    }
   },
   {
     "level": "a1",
@@ -150,7 +240,15 @@
       "Basic cooking routine."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-fo-a1-41"
+    "id": "sv-fo-a1-41",
+    "translation": "I am cooking rice for dinner.",
+    "wordGlossary": {
+      "jag": "I",
+      "lagar": "cook",
+      "ris": "rice",
+      "till": "for",
+      "middag": "dinner"
+    }
   },
   {
     "id": "sv-fo-4",
@@ -160,7 +258,15 @@
     "correctAnswer": "Innehåller denna maträtt några nötter?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Does this dish contain any nuts?",
+    "wordGlossary": {
+      "innehåller": "contain",
+      "denna": "this",
+      "maträtt": "dish",
+      "några": "any",
+      "nötter": "nuts"
+    }
   },
   {
     "id": "sv-fo-5",
@@ -170,7 +276,17 @@
     "correctAnswer": "Jag brukar laga middag hemma på kvällarna.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "I usually cook dinner at home in the evenings.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "laga": "cook",
+      "middag": "dinner",
+      "hemma": "at home",
+      "på": "in",
+      "kvällarna": "the evenings"
+    }
   },
   {
     "id": "sv-fo-6",
@@ -184,7 +300,15 @@
     "acceptedAnswers": [
       "Kan vi få räkningen, tack?",
       "Kan vi få notan?"
-    ]
+    ],
+    "translation": "Can we get the check, please?",
+    "wordGlossary": {
+      "kan": "can",
+      "vi": "we",
+      "få": "get",
+      "notan": "check",
+      "tack": "please"
+    }
   },
   {
     "id": "sv-fo-20",
@@ -194,7 +318,19 @@
     "correctAnswer": "Jag gjorde pasta med tomatsås till middag igår kväll.",
     "hints": [
       "Simple past tense for a completed action."
-    ]
+    ],
+    "translation": "I made pasta with tomato sauce for dinner last night.",
+    "wordGlossary": {
+      "jag": "I",
+      "gjorde": "made",
+      "pasta": "pasta",
+      "med": "with",
+      "tomatsås": "tomato sauce",
+      "till": "for",
+      "middag": "dinner",
+      "igår": "yesterday",
+      "kväll": "evening"
+    }
   },
   {
     "id": "sv-fo-21",
@@ -204,7 +340,19 @@
     "correctAnswer": "Hur lång tid tar det att förbereda detta recept?",
     "hints": [
       "Use 'how long does it take to' for time questions."
-    ]
+    ],
+    "translation": "How long does it take to prepare this recipe?",
+    "wordGlossary": {
+      "hur": "how",
+      "lång": "long",
+      "tid": "time",
+      "tar": "takes",
+      "det": "it",
+      "att": "to",
+      "förbereda": "prepare",
+      "detta": "this",
+      "recept": "recipe"
+    }
   },
   {
     "id": "sv-fo-22",
@@ -214,7 +362,17 @@
     "correctAnswer": "Jag skulle vilja prova den lokala specialiteten.",
     "hints": [
       "'Would like to' for polite wishes."
-    ]
+    ],
+    "translation": "I would like to try the local specialty.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "prova": "try",
+      "den": "the",
+      "lokala": "local",
+      "specialiteten": "specialty"
+    }
   },
   {
     "id": "sv-fo-23",
@@ -224,7 +382,19 @@
     "correctAnswer": "Kan du rekommendera en bra restaurang här i närheten?",
     "hints": [
       "'Can you recommend' is a common way to ask for suggestions."
-    ]
+    ],
+    "translation": "Can you recommend a good restaurant nearby?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "rekommendera": "recommend",
+      "en": "a",
+      "bra": "good",
+      "restaurang": "restaurant",
+      "här": "here",
+      "i": "nearby",
+      "närheten": "nearby"
+    }
   },
   {
     "id": "sv-fo-24",
@@ -237,7 +407,20 @@
     ],
     "acceptedAnswers": [
       "Jag använder alltid vitlök och olivolja när jag lagar mat."
-    ]
+    ],
+    "translation": "I always include garlic and olive oil when I cook.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "add",
+      "alltid": "always",
+      "i": "add",
+      "vitlök": "garlic",
+      "och": "and",
+      "olivolja": "olive oil",
+      "när": "when",
+      "lagar": "cook",
+      "mat": "food"
+    }
   },
   {
     "id": "sv-fo-25",
@@ -250,7 +433,14 @@
     ],
     "acceptedAnswers": [
       "Bemötandet här är utmärkt."
-    ]
+    ],
+    "translation": "The service here is excellent.",
+    "wordGlossary": {
+      "servicen": "service",
+      "här": "here",
+      "är": "is",
+      "utmärkt": "excellent"
+    }
   },
   {
     "id": "sv-fo-26",
@@ -263,7 +453,18 @@
     ],
     "acceptedAnswers": [
       "Är det möjligt att byta pommes frites mot sallad?"
-    ]
+    ],
+    "translation": "Is it possible to exchange french fries for a salad?",
+    "wordGlossary": {
+      "går": "is it possible",
+      "det": "is it possible",
+      "att": "to",
+      "byta": "exchange",
+      "pommes": "french",
+      "frites": "fries",
+      "mot": "for",
+      "sallad": "salad"
+    }
   },
   {
     "level": "a2",
@@ -276,7 +477,17 @@
     "id": "sv-fo-a2-49",
     "acceptedAnswers": [
       "Jag ska prova ett nytt recept ikväll."
-    ]
+    ],
+    "translation": "I am trying a new recipe tonight.",
+    "wordGlossary": {
+      "jag": "I",
+      "provar": "am trying",
+      "ett": "a",
+      "nytt": "new",
+      "recept": "recipe",
+      "i": "tonight",
+      "kväll": "tonight"
+    }
   },
   {
     "level": "a2",
@@ -291,7 +502,18 @@
     "acceptedAnswers": [
       "Hur länge ska tårtan stå i ugnen?",
       "Hur länge ska jag baka den här tårtan?"
-    ]
+    ],
+    "translation": "How long should I bake this cake?",
+    "wordGlossary": {
+      "hur": "how",
+      "länge": "long",
+      "ska": "should",
+      "jag": "I",
+      "grädda": "bake",
+      "den": "this",
+      "här": "this",
+      "tårtan": "cake"
+    }
   },
   {
     "level": "a2",
@@ -309,7 +531,15 @@
       "familjerestauranger",
       "familj restaurang"
     ],
-    "translation": "We ate at a small family restaurant."
+    "translation": "We ate at a small family restaurant.",
+    "wordGlossary": {
+      "vi": "we",
+      "åt": "ate",
+      "på": "at",
+      "en": "a",
+      "liten": "small",
+      "familjerestaurang": "family restaurant"
+    }
   },
   {
     "id": "sv-fo-7",
@@ -322,7 +552,17 @@
     ],
     "acceptedAnswers": [
       "Jag har nyligen börjat följa en växtbaserad kost."
-    ]
+    ],
+    "translation": "I have recently started eating a plant-based diet.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "nyligen": "recently",
+      "börjat": "started",
+      "äta": "eating",
+      "växtbaserad": "plant-based",
+      "kost": "diet"
+    }
   },
   {
     "id": "sv-fo-8",
@@ -332,7 +572,18 @@
     "correctAnswer": "Receptet kräver två vitlöksklyftor och en nypa salt.",
     "hints": [
       "'Calls for' in a recipe context means 'requires'."
-    ]
+    ],
+    "translation": "The recipe requires two cloves of garlic and a pinch of salt.",
+    "wordGlossary": {
+      "receptet": "recipe",
+      "kräver": "requires",
+      "två": "two",
+      "vitlöksklyftor": "garlic cloves",
+      "och": "and",
+      "en": "a",
+      "nypa": "pinch",
+      "salt": "salt"
+    }
   },
   {
     "id": "sv-fo-9",
@@ -342,7 +593,22 @@
     "correctAnswer": "Kan du berätta vad som gör denna maträtt annorlunda än traditionella versioner?",
     "hints": [
       "'Could you tell me what' introduces an indirect question."
-    ]
+    ],
+    "translation": "Can you tell me what makes this dish different from traditional versions?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "berätta": "tell",
+      "vad": "what",
+      "som": "that",
+      "gör": "makes",
+      "denna": "this",
+      "maträtt": "dish",
+      "annorlunda": "different",
+      "än": "than",
+      "traditionella": "traditional",
+      "versioner": "versions"
+    }
   },
   {
     "id": "sv-fo-27",
@@ -352,7 +618,20 @@
     "correctAnswer": "Jag brukar experimentera med olika kök när jag lagar mat hemma.",
     "hints": [
       "'I tend to' softens a personal habit."
-    ]
+    ],
+    "translation": "I usually experiment with different cuisines when I cook at home.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "experimentera": "experiment",
+      "med": "with",
+      "olika": "different",
+      "kök": "cuisines",
+      "när": "when",
+      "lagar": "cook",
+      "mat": "food",
+      "hemma": "at home"
+    }
   },
   {
     "id": "sv-fo-28",
@@ -362,7 +641,19 @@
     "correctAnswer": "Detta är något överkokt, men smaken är fortfarande mycket bra.",
     "hints": [
       "Soften a complaint with 'slightly' and follow up with a positive."
-    ]
+    ],
+    "translation": "This is somewhat overcooked, but the taste is still very good.",
+    "wordGlossary": {
+      "detta": "this",
+      "är": "is",
+      "något": "somewhat",
+      "överkokt": "overcooked",
+      "men": "but",
+      "smaken": "the taste",
+      "fortfarande": "still",
+      "mycket": "very",
+      "bra": "good"
+    }
   },
   {
     "id": "sv-fo-29",
@@ -372,7 +663,17 @@
     "correctAnswer": "Skulle ni kunna erbjuda ett glutenfritt alternativ?",
     "hints": [
       "'Would you be able to' is very polite; 'cater for' means provide for."
-    ]
+    ],
+    "translation": "Could you offer a gluten-free option?",
+    "wordGlossary": {
+      "skulle": "could",
+      "ni": "you",
+      "kunna": "could",
+      "erbjuda": "offer",
+      "ett": "a",
+      "glutenfritt": "gluten-free",
+      "alternativ": "option"
+    }
   },
   {
     "id": "sv-fo-30",
@@ -382,7 +683,19 @@
     "correctAnswer": "Långsam matlagning på låg värme utvecklar smaken mycket bättre.",
     "hints": [
       "'Develops the flavor' is a cooking technique description."
-    ]
+    ],
+    "translation": "Slow cooking on low heat develops the flavor much better.",
+    "wordGlossary": {
+      "långsam": "slow",
+      "matlagning": "cooking",
+      "på": "on",
+      "låg": "low",
+      "värme": "heat",
+      "utvecklar": "develops",
+      "smaken": "the flavor",
+      "mycket": "much",
+      "bättre": "better"
+    }
   },
   {
     "id": "sv-fo-31",
@@ -392,7 +705,19 @@
     "correctAnswer": "Jag ska ha middagsbjudning nästa lördag och behöver inspiration.",
     "hints": [
       "Present continuous for a planned future event."
-    ]
+    ],
+    "translation": "I am having a dinner party next Saturday and need inspiration.",
+    "wordGlossary": {
+      "jag": "I",
+      "ska": "shall",
+      "ha": "have",
+      "middagsbjudning": "dinner party",
+      "nästa": "next",
+      "lördag": "Saturday",
+      "och": "and",
+      "behöver": "need",
+      "inspiration": "inspiration"
+    }
   },
   {
     "id": "sv-fo-32",
@@ -402,7 +727,22 @@
     "correctAnswer": "Jag tycker att marinering av köttet över natten gör en stor skillnad.",
     "hints": [
       "'I find that' introduces a personal discovery."
-    ]
+    ],
+    "translation": "I think that marinating the meat overnight makes a big difference.",
+    "wordGlossary": {
+      "jag": "I",
+      "tycker": "think",
+      "att": "that",
+      "marinering": "marinating",
+      "av": "of",
+      "köttet": "the meat",
+      "över": "over",
+      "natten": "the night",
+      "gör": "makes",
+      "en": "a",
+      "stor": "big",
+      "skillnad": "difference"
+    }
   },
   {
     "id": "sv-fo-33",
@@ -417,7 +757,24 @@
     "acceptedAnswers": [
       "Ja, jag bakade det i morse – det är ett surdegsrecept som jag har fulländat."
     ],
-    "answerEnglish": "Yes, I baked it this morning — it's a sourdough recipe I've perfected."
+    "answerEnglish": "Yes, I baked it this morning — it's a sourdough recipe I've perfected.",
+    "translation": "Yes, I baked it this morning – it's a sourdough bread that I have perfected the recipe for.",
+    "wordGlossary": {
+      "ja": "yes",
+      "jag": "I",
+      "bakade": "baked",
+      "det": "it",
+      "i": "this morning",
+      "morse": "this morning",
+      "är": "is",
+      "ett": "a",
+      "surdegsbröd": "sourdough bread",
+      "som": "that",
+      "har": "have",
+      "finslipat": "perfected",
+      "receptet": "the recipe",
+      "till": "for"
+    }
   },
   {
     "level": "b1",
@@ -430,7 +787,17 @@
     "id": "sv-fo-b1-59",
     "acceptedAnswers": [
       "Hemlagade måltider är ofta billigare och nyttigare."
-    ]
+    ],
+    "translation": "Homemade food is often cheaper and healthier.",
+    "wordGlossary": {
+      "hemlagad": "homemade",
+      "mat": "food",
+      "är": "is",
+      "ofta": "often",
+      "billigare": "cheaper",
+      "och": "and",
+      "nyttigare": "healthier"
+    }
   },
   {
     "level": "b1",
@@ -441,7 +808,18 @@
       "Substitution question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-fo-b1-60"
+    "id": "sv-fo-b1-60",
+    "translation": "What ingredients can replace butter in this recipe?",
+    "wordGlossary": {
+      "vilka": "what",
+      "ingredienser": "ingredients",
+      "kan": "can",
+      "ersätta": "replace",
+      "smör": "butter",
+      "i": "in",
+      "detta": "this",
+      "recept": "recipe"
+    }
   },
   {
     "level": "b1",
@@ -459,7 +837,18 @@
       "storkokade",
       "storkokat"
     ],
-    "translation": "I started batch cooking to save time during the week."
+    "translation": "I started batch cooking to save time during the week.",
+    "wordGlossary": {
+      "jag": "I",
+      "började": "started",
+      "storkoka": "batch cooking",
+      "för": "in order",
+      "att": "to",
+      "spara": "save",
+      "tid": "time",
+      "under": "during",
+      "veckan": "the week"
+    }
   },
   {
     "id": "sv-fo-10",
@@ -469,7 +858,22 @@
     "correctAnswer": "Samspelet mellan kryddorna i den här curryn skapar en exceptionellt nyanserad smakprofil.",
     "hints": [
       "'Interplay' means the interaction; 'nuanced' means subtle and complex."
-    ]
+    ],
+    "translation": "The interplay between the spices in this curry creates an exceptionally nuanced flavor profile.",
+    "wordGlossary": {
+      "samspelet": "the interplay",
+      "mellan": "between",
+      "kryddorna": "the spices",
+      "i": "in",
+      "den": "this",
+      "här": "this",
+      "curryn": "curry",
+      "skapar": "creates",
+      "en": "an",
+      "exceptionellt": "exceptionally",
+      "nyanserad": "nuanced",
+      "smakprofil": "flavor profile"
+    }
   },
   {
     "id": "sv-fo-11",
@@ -480,7 +884,19 @@
     "hints": [
       "Focus on natural phrasing and word order.",
       "'Renaissance' means a revival of interest."
-    ]
+    ],
+    "translation": "Fermentation has enjoyed a remarkable renaissance in modern cooking.",
+    "wordGlossary": {
+      "fermentering": "fermentation",
+      "har": "has",
+      "fått": "gotten",
+      "en": "a",
+      "anmärkningsvärd": "remarkable",
+      "renässans": "renaissance",
+      "i": "in",
+      "dagens": "today's",
+      "matlagning": "cooking"
+    }
   },
   {
     "id": "sv-fo-12",
@@ -490,7 +906,17 @@
     "correctAnswer": "Hur påverkar ingrediensernas ursprung den färdiga rätten?",
     "hints": [
       "'Provenance' means the origin or source of something."
-    ]
+    ],
+    "translation": "How does the origin of the ingredients affect the finished dish?",
+    "wordGlossary": {
+      "hur": "how",
+      "påverkar": "affects",
+      "ingrediensernas": "the ingredients'",
+      "ursprung": "origin",
+      "den": "the",
+      "färdiga": "finished",
+      "rätten": "dish"
+    }
   },
   {
     "id": "sv-fo-34",
@@ -501,7 +927,23 @@
     "hints": [
       "'Sourcing' means finding and obtaining; 'culinary' relates to cooking."
     ],
-    "culturalNote": "Choosing 'närproducerat' (locally produced) food has become a strong trend in Sweden, emphasizing shorter supply chains and fresher ingredients."
+    "culturalNote": "Choosing 'närproducerat' (locally produced) food has become a strong trend in Sweden, emphasizing shorter supply chains and fresher ingredients.",
+    "translation": "Choosing seasonal, locally grown produce is both an ecological and a culinary choice.",
+    "wordGlossary": {
+      "att": "to",
+      "välja": "choose",
+      "säsongens": "seasonal",
+      "lokalt": "locally",
+      "odlade": "grown",
+      "råvaror": "produce",
+      "är": "is",
+      "både": "both",
+      "ett": "an",
+      "ekologiskt": "ecological",
+      "och": "and",
+      "kulinariskt": "culinary",
+      "val": "choice"
+    }
   },
   {
     "id": "sv-fo-35",
@@ -511,7 +953,19 @@
     "correctAnswer": "Kockens avsmakningsmeny är en övning i återhållsamhet och precision.",
     "hints": [
       "'Restraint' here means not over-doing it; 'precision' means exactness."
-    ]
+    ],
+    "translation": "The chef's tasting menu is an exercise in restraint and precision.",
+    "wordGlossary": {
+      "kockens": "the chef's",
+      "avsmakningsmeny": "tasting menu",
+      "är": "is",
+      "en": "an",
+      "övning": "exercise",
+      "i": "in",
+      "återhållsamhet": "restraint",
+      "och": "and",
+      "precision": "precision"
+    }
   },
   {
     "id": "sv-fo-36",
@@ -522,7 +976,25 @@
     "hints": [
       "'Alongside' here means in addition to."
     ],
-    "culturalNote": "The concept of umami was identified by Japanese chemist Kikunae Ikeda in 1908 and is now widely recognized in global culinary science."
+    "culturalNote": "The concept of umami was identified by Japanese chemist Kikunae Ikeda in 1908 and is now widely recognized in global culinary science.",
+    "translation": "Umami is often described as the fifth taste, alongside sweet, sour, salty, and bitter.",
+    "wordGlossary": {
+      "umami": "umami",
+      "beskrivs": "is described",
+      "ofta": "often",
+      "som": "as",
+      "den": "the",
+      "femte": "fifth",
+      "smaken": "taste",
+      "vid": "alongside",
+      "sidan": "alongside",
+      "av": "alongside",
+      "sött": "sweet",
+      "surt": "sour",
+      "salt": "salty",
+      "och": "and",
+      "beskt": "bitter"
+    }
   },
   {
     "id": "sv-fo-37",
@@ -532,7 +1004,23 @@
     "correctAnswer": "Skulle du säga att fusionsmatens framväxt har berikat eller urvattnat de kulinariska traditionerna?",
     "hints": [
       "'Enriched' means made richer; 'diluted' means weakened; it is a debate question."
-    ]
+    ],
+    "translation": "Would you say that the rise of fusion food has enriched or watered down culinary traditions?",
+    "wordGlossary": {
+      "skulle": "would",
+      "du": "you",
+      "säga": "say",
+      "att": "that",
+      "fusionsmatens": "of fusion food",
+      "framväxt": "rise",
+      "har": "has",
+      "berikat": "enriched",
+      "eller": "or",
+      "urvattnat": "watered down",
+      "de": "the",
+      "kulinariska": "culinary",
+      "traditionerna": "traditions"
+    }
   },
   {
     "id": "sv-fo-38",
@@ -543,7 +1031,24 @@
     "hints": [
       "'Maillard reaction' = a chemical process that creates flavor compounds; 'fundamental' = essential."
     ],
-    "culturalNote": "The Maillard reaction, discovered by Louis-Camille Maillard in 1912, explains why seared meat, toasted bread, and roasted coffee share a characteristic richness."
+    "culturalNote": "The Maillard reaction, discovered by Louis-Camille Maillard in 1912, explains why seared meat, toasted bread, and roasted coffee share a characteristic richness.",
+    "translation": "The Maillard reaction – the browning of proteins during heating – is fundamental to giving depth to flavor.",
+    "wordGlossary": {
+      "maillardreaktionen": "the Maillard reaction",
+      "bryningen": "the browning",
+      "av": "of",
+      "proteiner": "proteins",
+      "vid": "during",
+      "upphettning": "heating",
+      "är": "is",
+      "grundläggande": "fundamental",
+      "för": "to",
+      "att": "to",
+      "ge": "give",
+      "djup": "depth",
+      "åt": "to",
+      "smaken": "the flavor"
+    }
   },
   {
     "level": "b2",
@@ -553,7 +1058,16 @@
     "hints": [
       "Abstract cultural food concept."
     ],
-    "id": "sv-fo-b2-69"
+    "id": "sv-fo-b2-69",
+    "translation": "Food culture reflects history, climate, and migration.",
+    "wordGlossary": {
+      "matkulturen": "the food culture",
+      "speglar": "reflects",
+      "historia": "history",
+      "klimat": "climate",
+      "och": "and",
+      "migration": "migration"
+    }
   },
   {
     "level": "b2",
@@ -571,7 +1085,17 @@
       "matsvinnen",
       "matlagningen"
     ],
-    "translation": "How can cities reduce food waste across the whole food chain?"
+    "translation": "How can cities reduce food waste across the whole food chain?",
+    "wordGlossary": {
+      "hur": "how",
+      "kan": "can",
+      "städer": "cities",
+      "minska": "reduce",
+      "matsvinnet": "the food waste",
+      "i": "in",
+      "hela": "entire",
+      "livsmedelskedjan": "the food chain"
+    }
   },
   {
     "level": "b2",
@@ -583,6 +1107,19 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-fo-b2-71",
-    "answerEnglish": "A balanced diet depends on variety rather than strict restriction."
+    "answerEnglish": "A balanced diet depends on variety rather than strict restriction.",
+    "translation": "A balanced diet is built on variation rather than strict restrictions.",
+    "wordGlossary": {
+      "en": "a",
+      "balanserad": "balanced",
+      "kost": "diet",
+      "bygger": "is built",
+      "på": "on",
+      "variation": "variation",
+      "snarare": "rather",
+      "än": "than",
+      "strikta": "strict",
+      "begränsningar": "restrictions"
+    }
   }
 ]

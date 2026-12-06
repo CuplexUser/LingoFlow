@@ -8,7 +8,11 @@
     "hints": [
       "It lives in Asia and is endangered."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "tiger",
+    "wordGlossary": {
+      "tiger": "tiger"
+    }
   },
   {
     "id": "sv-na-a1-2",
@@ -18,7 +22,13 @@
     "correctAnswer": "Det regnar ute.",
     "hints": [
       "Weather verbs take the dummy subject 'det': 'det regnar'."
-    ]
+    ],
+    "translation": "It is raining outside.",
+    "wordGlossary": {
+      "det": "it",
+      "regnar": "is raining",
+      "ute": "outside"
+    }
   },
   {
     "id": "sv-na-a1-3",
@@ -32,7 +42,15 @@
     "acceptedAnswers": [
       "Hur är vädret idag?",
       "Vad är det för väder i dag?"
-    ]
+    ],
+    "translation": "How is the weather today?",
+    "wordGlossary": {
+      "hur": "how",
+      "är": "is",
+      "vädret": "the weather",
+      "i": "today",
+      "dag": "today"
+    }
   },
   {
     "id": "sv-na-a1-4",
@@ -42,7 +60,13 @@
     "correctAnswer": "Jag älskar hundar.",
     "hints": [
       "A simple statement of preference."
-    ]
+    ],
+    "translation": "I love dogs.",
+    "wordGlossary": {
+      "jag": "I",
+      "älskar": "love",
+      "hundar": "dogs"
+    }
   },
   {
     "id": "sv-na-a1-5",
@@ -52,7 +76,16 @@
     "correctAnswer": "Det finns många fåglar i trädgården.",
     "hints": [
       "'There are' for plural things."
-    ]
+    ],
+    "translation": "There are many birds in the garden.",
+    "wordGlossary": {
+      "det": "there",
+      "finns": "are",
+      "många": "many",
+      "fåglar": "birds",
+      "i": "in",
+      "trädgården": "the garden"
+    }
   },
   {
     "id": "sv-na-a1-6",
@@ -63,7 +96,11 @@
     "hints": [
       "It comes after fall."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "winter",
+    "wordGlossary": {
+      "vinter": "winter"
+    }
   },
   {
     "id": "sv-na-a1-7",
@@ -73,7 +110,13 @@
     "correctAnswer": "Solen skiner idag.",
     "hints": [
       "Present continuous for current weather."
-    ]
+    ],
+    "translation": "The sun is shining today.",
+    "wordGlossary": {
+      "solen": "the sun",
+      "skiner": "is shining",
+      "idag": "today"
+    }
   },
   {
     "id": "sv-na-a1-8",
@@ -83,7 +126,14 @@
     "correctAnswer": "Har du några husdjur?",
     "hints": [
       "A simple question about animals at home."
-    ]
+    ],
+    "translation": "Do you have any pets?",
+    "wordGlossary": {
+      "har": "do have",
+      "du": "you",
+      "några": "any",
+      "husdjur": "pets"
+    }
   },
   {
     "id": "sv-na-a1-9",
@@ -93,7 +143,14 @@
     "correctAnswer": "Katten sover på soffan.",
     "hints": [
       "Present continuous for an ongoing action."
-    ]
+    ],
+    "translation": "The cat is sleeping on the couch.",
+    "wordGlossary": {
+      "katten": "the cat",
+      "sover": "is sleeping",
+      "på": "on",
+      "soffan": "the couch"
+    }
   },
   {
     "id": "sv-na-a1-10",
@@ -107,7 +164,15 @@
     "acceptedAnswers": [
       "Jag promenerade i skogen igår.",
       "Jag tog en promenad i skogen igår."
-    ]
+    ],
+    "translation": "I walked in the forest yesterday.",
+    "wordGlossary": {
+      "jag": "I",
+      "gick": "walked",
+      "i": "in",
+      "skogen": "the forest",
+      "igår": "yesterday"
+    }
   },
   {
     "level": "a1",
@@ -117,7 +182,16 @@
     "hints": [
       "Simple past observation."
     ],
-    "id": "sv-na-a1-39"
+    "id": "sv-na-a1-39",
+    "translation": "I saw a bird in the park.",
+    "wordGlossary": {
+      "jag": "I",
+      "såg": "saw",
+      "en": "a",
+      "fågel": "bird",
+      "i": "in",
+      "parken": "the park"
+    }
   },
   {
     "level": "a1",
@@ -128,7 +202,14 @@
       "Basic description."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-na-a1-40"
+    "id": "sv-na-a1-40",
+    "translation": "The forest is very quiet.",
+    "wordGlossary": {
+      "skogen": "the forest",
+      "är": "is",
+      "mycket": "very",
+      "tyst": "quiet"
+    }
   },
   {
     "level": "a1",
@@ -139,7 +220,14 @@
       "Starter question."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-na-a1-41"
+    "id": "sv-na-a1-41",
+    "translation": "Which animal is this?",
+    "wordGlossary": {
+      "vilket": "which",
+      "djur": "animal",
+      "är": "is",
+      "detta": "this"
+    }
   },
   {
     "id": "sv-na-a2",
@@ -149,7 +237,20 @@
     "correctAnswer": "Det har varit ovanligt varmt för denna tid på året.",
     "hints": [
       "Present perfect for a situation up to now; 'unusually' suggests contrast with normal."
-    ]
+    ],
+    "translation": "It has been unusually warm for this time of year.",
+    "wordGlossary": {
+      "det": "it",
+      "har": "has",
+      "varit": "been",
+      "ovanligt": "unusually",
+      "varmt": "warm",
+      "för": "for",
+      "denna": "this",
+      "tid": "time",
+      "på": "of",
+      "året": "the year"
+    }
   },
   {
     "id": "sv-na-a2-2",
@@ -159,7 +260,21 @@
     "correctAnswer": "Vad är den bästa tiden på året för att se norrskenet?",
     "hints": [
       "A question about natural phenomena and timing."
-    ]
+    ],
+    "translation": "What is the best time of year to see the northern lights?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "den": "the",
+      "bästa": "best",
+      "tiden": "time",
+      "på": "of",
+      "året": "the year",
+      "för": "for",
+      "att": "to",
+      "se": "see",
+      "norrskenet": "the northern lights"
+    }
   },
   {
     "id": "sv-na-a2-3",
@@ -172,7 +287,19 @@
     ],
     "acceptedAnswers": [
       "Ån har svämmat över efter flera dagars kraftigt regn."
-    ]
+    ],
+    "translation": "The river has overflowed after several days of heavy rain.",
+    "wordGlossary": {
+      "floden": "the river",
+      "har": "has",
+      "svämmat": "overflowed",
+      "över": "overflowed",
+      "efter": "after",
+      "flera": "several",
+      "dagars": "days of",
+      "kraftigt": "heavy",
+      "regn": "rain"
+    }
   },
   {
     "id": "sv-na-a2-4",
@@ -185,7 +312,17 @@
     ],
     "acceptedAnswers": [
       "Jag såg en familj rådjur i parken i morse."
-    ]
+    ],
+    "translation": "I saw a deer family in the park this morning.",
+    "wordGlossary": {
+      "jag": "I",
+      "såg": "saw",
+      "en": "a",
+      "hjortfamilj": "deer family",
+      "i": "in",
+      "parken": "the park",
+      "morse": "this morning"
+    }
   },
   {
     "id": "sv-na-a2-5",
@@ -195,7 +332,18 @@
     "correctAnswer": "Finns det några farliga djur i detta område?",
     "hints": [
       "A practical question when in nature."
-    ]
+    ],
+    "translation": "Are there any dangerous animals in this area?",
+    "wordGlossary": {
+      "finns": "are",
+      "det": "there",
+      "några": "any",
+      "farliga": "dangerous",
+      "djur": "animals",
+      "i": "in",
+      "detta": "this",
+      "område": "area"
+    }
   },
   {
     "id": "sv-na-a2-6",
@@ -205,7 +353,18 @@
     "correctAnswer": "Stormen orsakade skador på flera träd i området.",
     "hints": [
       "'Caused damage to' = harmed or destroyed."
-    ]
+    ],
+    "translation": "The storm caused damage to several trees in the area.",
+    "wordGlossary": {
+      "stormen": "the storm",
+      "orsakade": "caused",
+      "skador": "damage",
+      "på": "to",
+      "flera": "several",
+      "träd": "trees",
+      "i": "in",
+      "området": "the area"
+    }
   },
   {
     "id": "sv-na-a2-7",
@@ -218,7 +377,20 @@
     ],
     "acceptedAnswers": [
       "Jag återvinner mitt skräp för att hjälpa till att skydda miljön."
-    ]
+    ],
+    "translation": "I sort my garbage to help protect the environment.",
+    "wordGlossary": {
+      "jag": "I",
+      "källsorterar": "sort my garbage",
+      "mina": "my",
+      "sopor": "garbage",
+      "för": "in order",
+      "att": "to",
+      "hjälpa": "help",
+      "till": "help",
+      "skydda": "protect",
+      "miljön": "the environment"
+    }
   },
   {
     "id": "sv-na-a2-8",
@@ -231,7 +403,19 @@
     ],
     "acceptedAnswers": [
       "Hur ofta tar du promenader på landet?"
-    ]
+    ],
+    "translation": "How often do you go out and walk in the countryside?",
+    "wordGlossary": {
+      "hur": "how",
+      "ofta": "often",
+      "går": "go",
+      "du": "you",
+      "ut": "out",
+      "och": "and",
+      "promenerar": "walk",
+      "på": "in",
+      "landet": "the countryside"
+    }
   },
   {
     "id": "sv-na-a2-9",
@@ -241,7 +425,17 @@
     "correctAnswer": "Valar är de största däggdjuren på jorden.",
     "hints": [
       "State a scientific fact using the superlative."
-    ]
+    ],
+    "translation": "Whales are the largest mammals on Earth.",
+    "wordGlossary": {
+      "valar": "whales",
+      "är": "are",
+      "de": "the",
+      "största": "largest",
+      "däggdjuren": "mammals",
+      "på": "on",
+      "jorden": "Earth"
+    }
   },
   {
     "id": "sv-na-a2-10",
@@ -254,7 +448,16 @@
     ],
     "acceptedAnswers": [
       "Vi planterade ett grönsaksland i våras."
-    ]
+    ],
+    "translation": "We laid out a kitchen garden this spring.",
+    "wordGlossary": {
+      "vi": "we",
+      "anlade": "laid out",
+      "en": "a",
+      "köksträdgård": "kitchen garden",
+      "i": "this spring",
+      "våras": "this spring"
+    }
   },
   {
     "level": "a2",
@@ -264,7 +467,16 @@
     "hints": [
       "Past action with nature theme."
     ],
-    "id": "sv-na-a2-49"
+    "id": "sv-na-a2-49",
+    "translation": "We planted trees near our school.",
+    "wordGlossary": {
+      "vi": "we",
+      "planterade": "planted",
+      "träd": "trees",
+      "nära": "near",
+      "vår": "our",
+      "skola": "school"
+    }
   },
   {
     "level": "a2",
@@ -275,7 +487,16 @@
       "Comparative sentence."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-na-a2-50"
+    "id": "sv-na-a2-50",
+    "translation": "This river is cleaner than before.",
+    "wordGlossary": {
+      "denna": "this",
+      "flod": "river",
+      "är": "is",
+      "renare": "cleaner",
+      "än": "than",
+      "tidigare": "before"
+    }
   },
   {
     "level": "a2",
@@ -293,7 +514,15 @@
       "vilt",
       "vildmark"
     ],
-    "translation": "How can we protect wild animals?"
+    "translation": "How can we protect wild animals?",
+    "wordGlossary": {
+      "hur": "how",
+      "kan": "can",
+      "vi": "we",
+      "skydda": "protect",
+      "vilda": "wild",
+      "djur": "animals"
+    }
   },
   {
     "id": "sv-na-b1",
@@ -303,7 +532,25 @@
     "correctAnswer": "Avskogning är en av de främsta orsakerna till att många hotade arter förlorar sina livsmiljöer.",
     "hints": [
       "'Deforestation' = clearing forests; 'habitat loss' = destruction of animal living spaces."
-    ]
+    ],
+    "translation": "Deforestation is one of the main causes for many threatened species losing their habitats.",
+    "wordGlossary": {
+      "avskogning": "deforestation",
+      "är": "is",
+      "en": "one",
+      "av": "of",
+      "de": "the",
+      "främsta": "main",
+      "orsakerna": "causes",
+      "till": "for",
+      "att": "that",
+      "många": "many",
+      "hotade": "threatened",
+      "arter": "species",
+      "förlorar": "losing",
+      "sina": "their",
+      "livsmiljöer": "habitats"
+    }
   },
   {
     "id": "sv-na-b1-2",
@@ -313,7 +560,23 @@
     "correctAnswer": "Jag har nyligen blivit mer medveten om effekten av min kost på koldioxidutsläpp.",
     "hints": [
       "Present perfect with 'recently' for a new awareness."
-    ]
+    ],
+    "translation": "I have recently become more aware of the effect of my diet on carbon emissions.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "nyligen": "recently",
+      "blivit": "become",
+      "mer": "more",
+      "medveten": "aware",
+      "om": "of",
+      "effekten": "the effect",
+      "av": "of",
+      "min": "my",
+      "kost": "diet",
+      "på": "on",
+      "koldioxidutsläpp": "carbon emissions"
+    }
   },
   {
     "id": "sv-na-b1-3",
@@ -323,7 +586,20 @@
     "correctAnswer": "Vilka åtgärder vidtas lokalt för att skydda pollinerare som bin?",
     "hints": [
       "'Pollinators' = animals that help plants reproduce; 'measures' = actions taken."
-    ]
+    ],
+    "translation": "What measures are being taken locally to protect pollinators like bees?",
+    "wordGlossary": {
+      "vilka": "what",
+      "åtgärder": "measures",
+      "vidtas": "are taken",
+      "lokalt": "locally",
+      "för": "in order",
+      "att": "to",
+      "skydda": "protect",
+      "pollinerare": "pollinators",
+      "som": "like",
+      "bin": "bees"
+    }
   },
   {
     "id": "sv-na-b1-4",
@@ -333,7 +609,23 @@
     "correctAnswer": "Projekt för återförvildning syftar till att återställa naturliga ekosystem genom att återinföra inhemska arter.",
     "hints": [
       "'Rewilding' = allowing nature to recover; 'native species' = animals or plants originally from an area."
-    ]
+    ],
+    "translation": "Rewilding projects aim to restore natural ecosystems by reintroducing native species.",
+    "wordGlossary": {
+      "projekt": "projects",
+      "för": "for",
+      "återförvildning": "rewilding",
+      "syftar": "aim",
+      "till": "to",
+      "att": "to",
+      "återställa": "restore",
+      "naturliga": "natural",
+      "ekosystem": "ecosystems",
+      "genom": "by",
+      "återinföra": "reintroducing",
+      "inhemska": "native",
+      "arter": "species"
+    }
   },
   {
     "id": "sv-na-b1-5",
@@ -343,7 +635,15 @@
     "correctAnswer": "Fåglarnas migrationsmönster störs av klimatförändringarna.",
     "hints": [
       "Passive present continuous for an ongoing process."
-    ]
+    ],
+    "translation": "The birds' migration patterns are disrupted by climate change.",
+    "wordGlossary": {
+      "fåglarnas": "the birds'",
+      "migrationsmönster": "migration patterns",
+      "störs": "are disrupted",
+      "av": "by",
+      "klimatförändringarna": "climate change"
+    }
   },
   {
     "id": "sv-na-b1-6",
@@ -353,7 +653,24 @@
     "correctAnswer": "Tycker du att grönområden i städer har en mätbar effekt på den psykiska hälsan?",
     "hints": [
       "'Green spaces' = parks and gardens; 'measurable effect' = a quantifiable impact."
-    ]
+    ],
+    "translation": "Do you think that green spaces in cities have a measurable effect on mental health?",
+    "wordGlossary": {
+      "tycker": "think",
+      "du": "you",
+      "att": "that",
+      "grönområden": "green spaces",
+      "i": "in",
+      "städer": "cities",
+      "har": "have",
+      "en": "a",
+      "mätbar": "measurable",
+      "effekt": "effect",
+      "på": "on",
+      "den": "the",
+      "psykiska": "mental",
+      "hälsan": "health"
+    }
   },
   {
     "id": "sv-na-b1-7",
@@ -363,7 +680,26 @@
     "correctAnswer": "Havet absorberar cirka en fjärdedel av alla koldioxidutsläpp och spelar en viktig roll för att reglera klimatet.",
     "hints": [
       "'Absorbs' = takes in; 'vital role' = essential function."
-    ]
+    ],
+    "translation": "The ocean absorbs about a quarter of all carbon emissions and plays an important role in regulating the climate.",
+    "wordGlossary": {
+      "havet": "the ocean",
+      "absorberar": "absorbs",
+      "cirka": "about",
+      "en": "a",
+      "fjärdedel": "quarter",
+      "av": "of",
+      "alla": "all",
+      "koldioxidutsläpp": "carbon emissions",
+      "och": "and",
+      "spelar": "plays",
+      "viktig": "important",
+      "roll": "role",
+      "för": "to",
+      "att": "to",
+      "reglera": "regulate",
+      "klimatet": "the climate"
+    }
   },
   {
     "id": "sv-na-b1-8",
@@ -374,7 +710,23 @@
     "hints": [
       "'Stare' (plural 'starar') = starling; Swedes describe their swirling flight as 'dansa'."
     ],
-    "culturalNote": "In late summer and fall, huge flocks of starlings gather in southern Sweden, especially in Skåne, and perform swirling aerial displays before migrating."
+    "culturalNote": "In late summer and fall, huge flocks of starlings gather in southern Sweden, especially in Skåne, and perform swirling aerial displays before migrating.",
+    "translation": "I was lucky enough to see a large flock of starlings dancing at dusk.",
+    "wordGlossary": {
+      "jag": "I",
+      "hade": "had",
+      "turen": "the luck",
+      "att": "to",
+      "få": "get",
+      "se": "see",
+      "en": "a",
+      "stor": "large",
+      "flock": "flock",
+      "starar": "starlings",
+      "dansa": "dance",
+      "i": "in",
+      "skymningen": "the dusk"
+    }
   },
   {
     "id": "sv-na-b1-9",
@@ -384,7 +736,23 @@
     "correctAnswer": "Plastföroreningar i havet utgör ett allvarligt hot mot det marina livet och näringskedjorna.",
     "hints": [
       "'Poses a threat' = presents a danger; 'marine life' = living organisms in the sea."
-    ]
+    ],
+    "translation": "Plastic pollution in the ocean poses a serious threat to marine life and food chains.",
+    "wordGlossary": {
+      "plastföroreningar": "plastic pollution",
+      "i": "in",
+      "havet": "the ocean",
+      "utgör": "poses",
+      "ett": "a",
+      "allvarligt": "serious",
+      "hot": "threat",
+      "mot": "to",
+      "det": "the",
+      "marina": "marine",
+      "livet": "life",
+      "och": "and",
+      "näringskedjorna": "the food chains"
+    }
   },
   {
     "id": "sv-na-b1-10",
@@ -396,7 +764,29 @@
       "List specific, concrete actions."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I try to cut down on single-use plastics, eat less meat, and walk or cycle instead of driving."
+    "answerEnglish": "I try to cut down on single-use plastics, eat less meat, and walk or cycle instead of driving.",
+    "translation": "I try to cut down on single-use plastics, eat less meat, and walk or cycle instead of taking the car.",
+    "wordGlossary": {
+      "jag": "I",
+      "försöker": "try",
+      "dra": "cut down on",
+      "ner": "cut down on",
+      "på": "cut down on",
+      "engångsplast": "single-use plastic",
+      "äta": "eat",
+      "mindre": "less",
+      "kött": "meat",
+      "och": "and",
+      "gå": "walk",
+      "eller": "or",
+      "cykla": "cycle",
+      "i": "instead of",
+      "stället": "instead of",
+      "för": "instead of",
+      "att": "to",
+      "ta": "take",
+      "bilen": "the car"
+    }
   },
   {
     "level": "b1",
@@ -406,7 +796,19 @@
     "hints": [
       "Key environmental phrase."
     ],
-    "id": "sv-na-b1-59"
+    "id": "sv-na-b1-59",
+    "translation": "Protecting habitats is crucial for biodiversity.",
+    "wordGlossary": {
+      "att": "to",
+      "skydda": "protect",
+      "livsmiljöer": "habitats",
+      "är": "is",
+      "avgörande": "crucial",
+      "för": "for",
+      "den": "the",
+      "biologiska": "biodiversity",
+      "mångfalden": "biodiversity"
+    }
   },
   {
     "level": "b1",
@@ -417,7 +819,19 @@
       "Personal impact sentence."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-na-b1-60"
+    "id": "sv-na-b1-60",
+    "translation": "I started reducing plastic waste to help marine life.",
+    "wordGlossary": {
+      "jag": "I",
+      "började": "started",
+      "minska": "reduce",
+      "plastavfall": "plastic waste",
+      "för": "to",
+      "att": "to",
+      "hjälpa": "help",
+      "marint": "marine",
+      "liv": "life"
+    }
   },
   {
     "level": "b1",
@@ -435,7 +849,14 @@
       "låter",
       "ger"
     ],
-    "translation": "What makes animal populations decline?"
+    "translation": "What makes animal populations decline?",
+    "wordGlossary": {
+      "vad": "what",
+      "får": "makes",
+      "djurpopulationer": "animal populations",
+      "att": "to",
+      "minska": "decrease"
+    }
   },
   {
     "id": "sv-na-b2",
@@ -445,7 +866,23 @@
     "correctAnswer": "Det sjätte massutdöendet, främst orsakat av mänsklig aktivitet, är redan i full gång.",
     "hints": [
       "'Mass extinction' = widespread species die-off; 'well underway' = already in progress."
-    ]
+    ],
+    "translation": "The sixth mass extinction, primarily caused by human activity, is already well underway.",
+    "wordGlossary": {
+      "det": "the",
+      "sjätte": "sixth",
+      "massutdöendet": "mass extinction",
+      "främst": "primarily",
+      "orsakat": "caused",
+      "av": "by",
+      "mänsklig": "human",
+      "aktivitet": "activity",
+      "är": "is",
+      "redan": "already",
+      "i": "well underway",
+      "full": "well underway",
+      "gång": "well underway"
+    }
   },
   {
     "id": "sv-na-b2-2",
@@ -455,7 +892,21 @@
     "correctAnswer": "I vilken utsträckning kan teknisk innovation mildra effekterna av antropogena klimatförändringar?",
     "hints": [
       "'Anthropogenic' = caused by human activity; 'mitigating' = reducing the severity of."
-    ]
+    ],
+    "translation": "To what extent can technological innovation mitigate the impacts of anthropogenic climate change?",
+    "wordGlossary": {
+      "i": "to",
+      "vilken": "what",
+      "utsträckning": "extent",
+      "kan": "can",
+      "teknisk": "technological",
+      "innovation": "innovation",
+      "mildra": "mitigate",
+      "effekterna": "the impacts",
+      "av": "of",
+      "antropogena": "anthropogenic",
+      "klimatförändringar": "climate change"
+    }
   },
   {
     "id": "sv-na-b2-3",
@@ -468,7 +919,21 @@
     ],
     "acceptedAnswers": [
       "Brytpunkter i klimatsystemet – som att permafrosten tinar – kan utlösa oåterkalleliga återkopplingseffekter."
-    ]
+    ],
+    "translation": "Tipping points in the climate system – such as thawing permafrost – can trigger irreversible feedback loops.",
+    "wordGlossary": {
+      "tipppunkter": "tipping points",
+      "i": "in",
+      "klimatsystemet": "the climate system",
+      "som": "such as",
+      "att": "that",
+      "permafrosten": "the permafrost",
+      "tinar": "thaws",
+      "kan": "can",
+      "utlösa": "trigger",
+      "oåterkalleliga": "irreversible",
+      "återkopplingseffekter": "feedback loops"
+    }
   },
   {
     "id": "sv-na-b2-4",
@@ -478,7 +943,24 @@
     "correctAnswer": "Förlusten av biologisk mångfald undergräver de ekosystemtjänster som jordbrukets produktivitet och vattenförsörjningen bygger på.",
     "hints": [
       "'Ecosystem services' = benefits humans receive from nature; 'underpin' = support from below."
-    ]
+    ],
+    "translation": "The loss of biodiversity undermines the ecosystem services upon which agricultural productivity and water supply depend.",
+    "wordGlossary": {
+      "förlusten": "the loss",
+      "av": "of",
+      "biologisk": "biodiversity",
+      "mångfald": "biodiversity",
+      "undergräver": "undermines",
+      "de": "the",
+      "ekosystemtjänster": "ecosystem services",
+      "som": "which",
+      "jordbrukets": "agricultural",
+      "produktivitet": "productivity",
+      "och": "and",
+      "vattenförsörjningen": "the water supply",
+      "bygger": "builds",
+      "på": "upon"
+    }
   },
   {
     "id": "sv-na-b2-5",
@@ -488,7 +970,22 @@
     "correctAnswer": "Försiktighetsprincipen innebär att brist på vetenskaplig säkerhet inte ska fördröja miljöskyddande åtgärder.",
     "hints": [
       "'Precautionary principle' = act to prevent harm even without complete proof."
-    ]
+    ],
+    "translation": "The precautionary principle means that a lack of scientific certainty should not delay environmental protection measures.",
+    "wordGlossary": {
+      "försiktighetsprincipen": "the precautionary principle",
+      "innebär": "means",
+      "att": "that",
+      "brist": "lack",
+      "på": "of",
+      "vetenskaplig": "scientific",
+      "säkerhet": "certainty",
+      "inte": "not",
+      "ska": "should",
+      "fördröja": "delay",
+      "miljöskyddande": "environmental protection",
+      "åtgärder": "measures"
+    }
   },
   {
     "id": "sv-na-b2-6",
@@ -498,7 +995,23 @@
     "correctAnswer": "Kan marknadsmekanismer på egen hand hantera externa miljöeffekter effektivt, eller krävs statliga ingripanden?",
     "hints": [
       "'Externalities' = costs or benefits not reflected in market prices; 'market mechanisms' = price signals and incentives."
-    ]
+    ],
+    "translation": "Can market mechanisms on their own effectively handle external environmental effects, or are state interventions required?",
+    "wordGlossary": {
+      "kan": "can",
+      "marknadsmekanismer": "market mechanisms",
+      "på": "on their own",
+      "egen": "on their own",
+      "hand": "on their own",
+      "hantera": "handle",
+      "externa": "external",
+      "miljöeffekter": "environmental effects",
+      "effektivt": "effectively",
+      "eller": "or",
+      "krävs": "are required",
+      "statliga": "state",
+      "ingripanden": "interventions"
+    }
   },
   {
     "id": "sv-na-b2-7",
@@ -508,7 +1021,25 @@
     "correctAnswer": "Djuphavets ekosystem är fortfarande dåligt utforskade, men hotas allt mer av resursutvinning och varmare hav.",
     "hints": [
       "'Resource extraction' = mining or drilling; 'yet' here means 'but also'."
-    ]
+    ],
+    "translation": "The deep sea ecosystems are still poorly explored, but are increasingly threatened by resource extraction and warmer seas.",
+    "wordGlossary": {
+      "djuphavets": "of the deep sea",
+      "ekosystem": "ecosystems",
+      "är": "are",
+      "fortfarande": "still",
+      "dåligt": "poorly",
+      "utforskade": "explored",
+      "men": "but",
+      "hotas": "are threatened",
+      "allt": "increasingly",
+      "mer": "increasingly",
+      "av": "by",
+      "resursutvinning": "resource extraction",
+      "och": "and",
+      "varmare": "warmer",
+      "hav": "seas"
+    }
   },
   {
     "id": "sv-na-b2-8",
@@ -518,7 +1049,26 @@
     "correctAnswer": "Djupekologin, som filosofisk tradition, hävdar att naturen har ett egenvärde oberoende av sin nytta för människan.",
     "hints": [
       "'Deep ecology' = a philosophy that values nature for its own sake; 'intrinsic value' = value in itself."
-    ]
+    ],
+    "translation": "Deep ecology, as a philosophical tradition, argues that nature has intrinsic value independently of its usefulness to humans.",
+    "wordGlossary": {
+      "djupekologin": "deep ecology",
+      "som": "as",
+      "filosofisk": "philosophical",
+      "tradition": "tradition",
+      "hävdar": "argues",
+      "att": "that",
+      "naturen": "nature",
+      "har": "has",
+      "ett": "an",
+      "egenvärde": "intrinsic value",
+      "oberoende": "independently",
+      "av": "of",
+      "sin": "its",
+      "nytta": "usefulness",
+      "för": "to",
+      "människan": "humans"
+    }
   },
   {
     "level": "b2",
@@ -528,7 +1078,18 @@
     "hints": [
       "Advanced environmental vocabulary."
     ],
-    "id": "sv-na-b2-69"
+    "id": "sv-na-b2-69",
+    "translation": "Climate change accelerates loss of habitats in vulnerable ecosystems.",
+    "wordGlossary": {
+      "klimatförändringar": "climate change",
+      "accelererar": "accelerates",
+      "förlust": "loss",
+      "av": "of",
+      "livsmiljöer": "habitats",
+      "i": "in",
+      "sårbara": "vulnerable",
+      "ekosystem": "ecosystems"
+    }
   },
   {
     "level": "b2",
@@ -546,7 +1107,19 @@
       "försörjde",
       "försörjer"
     ],
-    "translation": "Conservation strategies must take into account both ecology and the local population's livelihood."
+    "translation": "Conservation strategies must take into account both ecology and the local population's livelihood.",
+    "wordGlossary": {
+      "bevarandestrategier": "conservation strategies",
+      "måste": "must",
+      "ta": "take",
+      "hänsyn": "account",
+      "till": "into",
+      "både": "both",
+      "ekologin": "ecology",
+      "och": "and",
+      "lokalbefolkningens": "local population's",
+      "försörjning": "livelihood"
+    }
   },
   {
     "level": "b2",
@@ -558,6 +1131,15 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-na-b2-71",
-    "answerEnglish": "Which environmental interventions have the greatest long-term impact?"
+    "answerEnglish": "Which environmental interventions have the greatest long-term impact?",
+    "translation": "Which environmental efforts produce the greatest long-term effect?",
+    "wordGlossary": {
+      "vilka": "which",
+      "miljöinsatser": "environmental efforts",
+      "ger": "produce",
+      "störst": "greatest",
+      "långsiktig": "long-term",
+      "effekt": "effect"
+    }
   }
 ]

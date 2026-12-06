@@ -7,7 +7,13 @@
     "correctAnswer": "Vad heter du?",
     "hints": [
       "'Heta' = to be called; the question word comes first."
-    ]
+    ],
+    "translation": "What is your name?",
+    "wordGlossary": {
+      "vad": "what",
+      "heter": "are called",
+      "du": "you"
+    }
   },
   {
     "id": "sv-co-2",
@@ -20,7 +26,17 @@
     ],
     "acceptedAnswers": [
       "Jag heter Alex och kommer från USA."
-    ]
+    ],
+    "translation": "My name is Alex and I am from the USA.",
+    "wordGlossary": {
+      "jag": "I",
+      "heter": "am called",
+      "alex": "Alex",
+      "och": "and",
+      "är": "am",
+      "från": "from",
+      "usa": "the USA"
+    }
   },
   {
     "id": "sv-co-9",
@@ -34,7 +50,14 @@
     "acceptedAnswers": [
       "Var kommer du ifrån?",
       "Varifrån kommer du?"
-    ]
+    ],
+    "translation": "Where are you from?",
+    "wordGlossary": {
+      "var": "where",
+      "är": "are",
+      "du": "you",
+      "ifrån": "from"
+    }
   },
   {
     "id": "sv-cv-a1-4",
@@ -49,7 +72,16 @@
     "acceptedAnswers": [
       "Kul att träffas.",
       "Trevligt att träffas."
-    ]
+    ],
+    "translation": "I am glad to meet you.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "glad": "glad",
+      "att": "to",
+      "träffa": "meet",
+      "dig": "you"
+    }
   },
   {
     "id": "sv-cv-a1-5",
@@ -61,7 +93,12 @@
       "A word you say when leaving."
     ],
     "exerciseType": "flashcard",
-    "imageUrl": "/images/placeholder.svg"
+    "imageUrl": "/images/placeholder.svg",
+    "translation": "Goodbye",
+    "wordGlossary": {
+      "hej": "goodbye",
+      "då": "goodbye"
+    }
   },
   {
     "id": "sv-cv-a1-6",
@@ -72,7 +109,14 @@
     "hints": [
       "Ask about someone's age."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "How old are you?",
+    "wordGlossary": {
+      "hur": "how",
+      "gammal": "old",
+      "är": "are",
+      "du": "you"
+    }
   },
   {
     "id": "sv-cv-a1-7",
@@ -84,7 +128,14 @@
       "Reply with a friendly greeting."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "Hi, how are you?"
+    "answerEnglish": "Hi, how are you?",
+    "translation": "Hello, how are you?",
+    "wordGlossary": {
+      "hej": "hello",
+      "hur": "how",
+      "mår": "are",
+      "du": "you"
+    }
   },
   {
     "id": "sv-cv-a1-8",
@@ -102,7 +153,12 @@
       "heter",
       "bor"
     ],
-    "translation": "I'm a student."
+    "translation": "I'm a student.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "student": "a student"
+    }
   },
   {
     "id": "sv-cv-a1-9",
@@ -113,7 +169,16 @@
     "hints": [
       "Talk about where you live."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I live in a small town.",
+    "wordGlossary": {
+      "jag": "I",
+      "bor": "live",
+      "i": "in",
+      "en": "a",
+      "liten": "small",
+      "stad": "town"
+    }
   },
   {
     "id": "sv-cv-a1-10",
@@ -123,7 +188,15 @@
     "correctAnswer": "Jag gillar musik och filmer.",
     "hints": [
       "Share your interests simply."
-    ]
+    ],
+    "translation": "I like music and movies.",
+    "wordGlossary": {
+      "jag": "I",
+      "gillar": "like",
+      "musik": "music",
+      "och": "and",
+      "filmer": "movies"
+    }
   },
   {
     "id": "sv-cv-a1-11",
@@ -134,7 +207,11 @@
     "hints": [
       "Which word means someone who lives near you?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "neighbor",
+    "wordGlossary": {
+      "granne": "neighbor"
+    }
   },
   {
     "id": "sv-cv-a1-12",
@@ -148,7 +225,14 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Vi ses imorgon!"
-    ]
+    ],
+    "translation": "See you tomorrow!",
+    "wordGlossary": {
+      "vi": "see you",
+      "ses": "see you",
+      "i": "tomorrow",
+      "morgon": "tomorrow"
+    }
   },
   {
     "level": "a1",
@@ -162,7 +246,14 @@
     "acceptedAnswers": [
       "Trevligt att träffas.",
       "Kul att träffas."
-    ]
+    ],
+    "translation": "Nice to meet you.",
+    "wordGlossary": {
+      "trevligt": "nice",
+      "att": "to",
+      "träffa": "meet",
+      "dig": "you"
+    }
   },
   {
     "level": "a1",
@@ -176,7 +267,14 @@
     "id": "sv-co-a1-50",
     "acceptedAnswers": [
       "Hur mår du i dag?"
-    ]
+    ],
+    "translation": "How are you today?",
+    "wordGlossary": {
+      "hur": "how",
+      "mår": "are",
+      "du": "you",
+      "idag": "today"
+    }
   },
   {
     "level": "a1",
@@ -187,7 +285,14 @@
       "Simple personal information."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-co-a1-51"
+    "id": "sv-co-a1-51",
+    "translation": "I am from Sweden.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "från": "from",
+      "sverige": "Sweden"
+    }
   },
   {
     "id": "sv-co-3",
@@ -201,7 +306,17 @@
     "acceptedAnswers": [
       "Kul att träffas på riktigt.",
       "Trevligt att träffas på riktigt."
-    ]
+    ],
+    "translation": "It is nice to meet you personally.",
+    "wordGlossary": {
+      "det": "it",
+      "är": "is",
+      "trevligt": "nice",
+      "att": "to",
+      "träffa": "meet",
+      "dig": "you",
+      "personligen": "personally"
+    }
   },
   {
     "id": "sv-co-4",
@@ -211,7 +326,16 @@
     "correctAnswer": "Vad brukar du göra på helger?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "What do you usually do on weekends?",
+    "wordGlossary": {
+      "vad": "what",
+      "brukar": "usually",
+      "du": "you",
+      "göra": "do",
+      "på": "on",
+      "helger": "weekends"
+    }
   },
   {
     "id": "sv-co-10",
@@ -224,7 +348,20 @@
     ],
     "acceptedAnswers": [
       "På kvällarna brukar jag läsa eller promenera."
-    ]
+    ],
+    "translation": "I usually spend my evenings reading or taking walks.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "ägna": "spend",
+      "kvällarna": "the evenings",
+      "åt": "to",
+      "att": "to",
+      "läsa": "read",
+      "eller": "or",
+      "ta": "take",
+      "promenader": "walks"
+    }
   },
   {
     "id": "sv-cv-a2-4",
@@ -236,7 +373,17 @@
       "Use the past tense.",
       "Talk about when you arrived."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I moved here two years ago.",
+    "wordGlossary": {
+      "jag": "I",
+      "flyttade": "moved",
+      "hit": "here",
+      "för": "ago",
+      "två": "two",
+      "år": "years",
+      "sedan": "ago"
+    }
   },
   {
     "id": "sv-cv-a2-5",
@@ -254,7 +401,14 @@
       "talat",
       "talande"
     ],
-    "translation": "She speaks three languages fluently."
+    "translation": "She speaks three languages fluently.",
+    "wordGlossary": {
+      "hon": "she",
+      "talar": "speaks",
+      "tre": "three",
+      "språk": "languages",
+      "flytande": "fluently"
+    }
   },
   {
     "id": "sv-cv-a2-6",
@@ -266,7 +420,14 @@
       "Answer with your job."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I work as an engineer."
+    "answerEnglish": "I work as an engineer.",
+    "translation": "I work as an engineer.",
+    "wordGlossary": {
+      "jag": "I",
+      "jobbar": "work",
+      "som": "as",
+      "ingenjör": "engineer"
+    }
   },
   {
     "id": "sv-cv-a2-7",
@@ -281,7 +442,16 @@
     "acceptedAnswers": [
       "Har du några syskon?",
       "Har du syskon?"
-    ]
+    ],
+    "translation": "Do you have any brothers or sisters?",
+    "wordGlossary": {
+      "har": "have",
+      "du": "you",
+      "några": "any",
+      "bröder": "brothers",
+      "eller": "or",
+      "systrar": "sisters"
+    }
   },
   {
     "id": "sv-cv-a2-8",
@@ -292,7 +462,16 @@
     "hints": [
       "Swedish distinguishes 'morföräldrar' (mother's parents) and 'farföräldrar' (father's parents)."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I visited my grandparents last summer.",
+    "wordGlossary": {
+      "jag": "I",
+      "besökte": "visited",
+      "mina": "my",
+      "morföräldrar": "grandparents",
+      "i": "last",
+      "somras": "summer"
+    }
   },
   {
     "id": "sv-cv-a2-9",
@@ -303,7 +482,12 @@
     "hints": [
       "An activity you enjoy in your free time."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "a hobby",
+    "wordGlossary": {
+      "en": "a",
+      "hobby": "hobby"
+    }
   },
   {
     "id": "sv-cv-a2-10",
@@ -314,7 +498,11 @@
     "hints": [
       "Which word means not common or typical?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "unusual",
+    "wordGlossary": {
+      "ovanlig": "unusual"
+    }
   },
   {
     "id": "sv-cv-a2-11",
@@ -324,7 +512,17 @@
     "correctAnswer": "Vi träffades på en fest förra månaden.",
     "hints": [
       "Use the past tense of 'meet'."
-    ]
+    ],
+    "translation": "We met at a party last month.",
+    "wordGlossary": {
+      "vi": "we",
+      "träffades": "met",
+      "på": "at",
+      "en": "a",
+      "fest": "party",
+      "förra": "last",
+      "månaden": "month"
+    }
   },
   {
     "id": "sv-cv-a2-12",
@@ -335,7 +533,16 @@
     "hints": [
       "Use present perfect for duration."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "How long have you lived here?",
+    "wordGlossary": {
+      "hur": "how",
+      "länge": "long",
+      "har": "have",
+      "du": "you",
+      "bott": "lived",
+      "här": "here"
+    }
   },
   {
     "level": "a2",
@@ -349,7 +556,17 @@
     "acceptedAnswers": [
       "Ursäkta, jag uppfattade inte det.",
       "Förlåt, jag uppfattade inte det."
-    ]
+    ],
+    "translation": "Sorry, I didn't hear what you said.",
+    "wordGlossary": {
+      "förlåt": "sorry",
+      "jag": "I",
+      "hörde": "heard",
+      "inte": "not",
+      "vad": "what",
+      "du": "you",
+      "sa": "said"
+    }
   },
   {
     "level": "a2",
@@ -360,7 +577,15 @@
       "Useful listening support."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-co-a2-58"
+    "id": "sv-co-a2-58",
+    "translation": "Can you speak a little slower?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "prata": "speak",
+      "lite": "a little",
+      "långsammare": "slower"
+    }
   },
   {
     "level": "a2",
@@ -378,7 +603,15 @@
       "brukade",
       "brukat"
     ],
-    "translation": "What do you usually do after work?"
+    "translation": "What do you usually do after work?",
+    "wordGlossary": {
+      "vad": "what",
+      "brukar": "usually",
+      "du": "you",
+      "göra": "do",
+      "efter": "after",
+      "jobbet": "work"
+    }
   },
   {
     "id": "sv-co-5",
@@ -388,7 +621,19 @@
     "correctAnswer": "Jag tycker om att prata om böcker och aktuella händelser.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "I like to talk about books and current events.",
+    "wordGlossary": {
+      "jag": "I",
+      "tycker": "like",
+      "om": "to",
+      "att": "to",
+      "prata": "talk",
+      "böcker": "books",
+      "och": "and",
+      "aktuella": "current",
+      "händelser": "events"
+    }
   },
   {
     "id": "sv-co-6",
@@ -402,7 +647,17 @@
     "acceptedAnswers": [
       "Enligt min mening är regelbundenhet viktigare än intensitet.",
       "Jag tycker att kontinuitet är viktigare än intensitet."
-    ]
+    ],
+    "translation": "In my opinion, continuity is more important than intensity.",
+    "wordGlossary": {
+      "enligt": "in my opinion",
+      "mig": "in my opinion",
+      "är": "is",
+      "kontinuitet": "continuity",
+      "viktigare": "more important",
+      "än": "than",
+      "intensitet": "intensity"
+    }
   },
   {
     "id": "sv-co-11",
@@ -412,7 +667,17 @@
     "correctAnswer": "Vilka ämnen tycker du om att diskutera?",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "What subjects do you like to discuss?",
+    "wordGlossary": {
+      "vilka": "what",
+      "ämnen": "subjects",
+      "tycker": "like",
+      "du": "you",
+      "om": "to",
+      "att": "to",
+      "diskutera": "discuss"
+    }
   },
   {
     "id": "sv-cv-b1-4",
@@ -427,7 +692,20 @@
     "acceptedAnswers": [
       "Jag var väldigt blyg förr, men jag har blivit mer utåtriktad.",
       "Jag brukade vara väldigt blyg, men jag har blivit mer utåtriktad."
-    ]
+    ],
+    "translation": "I used to be very shy, but I have become more outgoing.",
+    "wordGlossary": {
+      "förr": "before",
+      "var": "was",
+      "jag": "I",
+      "väldigt": "very",
+      "blyg": "shy",
+      "men": "but",
+      "har": "have",
+      "blivit": "become",
+      "mer": "more",
+      "utåtriktad": "outgoing"
+    }
   },
   {
     "id": "sv-cv-b1-5",
@@ -445,7 +723,17 @@
       "var",
       "blev"
     ],
-    "translation": "I would have come along if I had been free."
+    "translation": "I would have come along if I had been free.",
+    "wordGlossary": {
+      "jag": "I",
+      "hade": "had",
+      "följt": "come",
+      "med": "along",
+      "er": "you",
+      "om": "if",
+      "varit": "been",
+      "ledig": "free"
+    }
   },
   {
     "id": "sv-cv-b1-6",
@@ -457,7 +745,22 @@
       "Express a balanced opinion."
     ],
     "exerciseType": "dialogue_turn",
-    "answerEnglish": "I think it's interesting, although I have some concerns."
+    "answerEnglish": "I think it's interesting, although I have some concerns.",
+    "translation": "I think it is interesting, even though I have some objections.",
+    "wordGlossary": {
+      "jag": "I",
+      "tycker": "think",
+      "att": "that",
+      "den": "it",
+      "är": "is",
+      "intressant": "interesting",
+      "även": "even",
+      "om": "though",
+      "har": "have",
+      "en": "some",
+      "del": "some",
+      "invändningar": "objections"
+    }
   },
   {
     "id": "sv-cv-b1-7",
@@ -468,7 +771,14 @@
     "hints": [
       "'Catch up' means to talk and share news."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "We ought to see each other more often.",
+    "wordGlossary": {
+      "vi": "we",
+      "borde": "ought to",
+      "ses": "meet",
+      "oftare": "more often"
+    }
   },
   {
     "id": "sv-cv-b1-8",
@@ -479,7 +789,17 @@
     "hints": [
       "'Ha tänkt' + infinitive = to have been meaning to."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I have been meaning to call you all week.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "tänkt": "intended",
+      "ringa": "call",
+      "dig": "you",
+      "hela": "all",
+      "veckan": "week"
+    }
   },
   {
     "id": "sv-cv-b1-9",
@@ -490,7 +810,11 @@
     "hints": [
       "Which word describes a situation that feels uncomfortable?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "embarrassing",
+    "wordGlossary": {
+      "pinsam": "embarrassing"
+    }
   },
   {
     "id": "sv-cv-b1-10",
@@ -501,7 +825,12 @@
     "hints": [
       "To stop someone while they are speaking."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to interrupt",
+    "wordGlossary": {
+      "att": "to",
+      "avbryta": "interrupt"
+    }
   },
   {
     "id": "sv-cv-b1-11",
@@ -514,7 +843,20 @@
     ],
     "acceptedAnswers": [
       "Men jag ser din poäng och håller delvis med."
-    ]
+    ],
+    "translation": "But I understand what you mean and partly agree.",
+    "wordGlossary": {
+      "men": "but",
+      "jag": "I",
+      "förstår": "understand",
+      "hur": "how",
+      "du": "you",
+      "menar": "mean",
+      "och": "and",
+      "håller": "agree",
+      "delvis": "partly",
+      "med": "agree"
+    }
   },
   {
     "id": "sv-cv-b1-12",
@@ -529,7 +871,14 @@
     "acceptedAnswers": [
       "Kan vi byta ämne, tack?",
       "Kan vi prata om något annat?"
-    ]
+    ],
+    "translation": "Can we change the subject?",
+    "wordGlossary": {
+      "kan": "can",
+      "vi": "we",
+      "byta": "change",
+      "ämne": "subject"
+    }
   },
   {
     "level": "b1",
@@ -543,7 +892,19 @@
     "acceptedAnswers": [
       "Jag förstår hur du menar, men jag har en annan åsikt.",
       "Jag förstår hur du tänker, men jag tycker annorlunda."
-    ]
+    ],
+    "translation": "I see your point, but I have a different opinion.",
+    "wordGlossary": {
+      "jag": "I",
+      "ser": "see",
+      "din": "your",
+      "poäng": "point",
+      "men": "but",
+      "har": "have",
+      "en": "a",
+      "annan": "different",
+      "åsikt": "opinion"
+    }
   },
   {
     "level": "b1",
@@ -554,7 +915,17 @@
       "Follow-up question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-co-b1-66"
+    "id": "sv-co-b1-66",
+    "translation": "What made you decide on that?",
+    "wordGlossary": {
+      "vad": "what",
+      "fick": "made",
+      "dig": "you",
+      "att": "to",
+      "bestämma": "decide",
+      "för": "on",
+      "det": "that"
+    }
   },
   {
     "level": "b1",
@@ -572,7 +943,18 @@
       "slappnat",
       "slappna"
     ],
-    "translation": "I felt nervous at first, then I relaxed."
+    "translation": "I felt nervous at first, then I relaxed.",
+    "wordGlossary": {
+      "jag": "I",
+      "kände": "felt",
+      "mig": "myself",
+      "nervös": "nervous",
+      "i": "at",
+      "början": "first",
+      "sedan": "then",
+      "slappnade": "relaxed",
+      "av": "relaxed"
+    }
   },
   {
     "id": "sv-co-7",
@@ -585,7 +967,21 @@
     ],
     "acceptedAnswers": [
       "Jag var blyg förr, men nu uttrycker jag mina idéer med självförtroende."
-    ]
+    ],
+    "translation": "Previously I was shy, but now I express my ideas with confidence.",
+    "wordGlossary": {
+      "förr": "previously",
+      "var": "was",
+      "jag": "I",
+      "blyg": "shy",
+      "men": "but",
+      "nu": "now",
+      "uttrycker": "express",
+      "mina": "my",
+      "idéer": "ideas",
+      "med": "with",
+      "självförtroende": "confidence"
+    }
   },
   {
     "id": "sv-co-8",
@@ -598,7 +994,20 @@
     ],
     "acceptedAnswers": [
       "Även om vi inte håller med varandra respekterar jag din syn på saken."
-    ]
+    ],
+    "translation": "Even if we disagree, I respect your perspective.",
+    "wordGlossary": {
+      "även": "even",
+      "om": "if",
+      "vi": "we",
+      "inte": "not",
+      "är": "are",
+      "överens": "agreeing",
+      "respekterar": "respect",
+      "jag": "I",
+      "ditt": "your",
+      "perspektiv": "perspective"
+    }
   },
   {
     "id": "sv-co-12",
@@ -608,7 +1017,19 @@
     "correctAnswer": "Jag uppskattar ärliga konversationer, även när de är svåra.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I appreciate honest conversations, even when they are difficult.",
+    "wordGlossary": {
+      "jag": "I",
+      "uppskattar": "appreciate",
+      "ärliga": "honest",
+      "konversationer": "conversations",
+      "även": "even",
+      "när": "when",
+      "de": "they",
+      "är": "are",
+      "svåra": "difficult"
+    }
   },
   {
     "id": "sv-cv-b2-4",
@@ -619,7 +1040,21 @@
     "hints": [
       "Use 'it strikes me that' for a reflective observation."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "It strikes me that we have more in common than we first thought.",
+    "wordGlossary": {
+      "det": "it",
+      "slår": "strikes",
+      "mig": "me",
+      "att": "that",
+      "vi": "we",
+      "har": "have",
+      "mer": "more",
+      "gemensamt": "in common",
+      "än": "than",
+      "först": "first",
+      "trodde": "thought"
+    }
   },
   {
     "id": "sv-cv-b2-5",
@@ -637,7 +1072,17 @@
       "kommunicera",
       "kommunicerar"
     ],
-    "translation": "If she had communicated more clearly, the misunderstanding wouldn't have happened."
+    "translation": "If she had communicated more clearly, the misunderstanding wouldn't have happened.",
+    "wordGlossary": {
+      "om": "if",
+      "hon": "she",
+      "hade": "had",
+      "kommunicerat": "communicated",
+      "tydligare": "more clearly",
+      "missförståndet": "the misunderstanding",
+      "inte": "not",
+      "uppstått": "arisen"
+    }
   },
   {
     "id": "sv-cv-b2-6",
@@ -650,7 +1095,20 @@
       "Consider the register."
     ],
     "exerciseType": "dialogue_turn",
-    "answerEnglish": "I see where you're coming from, but I see it differently."
+    "answerEnglish": "I see where you're coming from, but I see it differently.",
+    "translation": "I understand how you think, but I see it differently.",
+    "wordGlossary": {
+      "jag": "I",
+      "förstår": "understand",
+      "hur": "how",
+      "du": "you",
+      "tänker": "think",
+      "men": "but",
+      "ser": "see",
+      "annorlunda": "differently",
+      "på": "on",
+      "det": "it"
+    }
   },
   {
     "id": "sv-cv-b2-7",
@@ -661,7 +1119,19 @@
     "hints": [
       "Focus on natural phrasing and word order."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "A meaningful dialogue requires active listening and real curiosity.",
+    "wordGlossary": {
+      "en": "a",
+      "meningsfull": "meaningful",
+      "dialog": "dialogue",
+      "kräver": "requires",
+      "aktivt": "active",
+      "lyssnande": "listening",
+      "och": "and",
+      "verklig": "real",
+      "nyfikenhet": "curiosity"
+    }
   },
   {
     "id": "sv-cv-b2-8",
@@ -675,7 +1145,21 @@
     "exerciseType": "dictation_sentence",
     "acceptedAnswers": [
       "Jag hade uttryckt det annorlunda om jag hade känt till sammanhanget."
-    ]
+    ],
+    "translation": "I would have expressed it differently if I had known the context.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "ha": "have",
+      "uttryckt": "expressed",
+      "det": "it",
+      "annorlunda": "differently",
+      "om": "if",
+      "hade": "had",
+      "känt": "known",
+      "till": "known",
+      "sammanhanget": "the context"
+    }
   },
   {
     "id": "sv-cv-b2-9",
@@ -686,7 +1170,11 @@
     "hints": [
       "Which word means a subtle difference in meaning?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "nuance",
+    "wordGlossary": {
+      "nyans": "nuance"
+    }
   },
   {
     "id": "sv-cv-b2-10",
@@ -697,7 +1185,13 @@
     "hints": [
       "To understand and share another person's feelings."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to feel empathy",
+    "wordGlossary": {
+      "att": "to",
+      "känna": "feel",
+      "empati": "empathy"
+    }
   },
   {
     "id": "sv-cv-b2-11",
@@ -707,7 +1201,19 @@
     "correctAnswer": "Kärnan i frågan är att vi behöver tydligare kommunikation.",
     "hints": [
       "'Kärnan' (the core) = the crux."
-    ]
+    ],
+    "translation": "The core of the issue is that we need clearer communication.",
+    "wordGlossary": {
+      "kärnan": "the core",
+      "i": "in",
+      "frågan": "the question",
+      "är": "is",
+      "att": "that",
+      "vi": "we",
+      "behöver": "need",
+      "tydligare": "clearer",
+      "kommunikation": "communication"
+    }
   },
   {
     "id": "sv-cv-b2-12",
@@ -721,7 +1227,22 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Istället för att bråka, låt oss försöka hitta en gemensam grund."
-    ]
+    ],
+    "translation": "Instead of fighting we can try to find common ground.",
+    "wordGlossary": {
+      "i": "instead of",
+      "stället": "instead of",
+      "för": "instead of",
+      "att": "to",
+      "bråka": "fight",
+      "kan": "can",
+      "vi": "we",
+      "försöka": "try",
+      "hitta": "find",
+      "en": "a",
+      "gemensam": "common",
+      "grund": "ground"
+    }
   },
   {
     "level": "b2",
@@ -731,7 +1252,19 @@
     "hints": [
       "Advanced conversation control."
     ],
-    "id": "sv-co-b2-73"
+    "id": "sv-co-b2-73",
+    "translation": "Let me rephrase it so that it becomes clearer.",
+    "wordGlossary": {
+      "låt": "let",
+      "mig": "me",
+      "formulera": "rephrase",
+      "om": "rephrase",
+      "det": "it",
+      "så": "so",
+      "att": "that",
+      "blir": "becomes",
+      "tydligare": "clearer"
+    }
   },
   {
     "level": "b2",
@@ -749,7 +1282,15 @@
       "utvecklade",
       "utvecklat"
     ],
-    "translation": "Could you elaborate on that argument?"
+    "translation": "Could you elaborate on that argument?",
+    "wordGlossary": {
+      "skulle": "could",
+      "du": "you",
+      "kunna": "could",
+      "utveckla": "elaborate on",
+      "det": "that",
+      "argumentet": "argument"
+    }
   },
   {
     "level": "b2",
@@ -761,6 +1302,15 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-co-b2-75",
-    "answerEnglish": "I appreciate the nuance in your explanation."
+    "answerEnglish": "I appreciate the nuance in your explanation.",
+    "translation": "I appreciate the nuance in your explanation.",
+    "wordGlossary": {
+      "jag": "I",
+      "uppskattar": "appreciate",
+      "nyansen": "the nuance",
+      "i": "in",
+      "din": "your",
+      "förklaring": "explanation"
+    }
   }
 ]

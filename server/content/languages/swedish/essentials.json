@@ -11,7 +11,14 @@
     "acceptedAnswers": [
       "Hej, hur är det?",
       "Hej, hur är läget?"
-    ]
+    ],
+    "translation": "Hello, how are you?",
+    "wordGlossary": {
+      "hej": "hello",
+      "hur": "how",
+      "mår": "feel",
+      "du": "you"
+    }
   },
   {
     "id": "sv-es-2",
@@ -25,7 +32,16 @@
     "acceptedAnswers": [
       "Tack så mycket för hjälpen.",
       "Stort tack för hjälpen."
-    ]
+    ],
+    "translation": "Thank you very much for your help.",
+    "wordGlossary": {
+      "tack": "thanks",
+      "så": "so",
+      "mycket": "much",
+      "för": "for",
+      "din": "your",
+      "hjälp": "help"
+    }
   },
   {
     "id": "sv-es-3",
@@ -38,7 +54,15 @@
     ],
     "acceptedAnswers": [
       "Jag förstår inte den här meningen."
-    ]
+    ],
+    "translation": "I do not understand this sentence.",
+    "wordGlossary": {
+      "jag": "I",
+      "förstår": "understand",
+      "inte": "not",
+      "denna": "this",
+      "mening": "sentence"
+    }
   },
   {
     "id": "sv-es-9",
@@ -52,7 +76,14 @@
     "acceptedAnswers": [
       "Ursäkta mig, var är toaletten?",
       "Ursäkta, var ligger toaletten?"
-    ]
+    ],
+    "translation": "Excuse me, where is the restroom?",
+    "wordGlossary": {
+      "ursäkta": "excuse me",
+      "var": "where",
+      "är": "is",
+      "toaletten": "restroom"
+    }
   },
   {
     "id": "sv-es-a1-5",
@@ -63,7 +94,13 @@
     "hints": [
       "'Jag heter' (literally 'I am called') is the standard way to give your name."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "My name is Anna.",
+    "wordGlossary": {
+      "jag": "I",
+      "heter": "am called",
+      "anna": "Anna"
+    }
   },
   {
     "id": "sv-es-a1-6",
@@ -75,7 +112,11 @@
       "'Snälla' is used when pleading; in shops Swedes usually just add 'tack' to a request."
     ],
     "exerciseType": "flashcard",
-    "imageUrl": "/images/placeholder.svg"
+    "imageUrl": "/images/placeholder.svg",
+    "translation": "Please.",
+    "wordGlossary": {
+      "snälla": "please"
+    }
   },
   {
     "id": "sv-es-a1-7",
@@ -86,7 +127,14 @@
     "hints": [
       "A short positive reply."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Yes, I am doing well.",
+    "wordGlossary": {
+      "ja": "yes",
+      "jag": "I",
+      "mår": "feel",
+      "bra": "well"
+    }
   },
   {
     "id": "sv-es-a1-8",
@@ -98,7 +146,14 @@
       "Pick a polite reply."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I'm fine, thanks."
+    "answerEnglish": "I'm fine, thanks.",
+    "translation": "I am doing well, thank you.",
+    "wordGlossary": {
+      "jag": "I",
+      "mår": "feel",
+      "bra": "well",
+      "tack": "thanks"
+    }
   },
   {
     "id": "sv-es-a1-9",
@@ -109,7 +164,12 @@
     "hints": [
       "A greeting for the start of the day."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "Good morning!",
+    "wordGlossary": {
+      "god": "good",
+      "morgon": "morning"
+    }
   },
   {
     "id": "sv-es-a1-10",
@@ -127,7 +187,13 @@
       "heter",
       "bor"
     ],
-    "translation": "I'm from Spain."
+    "translation": "I'm from Spain.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "från": "from",
+      "spanien": "Spain"
+    }
   },
   {
     "id": "sv-es-a1-11",
@@ -141,7 +207,14 @@
     "acceptedAnswers": [
       "Hej då, vi ses senare!",
       "Vi ses sen!"
-    ]
+    ],
+    "translation": "Goodbye, see you!",
+    "wordGlossary": {
+      "hej": "bye",
+      "då": "bye",
+      "vi": "see you",
+      "ses": "see you"
+    }
   },
   {
     "id": "sv-es-a1-12",
@@ -152,7 +225,11 @@
     "hints": [
       "Which word do you use to apologize?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "Sorry.",
+    "wordGlossary": {
+      "förlåt": "sorry"
+    }
   },
   {
     "id": "sv-es-a1-13",
@@ -166,7 +243,14 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Jag behöver hjälp, snälla."
-    ]
+    ],
+    "translation": "I need help, please.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "hjälp": "help",
+      "tack": "please"
+    }
   },
   {
     "id": "sv-es-a1-14",
@@ -177,7 +261,14 @@
     "hints": [
       "A greeting when meeting someone new."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Nice to meet you.",
+    "wordGlossary": {
+      "trevligt": "nice",
+      "att": "to",
+      "träffa": "meet",
+      "dig": "you"
+    }
   },
   {
     "id": "sv-es-a1-15",
@@ -191,7 +282,14 @@
     "acceptedAnswers": [
       "Förlåt, jag vet inte.",
       "Tyvärr, det vet jag inte."
-    ]
+    ],
+    "translation": "Unfortunately, I do not know.",
+    "wordGlossary": {
+      "tyvärr": "unfortunately",
+      "jag": "I",
+      "vet": "know",
+      "inte": "not"
+    }
   },
   {
     "level": "a1",
@@ -205,7 +303,15 @@
     "acceptedAnswers": [
       "Kan du upprepa det?",
       "Kan du säga det igen?"
-    ]
+    ],
+    "translation": "Can you repeat that, please?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "upprepa": "repeat",
+      "det": "that",
+      "snälla": "please"
+    }
   },
   {
     "level": "a1",
@@ -216,7 +322,15 @@
       "Present continuous can also work in context."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-es-a1-54"
+    "id": "sv-es-a1-54",
+    "translation": "I learn every day.",
+    "wordGlossary": {
+      "jag": "I",
+      "lär": "learn",
+      "mig": "learn",
+      "varje": "every",
+      "dag": "day"
+    }
   },
   {
     "level": "a1",
@@ -227,7 +341,14 @@
       "Core classroom question."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-es-a1-55"
+    "id": "sv-es-a1-55",
+    "translation": "What does this word mean?",
+    "wordGlossary": {
+      "vad": "what",
+      "betyder": "means",
+      "detta": "this",
+      "ord": "word"
+    }
   },
   {
     "level": "a1",
@@ -238,7 +359,14 @@
       "Polite expression for support."
     ],
     "exerciseType": "pronunciation",
-    "id": "sv-es-a1-56"
+    "id": "sv-es-a1-56",
+    "translation": "Thanks for your patience.",
+    "wordGlossary": {
+      "tack": "thanks",
+      "för": "for",
+      "ditt": "your",
+      "tålamod": "patience"
+    }
   },
   {
     "id": "sv-es-4",
@@ -252,7 +380,15 @@
     "acceptedAnswers": [
       "Kan du prata lite långsammare?",
       "Kan du prata långsammare?"
-    ]
+    ],
+    "translation": "Can you speak slower, please?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "prata": "speak",
+      "långsammare": "slower",
+      "snälla": "please"
+    }
   },
   {
     "id": "sv-es-5",
@@ -262,7 +398,16 @@
     "correctAnswer": "Jag lär mig svenska varje dag.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "I learn Swedish every day.",
+    "wordGlossary": {
+      "jag": "I",
+      "lär": "learn",
+      "mig": "learn",
+      "svenska": "Swedish",
+      "varje": "every",
+      "dag": "day"
+    }
   },
   {
     "id": "sv-es-10",
@@ -272,7 +417,17 @@
     "correctAnswer": "Kan du upprepa det en gång till?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Can you repeat that one more time?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "upprepa": "repeat",
+      "det": "that",
+      "en": "one",
+      "gång": "time",
+      "till": "more"
+    }
   },
   {
     "id": "sv-es-a2-4",
@@ -284,7 +439,15 @@
       "Describe a daily routine.",
       "Use the present tense."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I usually wake up at seven o'clock.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "vakna": "wake up",
+      "klockan": "o'clock",
+      "sju": "seven"
+    }
   },
   {
     "id": "sv-es-a2-5",
@@ -302,7 +465,15 @@
       "gått",
       "gå"
     ],
-    "translation": "I went to school yesterday."
+    "translation": "I went to school yesterday.",
+    "wordGlossary": {
+      "jag": "I",
+      "gick": "went",
+      "till": "to",
+      "skolan": "school",
+      "i": "yesterday",
+      "går": "yesterday"
+    }
   },
   {
     "id": "sv-es-a2-6",
@@ -313,7 +484,17 @@
     "hints": [
       "A polite request for directions."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Can you help me find the exit?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "hjälpa": "help",
+      "mig": "me",
+      "att": "to",
+      "hitta": "find",
+      "utgången": "exit"
+    }
   },
   {
     "id": "sv-es-a2-7",
@@ -325,7 +506,15 @@
       "Ask politely for help."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "Excuse me, where is the exit?"
+    "answerEnglish": "Excuse me, where is the exit?",
+    "translation": "Excuse me, where is the exit?",
+    "wordGlossary": {
+      "ursäkta": "excuse",
+      "mig": "me",
+      "var": "where",
+      "är": "is",
+      "utgången": "exit"
+    }
   },
   {
     "id": "sv-es-a2-8",
@@ -336,7 +525,16 @@
     "hints": [
       "Use the past tense of 'buy'."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "I bought some bread and milk.",
+    "wordGlossary": {
+      "jag": "I",
+      "köpte": "bought",
+      "lite": "some",
+      "bröd": "bread",
+      "och": "and",
+      "mjölk": "milk"
+    }
   },
   {
     "id": "sv-es-a2-9",
@@ -347,7 +545,11 @@
     "hints": [
       "Which word means the paper you get after paying?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "receipt",
+    "wordGlossary": {
+      "kvitto": "receipt"
+    }
   },
   {
     "id": "sv-es-a2-10",
@@ -358,7 +560,14 @@
     "hints": [
       "To say you are sorry for something."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to apologize",
+    "wordGlossary": {
+      "att": "to",
+      "be": "apologize",
+      "om": "apologize",
+      "ursäkt": "apologize"
+    }
   },
   {
     "id": "sv-es-a2-11",
@@ -372,7 +581,16 @@
     "acceptedAnswers": [
       "Jag glömde min väska på bussen.",
       "Jag glömde väskan på bussen."
-    ]
+    ],
+    "translation": "I left my bag on the bus.",
+    "wordGlossary": {
+      "jag": "I",
+      "lämnade": "left",
+      "min": "my",
+      "väska": "bag",
+      "på": "on",
+      "bussen": "bus"
+    }
   },
   {
     "id": "sv-es-a2-12",
@@ -390,7 +608,14 @@
       "talat",
       "talande"
     ],
-    "translation": "She speaks English and French."
+    "translation": "She speaks English and French.",
+    "wordGlossary": {
+      "hon": "she",
+      "talar": "speaks",
+      "engelska": "English",
+      "och": "and",
+      "franska": "French"
+    }
   },
   {
     "level": "a2",
@@ -400,7 +625,18 @@
     "hints": [
       "Use this during misunderstandings."
     ],
-    "id": "sv-es-a2-61"
+    "id": "sv-es-a2-61",
+    "translation": "I can explain it in another way.",
+    "wordGlossary": {
+      "jag": "I",
+      "kan": "can",
+      "förklara": "explain",
+      "det": "it",
+      "på": "in",
+      "ett": "an",
+      "annat": "other",
+      "sätt": "way"
+    }
   },
   {
     "level": "a2",
@@ -411,7 +647,15 @@
       "Good for checking comprehension."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-es-a2-62"
+    "id": "sv-es-a2-62",
+    "translation": "Is there a simpler example?",
+    "wordGlossary": {
+      "finns": "is there",
+      "det": "there",
+      "ett": "a",
+      "enklare": "simpler",
+      "exempel": "example"
+    }
   },
   {
     "level": "a2",
@@ -429,7 +673,16 @@
       "repeterade",
       "repeterat"
     ],
-    "translation": "I usually review new words in the evening."
+    "translation": "I usually review new words in the evening.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "repetera": "repeat",
+      "nya": "new",
+      "ord": "words",
+      "på": "in",
+      "kvällen": "the evening"
+    }
   },
   {
     "level": "a2",
@@ -440,7 +693,17 @@
       "'Hålla på att' + infinitive = almost do something."
     ],
     "exerciseType": "pronunciation",
-    "id": "sv-es-a2-64"
+    "id": "sv-es-a2-64",
+    "translation": "I almost forgot to send the message.",
+    "wordGlossary": {
+      "jag": "I",
+      "höll": "almost",
+      "på": "almost",
+      "att": "to",
+      "glömma": "forgot",
+      "skicka": "send",
+      "meddelandet": "the message"
+    }
   },
   {
     "id": "sv-es-6",
@@ -450,7 +713,18 @@
     "correctAnswer": "Jag gjorde ett misstag, men jag ska försöka igen.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "I made a mistake, but I will try again.",
+    "wordGlossary": {
+      "jag": "I",
+      "gjorde": "made",
+      "ett": "a",
+      "misstag": "mistake",
+      "men": "but",
+      "ska": "will",
+      "försöka": "try",
+      "igen": "again"
+    }
   },
   {
     "id": "sv-es-7",
@@ -463,7 +737,16 @@
     ],
     "acceptedAnswers": [
       "Jag vill förbättra mitt uttal."
-    ]
+    ],
+    "translation": "I would like to improve my pronunciation.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "förbättra": "improve",
+      "mitt": "my",
+      "uttal": "pronunciation"
+    }
   },
   {
     "id": "sv-es-11",
@@ -476,7 +759,17 @@
     ],
     "acceptedAnswers": [
       "Jag förstår idén, men jag behöver mer övning."
-    ]
+    ],
+    "translation": "I understand the idea, but I need to practice more.",
+    "wordGlossary": {
+      "jag": "I",
+      "förstår": "understand",
+      "idén": "the idea",
+      "men": "but",
+      "behöver": "need",
+      "öva": "practice",
+      "mer": "more"
+    }
   },
   {
     "id": "sv-es-b1-4",
@@ -487,7 +780,18 @@
     "hints": [
       "Connect two ideas with 'although'."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Even though it rained, we went to the park.",
+    "wordGlossary": {
+      "även": "even",
+      "om": "though",
+      "det": "it",
+      "regnade": "rained",
+      "gick": "went",
+      "vi": "we",
+      "till": "to",
+      "parken": "the park"
+    }
   },
   {
     "id": "sv-es-b1-5",
@@ -505,7 +809,16 @@
       "bodde",
       "bo"
     ],
-    "translation": "I've lived here for three years."
+    "translation": "I've lived here for three years.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "bott": "lived",
+      "här": "here",
+      "i": "for",
+      "tre": "three",
+      "år": "years"
+    }
   },
   {
     "id": "sv-es-b1-6",
@@ -517,7 +830,17 @@
       "Give a helpful explanation."
     ],
     "exerciseType": "dialogue_turn",
-    "answerEnglish": "Sure, it means to express something clearly."
+    "answerEnglish": "Sure, it means to express something clearly.",
+    "translation": "Sure, that means to express something clearly.",
+    "wordGlossary": {
+      "visst": "sure",
+      "det": "that",
+      "betyder": "means",
+      "att": "to",
+      "uttrycka": "express",
+      "något": "something",
+      "tydligt": "clearly"
+    }
   },
   {
     "id": "sv-es-b1-7",
@@ -528,7 +851,16 @@
     "hints": [
       "Express regret about a past action."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "I should have called you earlier.",
+    "wordGlossary": {
+      "jag": "I",
+      "borde": "should",
+      "ha": "have",
+      "ringt": "called",
+      "dig": "you",
+      "tidigare": "earlier"
+    }
   },
   {
     "id": "sv-es-b1-8",
@@ -543,7 +875,16 @@
     "acceptedAnswers": [
       "Kan du berätta var postkontoret ligger?",
       "Kan du säga var posten ligger?"
-    ]
+    ],
+    "translation": "Can you tell me where the post office is?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "säga": "tell",
+      "var": "where",
+      "postkontoret": "the post office",
+      "ligger": "is located"
+    }
   },
   {
     "id": "sv-es-b1-9",
@@ -554,7 +895,11 @@
     "hints": [
       "Which word means speaking a language smoothly?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "fluently",
+    "wordGlossary": {
+      "flytande": "fluently"
+    }
   },
   {
     "id": "sv-es-b1-10",
@@ -564,7 +909,15 @@
     "correctAnswer": "Instruktionerna var inte tillräckligt tydliga.",
     "hints": [
       "Use 'enough' after the adjective."
-    ]
+    ],
+    "translation": "The instructions were not clear enough.",
+    "wordGlossary": {
+      "instruktionerna": "the instructions",
+      "var": "were",
+      "inte": "not",
+      "tillräckligt": "enough",
+      "tydliga": "clear"
+    }
   },
   {
     "id": "sv-es-b1-11",
@@ -578,7 +931,15 @@
     "exerciseType": "dictation_sentence",
     "acceptedAnswers": [
       "Jag har väntat i tjugo minuter."
-    ]
+    ],
+    "translation": "I have waited twenty minutes.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "väntat": "waited",
+      "tjugo": "twenty",
+      "minuter": "minutes"
+    }
   },
   {
     "id": "sv-es-b1-12",
@@ -589,7 +950,12 @@
     "hints": [
       "To express dissatisfaction about something."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to complain",
+    "wordGlossary": {
+      "att": "to",
+      "klaga": "complain"
+    }
   },
   {
     "level": "b1",
@@ -602,7 +968,20 @@
     "id": "sv-es-b1-69",
     "acceptedAnswers": [
       "Jag har övat på detta uttryck i veckor."
-    ]
+    ],
+    "translation": "I have practiced this expression for several weeks.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "övat": "practiced",
+      "på": "on",
+      "det": "this",
+      "här": "this",
+      "uttrycket": "expression",
+      "i": "for",
+      "flera": "several",
+      "veckor": "weeks"
+    }
   },
   {
     "level": "b1",
@@ -613,7 +992,16 @@
       "Collaborative discussion language."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-es-b1-70"
+    "id": "sv-es-b1-70",
+    "translation": "Can we compare these two alternatives?",
+    "wordGlossary": {
+      "kan": "can",
+      "vi": "we",
+      "jämföra": "compare",
+      "dessa": "these",
+      "två": "two",
+      "alternativ": "alternatives"
+    }
   },
   {
     "level": "b1",
@@ -631,7 +1019,16 @@
       "missat",
       "missa"
     ],
-    "translation": "I understood the idea but missed a detail."
+    "translation": "I understood the idea but missed a detail.",
+    "wordGlossary": {
+      "jag": "I",
+      "förstod": "understood",
+      "idén": "the idea",
+      "men": "but",
+      "missade": "missed",
+      "en": "a",
+      "detalj": "detail"
+    }
   },
   {
     "level": "b1",
@@ -646,7 +1043,17 @@
     "acceptedAnswers": [
       "Jag försöker låta mer naturlig i samtal."
     ],
-    "answerEnglish": "I'm trying to sound more natural when I speak."
+    "answerEnglish": "I'm trying to sound more natural when I speak.",
+    "translation": "I try to sound more natural when I speak.",
+    "wordGlossary": {
+      "jag": "I",
+      "försöker": "try",
+      "låta": "sound",
+      "mer": "more",
+      "naturlig": "natural",
+      "när": "when",
+      "pratar": "speak"
+    }
   },
   {
     "id": "sv-es-8",
@@ -656,7 +1063,18 @@
     "correctAnswer": "Jag kan förklara min åsikt med tydliga argument.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I can explain my opinion with clear arguments.",
+    "wordGlossary": {
+      "jag": "I",
+      "kan": "can",
+      "förklara": "explain",
+      "min": "my",
+      "åsikt": "opinion",
+      "med": "with",
+      "tydliga": "clear",
+      "argument": "arguments"
+    }
   },
   {
     "id": "sv-es-12",
@@ -666,7 +1084,17 @@
     "correctAnswer": "Jag vill tala naturligt, inte bara korrekt.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I want to speak naturally, not just correctly.",
+    "wordGlossary": {
+      "jag": "I",
+      "vill": "want",
+      "tala": "speak",
+      "naturligt": "naturally",
+      "inte": "not",
+      "bara": "just",
+      "korrekt": "correctly"
+    }
   },
   {
     "id": "sv-es-b2-3",
@@ -680,7 +1108,18 @@
     ],
     "acceptedAnswers": [
       "Det är viktigt att anpassa tonen efter situationen."
-    ]
+    ],
+    "translation": "It is crucial to adapt the tone to the situation.",
+    "wordGlossary": {
+      "det": "it",
+      "är": "is",
+      "avgörande": "crucial",
+      "att": "to",
+      "anpassa": "adapt",
+      "tonen": "tone",
+      "efter": "to",
+      "situationen": "situation"
+    }
   },
   {
     "id": "sv-es-b2-4",
@@ -698,7 +1137,16 @@
       "mycket",
       "fler"
     ],
-    "translation": "The more you practice, the more confident you become."
+    "translation": "The more you practice, the more confident you become.",
+    "wordGlossary": {
+      "ju": "the",
+      "mer": "more",
+      "du": "you",
+      "övar": "practice",
+      "desto": "the",
+      "självsäker": "confident",
+      "blir": "become"
+    }
   },
   {
     "id": "sv-es-b2-5",
@@ -712,7 +1160,16 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Om jag hade vetat svaret skulle jag ha sagt något."
-    ]
+    ],
+    "translation": "Had I known the answer, I would have said something.",
+    "wordGlossary": {
+      "hade": "had",
+      "jag": "I",
+      "vetat": "known",
+      "svaret": "answer",
+      "sagt": "said",
+      "något": "something"
+    }
   },
   {
     "id": "sv-es-b2-6",
@@ -724,7 +1181,21 @@
       "Respond professionally and politely."
     ],
     "exerciseType": "dialogue_turn",
-    "answerEnglish": "I apologize for the confusion; let me clarify what I meant."
+    "answerEnglish": "I apologize for the confusion; let me clarify what I meant.",
+    "translation": "I apologize for the confusion; let me clarify what I meant.",
+    "wordGlossary": {
+      "jag": "I",
+      "ber": "apologize",
+      "om": "apologize",
+      "ursäkt": "apologize",
+      "för": "for",
+      "förvirringen": "the confusion",
+      "låt": "let",
+      "mig": "me",
+      "klargöra": "clarify",
+      "vad": "what",
+      "menade": "meant"
+    }
   },
   {
     "id": "sv-es-b2-7",
@@ -735,7 +1206,11 @@
     "hints": [
       "Which word means open to more than one interpretation?"
     ],
-    "exerciseType": "mc_sentence"
+    "exerciseType": "mc_sentence",
+    "translation": "ambiguous",
+    "wordGlossary": {
+      "tvetydig": "ambiguous"
+    }
   },
   {
     "id": "sv-es-b2-8",
@@ -746,7 +1221,17 @@
     "hints": [
       "Focus on natural phrasing and word order."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Effective communication requires both clarity and empathy.",
+    "wordGlossary": {
+      "effektiv": "effective",
+      "kommunikation": "communication",
+      "kräver": "requires",
+      "både": "both",
+      "tydlighet": "clarity",
+      "och": "and",
+      "empati": "empathy"
+    }
   },
   {
     "id": "sv-es-b2-9",
@@ -756,7 +1241,20 @@
     "correctAnswer": "Jag skulle hellre omformulera frågan än ge ett vilseledande svar.",
     "hints": [
       "Use 'would rather... than...' for preferences."
-    ]
+    ],
+    "translation": "I would rather rephrase the question than give a misleading answer.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "hellre": "rather",
+      "omformulera": "rephrase",
+      "frågan": "the question",
+      "än": "than",
+      "ge": "give",
+      "ett": "a",
+      "vilseledande": "misleading",
+      "svar": "answer"
+    }
   },
   {
     "id": "sv-es-b2-10",
@@ -767,7 +1265,16 @@
     "hints": [
       "Use 'despite' followed by a noun phrase."
     ],
-    "exerciseType": "dictation_sentence"
+    "exerciseType": "dictation_sentence",
+    "translation": "Despite the language barrier, we managed to communicate effectively.",
+    "wordGlossary": {
+      "trots": "despite",
+      "språkbarriären": "the language barrier",
+      "lyckades": "managed",
+      "vi": "we",
+      "kommunicera": "to communicate",
+      "effektivt": "effectively"
+    }
   },
   {
     "id": "sv-es-b2-11",
@@ -778,7 +1285,12 @@
     "hints": [
       "To express the same idea using different words."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "to paraphrase",
+    "wordGlossary": {
+      "att": "to",
+      "parafrasera": "paraphrase"
+    }
   },
   {
     "id": "sv-es-b2-12",
@@ -788,7 +1300,22 @@
     "correctAnswer": "Nyanser är det som skiljer ett godtagbart språk från ett verkligt flytande tal.",
     "hints": [
       "Consider the register."
-    ]
+    ],
+    "translation": "Nuances are what separate acceptable language from truly fluent speech.",
+    "wordGlossary": {
+      "nyanser": "nuances",
+      "är": "are",
+      "det": "that",
+      "som": "which",
+      "skiljer": "separates",
+      "ett": "an",
+      "godtagbart": "acceptable",
+      "språk": "language",
+      "från": "from",
+      "verkligt": "truly",
+      "flytande": "fluent",
+      "tal": "speech"
+    }
   },
   {
     "id": "sv-es-b2-13",
@@ -799,7 +1326,19 @@
     "hints": [
       "Focus on natural phrasing and word order."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Being eloquent is not the same thing as being wordy.",
+    "wordGlossary": {
+      "att": "to",
+      "vara": "be",
+      "vältalig": "eloquent",
+      "är": "is",
+      "inte": "not",
+      "samma": "same",
+      "sak": "thing",
+      "som": "as",
+      "mångordig": "wordy"
+    }
   },
   {
     "level": "b2",
@@ -812,7 +1351,18 @@
     "id": "sv-es-b2-77",
     "acceptedAnswers": [
       "För det mesta kan jag förstå betydelsen av sammanhanget."
-    ]
+    ],
+    "translation": "I can usually figure out the meaning from the context.",
+    "wordGlossary": {
+      "jag": "I",
+      "kan": "can",
+      "oftast": "usually",
+      "lista": "figure",
+      "ut": "out",
+      "betydelsen": "the meaning",
+      "utifrån": "from",
+      "sammanhanget": "the context"
+    }
   },
   {
     "level": "b2",
@@ -830,7 +1380,16 @@
       "nyanserad",
       "nyansera"
     ],
-    "translation": "Can you explain the nuance in that expression?"
+    "translation": "Can you explain the nuance in that expression?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "förklara": "explain",
+      "nyansen": "the nuance",
+      "i": "in",
+      "det": "that",
+      "uttrycket": "expression"
+    }
   },
   {
     "level": "b2",
@@ -842,7 +1401,20 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-es-b2-79",
-    "answerEnglish": "I feel confident, although I still make occasional mistakes."
+    "answerEnglish": "I feel confident, although I still make occasional mistakes.",
+    "translation": "I feel confident, even though I still make mistakes sometimes.",
+    "wordGlossary": {
+      "jag": "I",
+      "känner": "feel",
+      "mig": "myself",
+      "säker": "confident",
+      "även": "even",
+      "om": "though",
+      "fortfarande": "still",
+      "gör": "make",
+      "fel": "mistakes",
+      "ibland": "sometimes"
+    }
   },
   {
     "level": "b2",
@@ -853,6 +1425,18 @@
       "Shows advanced strategy."
     ],
     "exerciseType": "dictation_sentence",
-    "id": "sv-es-b2-80"
+    "id": "sv-es-b2-80",
+    "translation": "I would rather rephrase the sentence than translate it directly.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "hellre": "rather",
+      "omformulera": "rephrase",
+      "meningen": "the sentence",
+      "än": "than",
+      "översätta": "translate",
+      "den": "it",
+      "direkt": "directly"
+    }
   }
 ]

@@ -7,7 +7,17 @@
     "correctAnswer": "Jag har två bröder och en syster.",
     "hints": [
       "'Bror' has the irregular plural 'bröder'; 'syster' → 'systrar'."
-    ]
+    ],
+    "translation": "I have two brothers and a sister.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "två": "two",
+      "bröder": "brothers",
+      "och": "and",
+      "en": "a",
+      "syster": "sister"
+    }
   },
   {
     "id": "sv-fa-2",
@@ -20,7 +30,14 @@
     ],
     "acceptedAnswers": [
       "Har du barn?"
-    ]
+    ],
+    "translation": "Do you have any children?",
+    "wordGlossary": {
+      "har": "do have",
+      "du": "you",
+      "några": "any",
+      "barn": "children"
+    }
   },
   {
     "id": "sv-fa-3",
@@ -33,7 +50,15 @@
     ],
     "acceptedAnswers": [
       "Mina föräldrar bor på landet."
-    ]
+    ],
+    "translation": "My parents live in the countryside.",
+    "wordGlossary": {
+      "mina": "my",
+      "föräldrar": "parents",
+      "bor": "live",
+      "på": "in",
+      "landsbygden": "the countryside"
+    }
   },
   {
     "id": "sv-fa-13",
@@ -48,7 +73,16 @@
       "Min farmor är sjuttio år gammal.",
       "Min mormor är sjuttio år.",
       "Min farmor är sjuttio år."
-    ]
+    ],
+    "translation": "My grandmother is seventy years old.",
+    "wordGlossary": {
+      "min": "my",
+      "mormor": "grandmother",
+      "är": "is",
+      "sjuttio": "seventy",
+      "år": "years",
+      "gammal": "old"
+    }
   },
   {
     "id": "sv-fa-14",
@@ -59,7 +93,14 @@
     "hints": [
       "Simple yes/no question."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Is she your sister?",
+    "wordGlossary": {
+      "är": "is",
+      "hon": "she",
+      "din": "your",
+      "syster": "sister"
+    }
   },
   {
     "id": "sv-fa-15",
@@ -69,7 +110,15 @@
     "correctAnswer": "Jag bor med min familj.",
     "hints": [
       "A short, common phrase."
-    ]
+    ],
+    "translation": "I live with my family.",
+    "wordGlossary": {
+      "jag": "I",
+      "bor": "live",
+      "med": "with",
+      "min": "my",
+      "familj": "family"
+    }
   },
   {
     "id": "sv-fa-16",
@@ -80,7 +129,11 @@
     "hints": [
       "Think of the female relative two generations above you."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "grandmother",
+    "wordGlossary": {
+      "mormor": "grandmother"
+    }
   },
   {
     "id": "sv-fa-17",
@@ -90,7 +143,15 @@
     "correctAnswer": "Min bästa vän heter Sam.",
     "hints": [
       "'Heta' = to be called."
-    ]
+    ],
+    "translation": "My best friend is named Sam.",
+    "wordGlossary": {
+      "min": "my",
+      "bästa": "best",
+      "vän": "friend",
+      "heter": "is named",
+      "sam": "Sam"
+    }
   },
   {
     "id": "sv-fa-18",
@@ -100,7 +161,15 @@
     "correctAnswer": "Hur gammal är din bror?",
     "hints": [
       "Use 'how old is' to ask about age."
-    ]
+    ],
+    "translation": "How old is your brother?",
+    "wordGlossary": {
+      "hur": "how",
+      "gammal": "old",
+      "är": "is",
+      "din": "your",
+      "bror": "brother"
+    }
   },
   {
     "id": "sv-fa-19",
@@ -110,7 +179,17 @@
     "correctAnswer": "Jag har en hund och en katt hemma.",
     "hints": [
       "List two things joined with 'and'."
-    ]
+    ],
+    "translation": "I have a dog and a cat at home.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "en": "a",
+      "hund": "dog",
+      "och": "and",
+      "katt": "cat",
+      "hemma": "at home"
+    }
   },
   {
     "level": "a1",
@@ -125,7 +204,16 @@
       "Jag hälsar på mina morföräldrar på söndagar.",
       "Jag hälsar på mina farföräldrar på söndagar.",
       "Jag besöker mina farföräldrar på söndagar."
-    ]
+    ],
+    "translation": "I visit my grandparents on Sundays.",
+    "wordGlossary": {
+      "jag": "I",
+      "besöker": "visit",
+      "mina": "my",
+      "morföräldrar": "grandparents",
+      "på": "on",
+      "söndagar": "Sundays"
+    }
   },
   {
     "level": "a1",
@@ -140,7 +228,16 @@
     "acceptedAnswers": [
       "Har du några syskon?",
       "Har du syskon?"
-    ]
+    ],
+    "translation": "Do you have any brothers or sisters?",
+    "wordGlossary": {
+      "har": "do have",
+      "du": "you",
+      "några": "any",
+      "bröder": "brothers",
+      "eller": "or",
+      "systrar": "sisters"
+    }
   },
   {
     "level": "a1",
@@ -151,7 +248,15 @@
       "Simple description."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-fa-a1-41"
+    "id": "sv-fa-a1-41",
+    "translation": "My friend is very kind.",
+    "wordGlossary": {
+      "min": "my",
+      "vän": "friend",
+      "är": "is",
+      "väldigt": "very",
+      "snäll": "kind"
+    }
   },
   {
     "id": "sv-fa-4",
@@ -161,7 +266,16 @@
     "correctAnswer": "Min kusin gifter sig nästa vår.",
     "hints": [
       "Present continuous for a planned future event."
-    ]
+    ],
+    "translation": "My cousin is getting married next spring.",
+    "wordGlossary": {
+      "min": "my",
+      "kusin": "cousin",
+      "gifter": "is getting married",
+      "sig": "is getting married",
+      "nästa": "next",
+      "vår": "spring"
+    }
   },
   {
     "id": "sv-fa-5",
@@ -171,7 +285,15 @@
     "correctAnswer": "Vi brukar träffas på helgerna.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "We usually meet on the weekends.",
+    "wordGlossary": {
+      "vi": "we",
+      "brukar": "usually",
+      "träffas": "meet",
+      "på": "on",
+      "helgerna": "the weekends"
+    }
   },
   {
     "id": "sv-fa-6",
@@ -181,7 +303,16 @@
     "correctAnswer": "Hur länge har ni känt varandra?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "How long have you known each other?",
+    "wordGlossary": {
+      "hur": "how",
+      "länge": "long",
+      "har": "have",
+      "ni": "you",
+      "känt": "known",
+      "varandra": "each other"
+    }
   },
   {
     "id": "sv-fa-20",
@@ -194,7 +325,18 @@
     ],
     "acceptedAnswers": [
       "Mina föräldrar skilde sig när jag var tio."
-    ]
+    ],
+    "translation": "My parents got divorced when I was ten.",
+    "wordGlossary": {
+      "mina": "my",
+      "föräldrar": "parents",
+      "blev": "got",
+      "skilda": "divorced",
+      "när": "when",
+      "jag": "I",
+      "var": "was",
+      "tio": "ten"
+    }
   },
   {
     "id": "sv-fa-21",
@@ -207,7 +349,15 @@
     ],
     "acceptedAnswers": [
       "Har du en nära relation till dina syskon?"
-    ]
+    ],
+    "translation": "Are you close to your siblings?",
+    "wordGlossary": {
+      "står": "are",
+      "du": "you",
+      "dina": "your",
+      "syskon": "siblings",
+      "nära": "close"
+    }
   },
   {
     "id": "sv-fa-22",
@@ -220,7 +370,16 @@
     ],
     "acceptedAnswers": [
       "Vi är en stor familj, vi är sju stycken."
-    ]
+    ],
+    "translation": "We are a large family – there are seven of us.",
+    "wordGlossary": {
+      "vi": "we",
+      "är": "are",
+      "en": "a",
+      "stor": "large",
+      "familj": "family",
+      "sju": "seven"
+    }
   },
   {
     "id": "sv-fa-23",
@@ -233,7 +392,19 @@
     ],
     "acceptedAnswers": [
       "Min vän flyttade utomlands för att jobba förra året."
-    ]
+    ],
+    "translation": "My friend moved abroad for the sake of work last year.",
+    "wordGlossary": {
+      "min": "my",
+      "vän": "friend",
+      "flyttade": "moved",
+      "utomlands": "abroad",
+      "för": "for",
+      "jobbets": "work's",
+      "skull": "sake",
+      "förra": "last",
+      "året": "year"
+    }
   },
   {
     "id": "sv-fa-24",
@@ -243,7 +414,17 @@
     "correctAnswer": "Kommer du bra överens med dina grannar?",
     "hints": [
       "'Komma överens med' = to get along with."
-    ]
+    ],
+    "translation": "Do you get along well with your neighbors?",
+    "wordGlossary": {
+      "kommer": "get along",
+      "du": "you",
+      "bra": "well",
+      "överens": "get along",
+      "med": "with",
+      "dina": "your",
+      "grannar": "neighbors"
+    }
   },
   {
     "id": "sv-fa-25",
@@ -253,7 +434,17 @@
     "correctAnswer": "Vi firade min farfars åttioårsdag i helgen.",
     "hints": [
       "Use simple past for a completed past event."
-    ]
+    ],
+    "translation": "We celebrated my grandfather's eightieth birthday last weekend.",
+    "wordGlossary": {
+      "vi": "we",
+      "firade": "celebrated",
+      "min": "my",
+      "farfars": "grandfather's",
+      "åttioårsdag": "eightieth birthday",
+      "i": "last",
+      "helgen": "weekend"
+    }
   },
   {
     "id": "sv-fa-26",
@@ -263,7 +454,21 @@
     "correctAnswer": "Hon är min äldsta vän – vi har känt varandra sedan skolan.",
     "hints": [
       "'Oldest friend' means the longest friendship, not oldest in age."
-    ]
+    ],
+    "translation": "She is my oldest friend – we have known each other since school.",
+    "wordGlossary": {
+      "hon": "she",
+      "är": "is",
+      "min": "my",
+      "äldsta": "oldest",
+      "vän": "friend",
+      "vi": "we",
+      "har": "have",
+      "känt": "known",
+      "varandra": "each other",
+      "sedan": "since",
+      "skolan": "school"
+    }
   },
   {
     "level": "a2",
@@ -273,7 +478,16 @@
     "hints": [
       "Past event sentence."
     ],
-    "id": "sv-fa-a2-49"
+    "id": "sv-fa-a2-49",
+    "translation": "We celebrated my sister's birthday yesterday.",
+    "wordGlossary": {
+      "vi": "we",
+      "firade": "celebrated",
+      "min": "my",
+      "systers": "sister's",
+      "födelsedag": "birthday",
+      "igår": "yesterday"
+    }
   },
   {
     "level": "a2",
@@ -284,7 +498,16 @@
       "Conversation starter."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-fa-a2-50"
+    "id": "sv-fa-a2-50",
+    "translation": "How did you meet your best friend?",
+    "wordGlossary": {
+      "hur": "how",
+      "träffade": "met",
+      "du": "you",
+      "din": "your",
+      "bästa": "best",
+      "vän": "friend"
+    }
   },
   {
     "level": "a2",
@@ -302,7 +525,15 @@
       "ropar",
       "talar"
     ],
-    "translation": "I call my parents every evening."
+    "translation": "I call my parents every evening.",
+    "wordGlossary": {
+      "jag": "I",
+      "ringer": "call",
+      "mina": "my",
+      "föräldrar": "parents",
+      "varje": "every",
+      "kväll": "evening"
+    }
   },
   {
     "id": "sv-fa-7",
@@ -315,7 +546,22 @@
     ],
     "acceptedAnswers": [
       "Jag och min syster är inte alltid överens, men vi stöttar varandra."
-    ]
+    ],
+    "translation": "My sister and I are not always in agreement, but we support each other.",
+    "wordGlossary": {
+      "min": "my",
+      "syster": "sister",
+      "och": "and",
+      "jag": "I",
+      "är": "are",
+      "inte": "not",
+      "alltid": "always",
+      "överens": "in agreement",
+      "men": "but",
+      "vi": "we",
+      "stöttar": "support",
+      "varandra": "each other"
+    }
   },
   {
     "id": "sv-fa-8",
@@ -325,7 +571,20 @@
     "correctAnswer": "Vi har en familjetradition att tillbringa julen tillsammans varje år.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "We have a family tradition to spend Christmas together every year.",
+    "wordGlossary": {
+      "vi": "we",
+      "har": "have",
+      "en": "a",
+      "familjetradition": "family tradition",
+      "att": "to",
+      "tillbringa": "spend",
+      "julen": "Christmas",
+      "tillsammans": "together",
+      "varje": "every",
+      "år": "year"
+    }
   },
   {
     "id": "sv-fa-9",
@@ -335,7 +594,20 @@
     "correctAnswer": "Hur var det att växa upp i en stor familj?",
     "hints": [
       "'What was it like' asks about the experience."
-    ]
+    ],
+    "translation": "What was it like to grow up in a large family?",
+    "wordGlossary": {
+      "hur": "how",
+      "var": "was",
+      "det": "it",
+      "att": "to",
+      "växa": "grow",
+      "upp": "up",
+      "i": "in",
+      "en": "a",
+      "stor": "large",
+      "familj": "family"
+    }
   },
   {
     "id": "sv-fa-27",
@@ -348,7 +620,22 @@
     ],
     "acceptedAnswers": [
       "Mitt förhållande till mina föräldrar har förbättrats sedan jag flyttade hemifrån."
-    ]
+    ],
+    "translation": "My relationship with my parents has gotten better since I moved away from home.",
+    "wordGlossary": {
+      "min": "my",
+      "relation": "relationship",
+      "till": "to",
+      "mina": "my",
+      "föräldrar": "parents",
+      "har": "has",
+      "blivit": "gotten",
+      "bättre": "better",
+      "sedan": "since",
+      "jag": "I",
+      "flyttade": "moved",
+      "hemifrån": "away from home"
+    }
   },
   {
     "id": "sv-fa-28",
@@ -358,7 +645,23 @@
     "correctAnswer": "Jag försöker hålla kontakten med gamla vänner, även när jag har mycket att göra.",
     "hints": [
       "'Keep in touch' means maintain contact."
-    ]
+    ],
+    "translation": "I try to keep in touch with old friends, even when I have a lot to do.",
+    "wordGlossary": {
+      "jag": "I",
+      "försöker": "try",
+      "hålla": "keep",
+      "kontakten": "touch",
+      "med": "with",
+      "gamla": "old",
+      "vänner": "friends",
+      "även": "even",
+      "när": "when",
+      "har": "have",
+      "mycket": "a lot",
+      "att": "to",
+      "göra": "do"
+    }
   },
   {
     "id": "sv-fa-29",
@@ -368,7 +671,22 @@
     "correctAnswer": "Min bror och jag har väldigt olika personligheter, men vi har samma humor.",
     "hints": [
       "Contrast with 'men'; 'humor' covers 'sense of humor'."
-    ]
+    ],
+    "translation": "My brother and I have very different personalities, but we have the same sense of humor.",
+    "wordGlossary": {
+      "min": "my",
+      "bror": "brother",
+      "och": "and",
+      "jag": "I",
+      "har": "have",
+      "väldigt": "very",
+      "olika": "different",
+      "personligheter": "personalities",
+      "men": "but",
+      "vi": "we",
+      "samma": "same",
+      "humor": "humor"
+    }
   },
   {
     "id": "sv-fa-30",
@@ -380,7 +698,26 @@
       "Give a reason that combines distance and schedule."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "We live quite far apart, and I struggle to find time around work commitments."
+    "answerEnglish": "We live quite far apart, and I struggle to find time around work commitments.",
+    "translation": "We live quite far apart, and I have a hard time making time with work.",
+    "wordGlossary": {
+      "vi": "we",
+      "bor": "live",
+      "ganska": "quite",
+      "långt": "far",
+      "ifrån": "from",
+      "varandra": "each other",
+      "och": "and",
+      "jag": "I",
+      "har": "have",
+      "svårt": "hard time",
+      "att": "to",
+      "få": "get",
+      "tiden": "time",
+      "räcka": "suffice",
+      "med": "with",
+      "jobbet": "work"
+    }
   },
   {
     "id": "sv-fa-31",
@@ -390,7 +727,23 @@
     "correctAnswer": "Eftersom jag växte upp i en liten stad uppskattar jag den sammansvetsade gemenskapen där.",
     "hints": [
       "'Close-knit' means a tight, supportive community."
-    ]
+    ],
+    "translation": "Since I grew up in a small town, I appreciate the close-knit community there.",
+    "wordGlossary": {
+      "eftersom": "since",
+      "jag": "I",
+      "växte": "grew",
+      "upp": "up",
+      "i": "in",
+      "en": "a",
+      "liten": "small",
+      "stad": "town",
+      "uppskattar": "appreciate",
+      "den": "the",
+      "sammansvetsade": "close-knit",
+      "gemenskapen": "community",
+      "där": "there"
+    }
   },
   {
     "id": "sv-fa-32",
@@ -400,7 +753,21 @@
     "correctAnswer": "Hur balanserar du tiden mellan din familj och ditt sociala liv?",
     "hints": [
       "'Balance' here means manage both fairly."
-    ]
+    ],
+    "translation": "How do you balance your time between your family and your social life?",
+    "wordGlossary": {
+      "hur": "how",
+      "balanserar": "balance",
+      "du": "you",
+      "tiden": "time",
+      "mellan": "between",
+      "din": "your",
+      "familj": "family",
+      "och": "and",
+      "ditt": "your",
+      "sociala": "social",
+      "liv": "life"
+    }
   },
   {
     "id": "sv-fa-33",
@@ -413,7 +780,21 @@
     ],
     "acceptedAnswers": [
       "Vi växte isär efter universitetet, men vi har nyligen fått kontakt igen."
-    ]
+    ],
+    "translation": "We drifted apart after university, but we have recently made contact again.",
+    "wordGlossary": {
+      "vi": "we",
+      "gled": "drifted",
+      "isär": "apart",
+      "efter": "after",
+      "universitetet": "university",
+      "men": "but",
+      "har": "have",
+      "nyligen": "recently",
+      "fått": "made",
+      "kontakt": "contact",
+      "igen": "again"
+    }
   },
   {
     "level": "b1",
@@ -423,7 +804,17 @@
     "hints": [
       "B1 relationship statement."
     ],
-    "id": "sv-fa-b1-59"
+    "id": "sv-fa-b1-59",
+    "translation": "Good friendship requires trust and honest communication.",
+    "wordGlossary": {
+      "god": "good",
+      "vänskap": "friendship",
+      "kräver": "requires",
+      "förtroende": "trust",
+      "och": "and",
+      "ärlig": "honest",
+      "kommunikation": "communication"
+    }
   },
   {
     "level": "b1",
@@ -434,7 +825,18 @@
       "Support-oriented question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-fa-b1-60"
+    "id": "sv-fa-b1-60",
+    "translation": "What do you do when a friend needs support?",
+    "wordGlossary": {
+      "vad": "what",
+      "gör": "do",
+      "du": "you",
+      "när": "when",
+      "en": "a",
+      "vän": "friend",
+      "behöver": "needs",
+      "stöd": "support"
+    }
   },
   {
     "level": "b1",
@@ -452,7 +854,15 @@
       "ut",
       "emot"
     ],
-    "translation": "Family traditions help us stick together."
+    "translation": "Family traditions help us stick together.",
+    "wordGlossary": {
+      "familjetraditioner": "family traditions",
+      "hjälper": "help",
+      "oss": "us",
+      "att": "to",
+      "hålla": "stick together",
+      "ihop": "stick together"
+    }
   },
   {
     "id": "sv-fa-10",
@@ -465,7 +875,20 @@
     ],
     "acceptedAnswers": [
       "Dynamiken i en ombildad familj kan vara komplex men djupt givande."
-    ]
+    ],
+    "translation": "The dynamics in a blended family can be complex but deeply rewarding.",
+    "wordGlossary": {
+      "dynamiken": "dynamics",
+      "i": "in",
+      "en": "a",
+      "bonusfamilj": "blended family",
+      "kan": "can",
+      "vara": "be",
+      "komplex": "complex",
+      "men": "but",
+      "djupt": "deeply",
+      "givande": "rewarding"
+    }
   },
   {
     "id": "sv-fa-11",
@@ -478,7 +901,22 @@
     ],
     "acceptedAnswers": [
       "Jag har fått lära mig att värdera lojalitet och ärlighet över allt annat."
-    ]
+    ],
+    "translation": "I have been raised to value loyalty and honesty above all else.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "uppfostrats": "been raised",
+      "till": "to",
+      "att": "to",
+      "värdera": "value",
+      "lojalitet": "loyalty",
+      "och": "and",
+      "ärlighet": "honesty",
+      "över": "above",
+      "allt": "all",
+      "annat": "else"
+    }
   },
   {
     "id": "sv-fa-12",
@@ -488,7 +926,20 @@
     "correctAnswer": "Intergenerationella relationer inom en familj kan återspegla bredare samhälleliga förändringar.",
     "hints": [
       "'Intergenerational' refers to connections across different generations."
-    ]
+    ],
+    "translation": "Intergenerational relations within a family can reflect broader societal changes.",
+    "wordGlossary": {
+      "intergenerationella": "intergenerational",
+      "relationer": "relations",
+      "inom": "within",
+      "en": "a",
+      "familj": "family",
+      "kan": "can",
+      "återspegla": "reflect",
+      "bredare": "broader",
+      "samhälleliga": "societal",
+      "förändringar": "changes"
+    }
   },
   {
     "id": "sv-fa-34",
@@ -499,7 +950,26 @@
     "hints": [
       "'Varies considerably' means differs a lot; 'across cultures' means between different societies."
     ],
-    "culturalNote": "In many Asian and southern European cultures, multi-generational households are the norm, while nuclear families are more common in northern Europe and North America."
+    "culturalNote": "In many Asian and southern European cultures, multi-generational households are the norm, while nuclear families are more common in northern Europe and North America.",
+    "translation": "The expectation that adult children should take care of their aging parents varies greatly between different cultures.",
+    "wordGlossary": {
+      "förväntningen": "expectation",
+      "att": "that",
+      "vuxna": "adult",
+      "barn": "children",
+      "ska": "should",
+      "ta": "take",
+      "hand": "care",
+      "om": "of",
+      "sina": "their",
+      "åldrande": "aging",
+      "föräldrar": "parents",
+      "varierar": "varies",
+      "kraftigt": "greatly",
+      "mellan": "between",
+      "olika": "different",
+      "kulturer": "cultures"
+    }
   },
   {
     "id": "sv-fa-35",
@@ -509,7 +979,22 @@
     "correctAnswer": "Att upprätthålla en vänskap på distans kräver kontinuerlig ansträngning och ömsesidigt engagemang.",
     "hints": [
       "'Mutual commitment' means both people must put in effort."
-    ]
+    ],
+    "translation": "Maintaining a friendship at a distance requires continuous effort and mutual commitment.",
+    "wordGlossary": {
+      "att": "to",
+      "upprätthålla": "maintain",
+      "en": "a",
+      "vänskap": "friendship",
+      "på": "at",
+      "distans": "distance",
+      "kräver": "requires",
+      "kontinuerlig": "continuous",
+      "ansträngning": "effort",
+      "och": "and",
+      "ömsesidigt": "mutual",
+      "engagemang": "commitment"
+    }
   },
   {
     "id": "sv-fa-36",
@@ -519,7 +1004,21 @@
     "correctAnswer": "Uppfostrans inverkan på beteendet i vuxen ålder är väldokumenterad inom psykologin.",
     "hints": [
       "'One's upbringing' = how you were raised; 'well-documented' = supported by evidence."
-    ]
+    ],
+    "translation": "The impact of upbringing on behavior in adulthood is well documented in psychology.",
+    "wordGlossary": {
+      "uppfostrans": "upbringing's",
+      "inverkan": "impact",
+      "på": "on",
+      "beteendet": "behavior",
+      "i": "in",
+      "vuxen": "adult",
+      "ålder": "age",
+      "är": "is",
+      "väldokumenterad": "well documented",
+      "inom": "in",
+      "psykologin": "psychology"
+    }
   },
   {
     "id": "sv-fa-37",
@@ -529,7 +1028,20 @@
     "correctAnswer": "I vilken utsträckning tror du att familjen formar individuell identitet?",
     "hints": [
       "'To what extent' asks how much or how strongly."
-    ]
+    ],
+    "translation": "To what extent do you think the family shapes individual identity?",
+    "wordGlossary": {
+      "i": "to",
+      "vilken": "what",
+      "utsträckning": "extent",
+      "tror": "think",
+      "du": "you",
+      "att": "that",
+      "familjen": "the family",
+      "formar": "shapes",
+      "individuell": "individual",
+      "identitet": "identity"
+    }
   },
   {
     "id": "sv-fa-38",
@@ -539,7 +1051,24 @@
     "correctAnswer": "Vald familj – nätverket av vänner som blir som en familj – värderas allt högre i dagens samhälle.",
     "hints": [
       "'Chosen family' refers to close friends who fill a family-like role."
-    ]
+    ],
+    "translation": "Chosen family - the network of friends who become like a family - is valued increasingly higher in today's society.",
+    "wordGlossary": {
+      "vald": "chosen",
+      "familj": "family",
+      "nätverket": "the network",
+      "av": "of",
+      "vänner": "friends",
+      "som": "who",
+      "blir": "become",
+      "en": "a",
+      "värderas": "is valued",
+      "allt": "increasingly",
+      "högre": "higher",
+      "i": "in",
+      "dagens": "today's",
+      "samhälle": "society"
+    }
   },
   {
     "level": "b2",
@@ -549,7 +1078,16 @@
     "hints": [
       "Advanced relationship concept."
     ],
-    "id": "sv-fa-b2-69"
+    "id": "sv-fa-b2-69",
+    "translation": "Healthy boundaries can strengthen long-term relationships.",
+    "wordGlossary": {
+      "sunda": "healthy",
+      "gränser": "boundaries",
+      "kan": "can",
+      "stärka": "strengthen",
+      "långsiktiga": "long-term",
+      "relationer": "relationships"
+    }
   },
   {
     "level": "b2",
@@ -567,7 +1105,15 @@
       "påverkade",
       "påverkat"
     ],
-    "translation": "How do the family's expectations influence personal choices?"
+    "translation": "How do the family's expectations influence personal choices?",
+    "wordGlossary": {
+      "hur": "how",
+      "påverkar": "affect",
+      "familjens": "family's",
+      "förväntningar": "expectations",
+      "personliga": "personal",
+      "val": "choices"
+    }
   },
   {
     "level": "b2",
@@ -579,6 +1125,18 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-fa-b2-71",
-    "answerEnglish": "Friendships evolve as people's priorities change."
+    "answerEnglish": "Friendships evolve as people's priorities change.",
+    "translation": "Friendship develops in step with people's priorities changing.",
+    "wordGlossary": {
+      "vänskap": "friendship",
+      "utvecklas": "develops",
+      "i": "in",
+      "takt": "step",
+      "med": "with",
+      "att": "that",
+      "människors": "people's",
+      "prioriteringar": "priorities",
+      "förändras": "change"
+    }
   }
 ]

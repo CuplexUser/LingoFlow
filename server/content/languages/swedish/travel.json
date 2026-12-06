@@ -11,7 +11,13 @@
     "acceptedAnswers": [
       "Var ligger tågstationen?",
       "Var ligger stationen?"
-    ]
+    ],
+    "translation": "Where is the train station?",
+    "wordGlossary": {
+      "var": "where",
+      "är": "is",
+      "tågstationen": "the train station"
+    }
   },
   {
     "id": "sv-tr-2",
@@ -25,7 +31,15 @@
     "acceptedAnswers": [
       "Hur mycket kostar den här biljetten?",
       "Vad kostar den här biljetten?"
-    ]
+    ],
+    "translation": "How much does this ticket cost?",
+    "wordGlossary": {
+      "hur": "how",
+      "mycket": "much",
+      "kostar": "costs",
+      "denna": "this",
+      "biljett": "ticket"
+    }
   },
   {
     "id": "sv-tr-9",
@@ -38,7 +52,15 @@
     ],
     "acceptedAnswers": [
       "Vilket spår går tåget från?"
-    ]
+    ],
+    "translation": "Which track does the train leave from?",
+    "wordGlossary": {
+      "från": "from",
+      "vilket": "which",
+      "spår": "track",
+      "går": "leaves",
+      "tåget": "the train"
+    }
   },
   {
     "id": "sv-tr-13",
@@ -49,7 +71,14 @@
     "hints": [
       "Use 'where is' for location questions."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Where is the nearest bus stop?",
+    "wordGlossary": {
+      "var": "where",
+      "är": "is",
+      "närmaste": "nearest",
+      "busshållplats": "bus stop"
+    }
   },
   {
     "id": "sv-tr-14",
@@ -60,7 +89,14 @@
     "hints": [
       "Simple possession statement."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I have a suitcase.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "en": "a",
+      "resväska": "suitcase"
+    }
   },
   {
     "id": "sv-tr-15",
@@ -74,7 +110,17 @@
     "acceptedAnswers": [
       "Är detta rätt buss till flygplatsen?",
       "Går den här bussen till flygplatsen?"
-    ]
+    ],
+    "translation": "Is this the right bus to the airport?",
+    "wordGlossary": {
+      "är": "is",
+      "det": "this",
+      "här": "this",
+      "rätt": "right",
+      "buss": "bus",
+      "till": "to",
+      "flygplatsen": "the airport"
+    }
   },
   {
     "id": "sv-tr-16",
@@ -85,7 +131,11 @@
     "hints": [
       "Think of where you go to catch a flight."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "airport",
+    "wordGlossary": {
+      "flygplats": "airport"
+    }
   },
   {
     "id": "sv-tr-17",
@@ -95,7 +145,15 @@
     "correctAnswer": "Jag behöver en taxi, tack.",
     "hints": [
       "A polite way to ask for transport."
-    ]
+    ],
+    "translation": "I need a taxi, please.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "en": "a",
+      "taxi": "taxi",
+      "tack": "please"
+    }
   },
   {
     "id": "sv-tr-18",
@@ -105,7 +163,16 @@
     "correctAnswer": "Var kan jag köpa en biljett?",
     "hints": [
       "Use 'where can I' for asking about possibilities."
-    ]
+    ],
+    "translation": "Where can I buy a ticket?",
+    "wordGlossary": {
+      "var": "where",
+      "kan": "can",
+      "jag": "I",
+      "köpa": "buy",
+      "en": "a",
+      "biljett": "ticket"
+    }
   },
   {
     "id": "sv-tr-19",
@@ -116,7 +183,13 @@
     "hints": [
       "A short, important phrase for travelers."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I am lost.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "vilse": "lost"
+    }
   },
   {
     "level": "a1",
@@ -126,7 +199,16 @@
     "hints": [
       "Basic transport sentence."
     ],
-    "id": "sv-tr-a1-40"
+    "id": "sv-tr-a1-40",
+    "translation": "I need a ticket to the center.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "en": "a",
+      "biljett": "ticket",
+      "till": "to",
+      "centrum": "the center"
+    }
   },
   {
     "level": "a1",
@@ -137,7 +219,15 @@
       "Location phrase."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-tr-a1-42"
+    "id": "sv-tr-a1-42",
+    "translation": "My hotel is near the museum.",
+    "wordGlossary": {
+      "mitt": "my",
+      "hotell": "hotel",
+      "ligger": "is located",
+      "nära": "near",
+      "museet": "the museum"
+    }
   },
   {
     "id": "sv-tr-3",
@@ -150,7 +240,17 @@
     ],
     "acceptedAnswers": [
       "Jag behöver ett rum för två nätter."
-    ]
+    ],
+    "translation": "I need a room for two nights.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "ett": "a",
+      "rum": "room",
+      "i": "for",
+      "två": "two",
+      "nätter": "nights"
+    }
   },
   {
     "id": "sv-tr-4",
@@ -160,7 +260,15 @@
     "correctAnswer": "Går denna buss till centrum?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Does this bus go to the center?",
+    "wordGlossary": {
+      "går": "go",
+      "denna": "this",
+      "buss": "bus",
+      "till": "to",
+      "centrum": "the center"
+    }
   },
   {
     "id": "sv-tr-10",
@@ -173,7 +281,18 @@
     ],
     "acceptedAnswers": [
       "Jag skulle vilja checka in. Jag har bokat ett rum."
-    ]
+    ],
+    "translation": "I would like to check in, I have a reservation.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "checka": "check",
+      "in": "in",
+      "har": "have",
+      "en": "a",
+      "bokning": "reservation"
+    }
   },
   {
     "id": "sv-tr-20",
@@ -187,7 +306,16 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Jag skulle vilja växla lite pengar."
-    ]
+    ],
+    "translation": "I would like to exchange some money.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "byta": "exchange",
+      "lite": "some",
+      "pengar": "money"
+    }
   },
   {
     "id": "sv-tr-21",
@@ -197,7 +325,18 @@
     "correctAnswer": "Finns det några guidade turer i gamla stan?",
     "hints": [
       "Use 'are there any' to ask about availability."
-    ]
+    ],
+    "translation": "Are there any guided tours in the old town?",
+    "wordGlossary": {
+      "finns": "are",
+      "det": "there",
+      "några": "any",
+      "guidade": "guided",
+      "turer": "tours",
+      "i": "in",
+      "gamla": "old",
+      "stan": "town"
+    }
   },
   {
     "id": "sv-tr-22",
@@ -207,7 +346,17 @@
     "correctAnswer": "Mitt hotell är ungefär tjugo minuter härifrån.",
     "hints": [
       "Use 'about' to give an approximate time."
-    ]
+    ],
+    "translation": "My hotel is about twenty minutes from here.",
+    "wordGlossary": {
+      "mitt": "my",
+      "hotell": "hotel",
+      "är": "is",
+      "ungefär": "about",
+      "tjugo": "twenty",
+      "minuter": "minutes",
+      "härifrån": "from here"
+    }
   },
   {
     "id": "sv-tr-23",
@@ -217,7 +366,14 @@
     "correctAnswer": "Hur ofta kör flygbussen?",
     "hints": [
       "Use 'how often' to ask about frequency."
-    ]
+    ],
+    "translation": "How often does the airport bus run?",
+    "wordGlossary": {
+      "hur": "how",
+      "ofta": "often",
+      "kör": "run",
+      "flygbussen": "airport bus"
+    }
   },
   {
     "id": "sv-tr-24",
@@ -228,7 +384,17 @@
     "hints": [
       "State what you have, then add the purpose."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I have two bags to check in.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "två": "two",
+      "väskor": "bags",
+      "att": "to",
+      "checka": "check",
+      "in": "in"
+    }
   },
   {
     "id": "sv-tr-25",
@@ -238,7 +404,15 @@
     "correctAnswer": "Kan jag få en fönsterplats?",
     "hints": [
       "A simple 'can I' request."
-    ]
+    ],
+    "translation": "Can I get a window seat?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "få": "get",
+      "en": "a",
+      "fönsterplats": "window seat"
+    }
   },
   {
     "id": "sv-tr-26",
@@ -252,7 +426,14 @@
     "acceptedAnswers": [
       "Utcheckningstiden är klockan elva.",
       "Man ska checka ut senast klockan elva."
-    ]
+    ],
+    "translation": "Checkout is at eleven o'clock.",
+    "wordGlossary": {
+      "utcheckning": "checkout",
+      "är": "is",
+      "klockan": "at",
+      "elva": "eleven"
+    }
   },
   {
     "level": "a2",
@@ -262,7 +443,16 @@
     "hints": [
       "Hotel check-in phrase."
     ],
-    "id": "sv-tr-a2-50"
+    "id": "sv-tr-a2-50",
+    "translation": "I would like to check in, please.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "checka": "check",
+      "in": "in",
+      "tack": "please"
+    }
   },
   {
     "level": "a2",
@@ -273,7 +463,15 @@
       "Travel time question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-tr-a2-51"
+    "id": "sv-tr-a2-51",
+    "translation": "How long does the bus ride take?",
+    "wordGlossary": {
+      "hur": "how",
+      "lång": "long",
+      "tid": "time",
+      "tar": "take",
+      "bussresan": "bus ride"
+    }
   },
   {
     "level": "a2",
@@ -291,7 +489,16 @@
       "tappat",
       "tappa"
     ],
-    "translation": "I lost my boarding pass this morning."
+    "translation": "I lost my boarding pass this morning.",
+    "wordGlossary": {
+      "jag": "I",
+      "tappade": "lost",
+      "bort": "lost",
+      "mitt": "my",
+      "boardingkort": "boarding pass",
+      "i": "this morning",
+      "morse": "this morning"
+    }
   },
   {
     "id": "sv-tr-5",
@@ -301,7 +508,19 @@
     "correctAnswer": "Mitt flyg var försenat på grund av dåligt väder.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "My flight was delayed due to bad weather.",
+    "wordGlossary": {
+      "mitt": "my",
+      "flyg": "flight",
+      "var": "was",
+      "försenat": "delayed",
+      "på": "because of",
+      "grund": "because of",
+      "av": "because of",
+      "dåligt": "bad",
+      "väder": "weather"
+    }
   },
   {
     "id": "sv-tr-6",
@@ -315,7 +534,20 @@
     "acceptedAnswers": [
       "Jag har tappat bort passet och behöver hjälp direkt.",
       "Jag tappade bort mitt pass och behöver hjälp omedelbart."
-    ]
+    ],
+    "translation": "I have lost my passport and need help immediately.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "tappat": "lost",
+      "bort": "lost",
+      "mitt": "my",
+      "pass": "passport",
+      "och": "and",
+      "behöver": "need",
+      "hjälp": "help",
+      "genast": "immediately"
+    }
   },
   {
     "id": "sv-tr-11",
@@ -325,7 +557,16 @@
     "correctAnswer": "Museet ligger på gångavstånd från hotellet.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "The museum is within walking distance from the hotel.",
+    "wordGlossary": {
+      "museet": "museum",
+      "ligger": "is located",
+      "på": "at",
+      "gångavstånd": "walking distance",
+      "från": "from",
+      "hotellet": "hotel"
+    }
   },
   {
     "id": "sv-tr-27",
@@ -338,7 +579,21 @@
     ],
     "acceptedAnswers": [
       "Jag undrade om du kunde rekommendera en bra restaurang här i närheten."
-    ]
+    ],
+    "translation": "I wonder if you could recommend a good local restaurant.",
+    "wordGlossary": {
+      "jag": "I",
+      "undrar": "wonder",
+      "om": "if",
+      "du": "you",
+      "skulle": "could",
+      "kunna": "could",
+      "rekommendera": "recommend",
+      "en": "a",
+      "bra": "good",
+      "lokal": "local",
+      "restaurang": "restaurant"
+    }
   },
   {
     "id": "sv-tr-28",
@@ -351,7 +606,19 @@
     ],
     "acceptedAnswers": [
       "Finns det någon rabatt om jag bokar båda sträckorna samtidigt?"
-    ]
+    ],
+    "translation": "Do you get a discount if you book a round trip at the same time?",
+    "wordGlossary": {
+      "får": "do get",
+      "man": "you",
+      "rabatt": "discount",
+      "om": "if",
+      "bokar": "book",
+      "tur": "round trip",
+      "och": "round trip",
+      "retur": "round trip",
+      "samtidigt": "at the same time"
+    }
   },
   {
     "id": "sv-tr-29",
@@ -362,7 +629,18 @@
     "hints": [
       "Use 'about' for an approximation."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "The journey takes about three hours with one transfer.",
+    "wordGlossary": {
+      "resan": "the journey",
+      "tar": "takes",
+      "ungefär": "about",
+      "tre": "three",
+      "timmar": "hours",
+      "med": "with",
+      "ett": "one",
+      "byte": "transfer"
+    }
   },
   {
     "id": "sv-tr-30",
@@ -372,7 +650,20 @@
     "correctAnswer": "Jag föredrar att resa med lätt packning när det går.",
     "hints": [
       "'Travel light' is an idiom for packing minimally."
-    ]
+    ],
+    "translation": "I prefer to travel with light packing when possible.",
+    "wordGlossary": {
+      "jag": "I",
+      "föredrar": "prefer",
+      "att": "to",
+      "resa": "travel",
+      "med": "with",
+      "lätt": "light",
+      "packning": "packing",
+      "när": "when",
+      "det": "it",
+      "går": "is possible"
+    }
   },
   {
     "id": "sv-tr-31",
@@ -382,7 +673,16 @@
     "correctAnswer": "Vilka dokument behöver jag för gränsövergången?",
     "hints": [
       "Use 'what do I need' to ask about requirements."
-    ]
+    ],
+    "translation": "What documents do I need for the border crossing?",
+    "wordGlossary": {
+      "vilka": "what",
+      "dokument": "documents",
+      "behöver": "need",
+      "jag": "I",
+      "för": "for",
+      "gränsövergången": "the border crossing"
+    }
   },
   {
     "id": "sv-tr-32",
@@ -392,7 +692,26 @@
     "correctAnswer": "Jag var tvungen att boka om till ett dyrare pris efter att mitt ursprungliga flyg ställts in.",
     "hints": [
       "Use 'had to' for past obligation."
-    ]
+    ],
+    "translation": "I had to rebook at a higher price after my original flight was canceled.",
+    "wordGlossary": {
+      "jag": "I",
+      "var": "had to",
+      "tvungen": "had to",
+      "att": "to",
+      "boka": "rebook",
+      "om": "rebook",
+      "till": "to",
+      "ett": "a",
+      "dyrare": "more expensive",
+      "pris": "price",
+      "efter": "after",
+      "mitt": "my",
+      "ursprungliga": "original",
+      "flyg": "flight",
+      "ställts": "was canceled",
+      "in": "was canceled"
+    }
   },
   {
     "id": "sv-tr-33",
@@ -404,7 +723,18 @@
       "Stay calm and polite; offer evidence."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I have a confirmation email — could you check again?"
+    "answerEnglish": "I have a confirmation email — could you check again?",
+    "translation": "I have a confirmation email – can you check again?",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "ett": "a",
+      "bekräftelsemejl": "confirmation email",
+      "kan": "can",
+      "du": "you",
+      "kolla": "check",
+      "igen": "again"
+    }
   },
   {
     "level": "b1",
@@ -414,7 +744,18 @@
     "hints": [
       "Reason clause in travel context."
     ],
-    "id": "sv-tr-b1-60"
+    "id": "sv-tr-b1-60",
+    "translation": "We changed our route because of the weather.",
+    "wordGlossary": {
+      "vi": "we",
+      "ändrade": "changed",
+      "vår": "our",
+      "rutt": "route",
+      "på": "because of",
+      "grund": "because of",
+      "av": "because of",
+      "vädret": "the weather"
+    }
   },
   {
     "level": "b1",
@@ -425,7 +766,17 @@
       "Recommendation question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-tr-b1-61"
+    "id": "sv-tr-b1-61",
+    "translation": "Which neighborhood is best for local food?",
+    "wordGlossary": {
+      "vilken": "which",
+      "stadsdel": "neighborhood",
+      "är": "is",
+      "bäst": "best",
+      "för": "for",
+      "lokal": "local",
+      "mat": "food"
+    }
   },
   {
     "level": "b1",
@@ -443,7 +794,17 @@
       "självständigt",
       "självständighet"
     ],
-    "translation": "Traveling alone helped me become more independent."
+    "translation": "Traveling alone helped me become more independent.",
+    "wordGlossary": {
+      "att": "to",
+      "resa": "travel",
+      "ensam": "alone",
+      "hjälpte": "helped",
+      "mig": "me",
+      "bli": "become",
+      "mer": "more",
+      "självständig": "independent"
+    }
   },
   {
     "id": "sv-tr-7",
@@ -453,7 +814,18 @@
     "correctAnswer": "Kan du rekommendera en säker stadsdel nära centrum?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "Can you recommend a safe neighborhood near the center?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "rekommendera": "recommend",
+      "en": "a",
+      "säker": "safe",
+      "stadsdel": "neighborhood",
+      "nära": "near",
+      "centrum": "center"
+    }
   },
   {
     "id": "sv-tr-8",
@@ -463,7 +835,22 @@
     "correctAnswer": "Jag skulle föredra en lugnare väg, även om det tar längre tid.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I would prefer a quieter route, even if it takes longer.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "föredra": "prefer",
+      "en": "a",
+      "lugnare": "quieter",
+      "väg": "route",
+      "även": "even",
+      "om": "if",
+      "det": "it",
+      "tar": "takes",
+      "längre": "longer",
+      "tid": "time"
+    }
   },
   {
     "id": "sv-tr-12",
@@ -473,7 +860,20 @@
     "correctAnswer": "Finns det en snabbare förbindelse om jag byter linje en gång?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "Is there a faster connection if I change lines once?",
+    "wordGlossary": {
+      "finns": "is there",
+      "det": "is there",
+      "en": "a",
+      "snabbare": "faster",
+      "förbindelse": "connection",
+      "om": "if",
+      "jag": "I",
+      "byter": "change",
+      "linje": "line",
+      "gång": "time"
+    }
   },
   {
     "id": "sv-tr-34",
@@ -483,7 +883,19 @@
     "correctAnswer": "Trots förseningarna hann jag med anslutningen med några minuters marginal.",
     "hints": [
       "'Despite' introduces a concession; 'with minutes to spare' is idiomatic."
-    ]
+    ],
+    "translation": "Despite the delays, I made the connection with a margin of a few minutes.",
+    "wordGlossary": {
+      "trots": "despite",
+      "förseningarna": "the delays",
+      "hann": "made",
+      "jag": "I",
+      "med": "with",
+      "anslutningen": "the connection",
+      "några": "a few",
+      "minuters": "minutes'",
+      "marginal": "margin"
+    }
   },
   {
     "id": "sv-tr-35",
@@ -493,7 +905,19 @@
     "correctAnswer": "Kan du beskriva avboknings- och återbetalningspolicyn för denna biljettklass?",
     "hints": [
       "'Outline' here means 'explain briefly'. 'Fare class' is a travel-specific term."
-    ]
+    ],
+    "translation": "Can you describe the cancellation and refund policy for this ticket class?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "beskriva": "describe",
+      "avboknings": "cancellation",
+      "och": "and",
+      "återbetalningspolicyn": "refund policy",
+      "för": "for",
+      "denna": "this",
+      "biljettklass": "ticket class"
+    }
   },
   {
     "id": "sv-tr-36",
@@ -503,7 +927,23 @@
     "correctAnswer": "Jag debiterades orättvist en avgift för övervikt på bagaget och vill bestrida den.",
     "hints": [
       "Passive voice for what happened to you; 'dispute' means formally challenge."
-    ]
+    ],
+    "translation": "I was unfairly charged a baggage excess fee and want to dispute it.",
+    "wordGlossary": {
+      "jag": "I",
+      "debiterades": "was charged",
+      "orättvist": "unfairly",
+      "en": "a",
+      "avgift": "fee",
+      "för": "for",
+      "övervikt": "excess weight",
+      "på": "on",
+      "bagaget": "the luggage",
+      "och": "and",
+      "vill": "want",
+      "bestrida": "dispute",
+      "den": "it"
+    }
   },
   {
     "id": "sv-tr-37",
@@ -514,7 +954,19 @@
     "hints": [
       "Gerund subject ('Having...') with 'considerably' as an intensifier."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Having a local SIM card makes navigation significantly easier.",
+    "wordGlossary": {
+      "att": "to",
+      "ha": "have",
+      "ett": "a",
+      "lokalt": "local",
+      "sim-kort": "SIM card",
+      "gör": "makes",
+      "navigeringen": "the navigation",
+      "betydligt": "significantly",
+      "enklare": "easier"
+    }
   },
   {
     "id": "sv-tr-38",
@@ -524,7 +976,21 @@
     "correctAnswer": "Jag föredrar oftast tåg framför flyg på resor under fem timmar.",
     "hints": [
       "'I tend to' softens a personal preference naturally."
-    ]
+    ],
+    "translation": "I usually prefer trains over planes on trips under five hours.",
+    "wordGlossary": {
+      "jag": "I",
+      "föredrar": "prefer",
+      "oftast": "usually",
+      "tåg": "trains",
+      "framför": "over",
+      "flyg": "planes",
+      "på": "on",
+      "resor": "trips",
+      "under": "under",
+      "fem": "five",
+      "timmar": "hours"
+    }
   },
   {
     "id": "sv-tr-39",
@@ -535,7 +1001,27 @@
     "hints": [
       "'Gå igenom tullen' = clear customs; 'mellanlandning' = layover."
     ],
-    "culturalNote": "In the US and many countries, you must collect and recheck your luggage on international connections even if your final destination is domestic."
+    "culturalNote": "In the US and many countries, you must collect and recheck your luggage on international connections even if your final destination is domestic.",
+    "translation": "The layover gives me just enough time to go through customs and check my luggage again.",
+    "wordGlossary": {
+      "mellanlandningen": "the layover",
+      "ger": "gives",
+      "mig": "me",
+      "precis": "just",
+      "tillräckligt": "enough",
+      "med": "enough",
+      "tid": "time",
+      "för": "for",
+      "att": "to",
+      "gå": "go",
+      "igenom": "through",
+      "tullen": "the customs",
+      "och": "and",
+      "checka": "check",
+      "in": "in",
+      "bagaget": "the luggage",
+      "igen": "again"
+    }
   },
   {
     "level": "b2",
@@ -545,7 +1031,17 @@
     "hints": [
       "B2 travel perspective."
     ],
-    "id": "sv-tr-b2-70"
+    "id": "sv-tr-b2-70",
+    "translation": "Efficient public transport made the whole trip more sustainable.",
+    "wordGlossary": {
+      "effektiv": "efficient",
+      "kollektivtrafik": "public transport",
+      "gjorde": "made",
+      "hela": "whole",
+      "resan": "the trip",
+      "mer": "more",
+      "hållbar": "sustainable"
+    }
   },
   {
     "level": "b2",
@@ -563,7 +1059,18 @@
       "skadade",
       "skadat"
     ],
-    "translation": "How can tourism support local communities without harming them?"
+    "translation": "How can tourism support local communities without harming them?",
+    "wordGlossary": {
+      "hur": "how",
+      "kan": "can",
+      "turismen": "tourism",
+      "stödja": "support",
+      "lokalsamhällen": "local communities",
+      "utan": "without",
+      "att": "to",
+      "skada": "harm",
+      "dem": "them"
+    }
   },
   {
     "level": "b2",
@@ -575,6 +1082,18 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-tr-b2-72",
-    "answerEnglish": "I had contingency plans in case flights were delayed."
+    "answerEnglish": "I had contingency plans in case flights were delayed.",
+    "translation": "I had a backup plan in case the flights were delayed.",
+    "wordGlossary": {
+      "jag": "I",
+      "hade": "had",
+      "en": "a",
+      "reservplan": "backup plan",
+      "ifall": "in case",
+      "flygen": "the flights",
+      "skulle": "would",
+      "bli": "be",
+      "försenade": "delayed"
+    }
   }
 ]

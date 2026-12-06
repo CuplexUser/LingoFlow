@@ -7,7 +7,13 @@
     "correctAnswer": "Hon är lärare.",
     "hints": [
       "No article before a profession after 'är'."
-    ]
+    ],
+    "translation": "She is a teacher.",
+    "wordGlossary": {
+      "hon": "she",
+      "är": "is",
+      "lärare": "teacher"
+    }
   },
   {
     "id": "sv-gr-2",
@@ -17,7 +23,14 @@
     "correctAnswer": "De är mina vänner.",
     "hints": [
       "'Är' has the same form for all persons; 'mina' agrees with the plural 'vänner'."
-    ]
+    ],
+    "translation": "They are my friends.",
+    "wordGlossary": {
+      "de": "they",
+      "är": "are",
+      "mina": "my",
+      "vänner": "friends"
+    }
   },
   {
     "id": "sv-gr-3",
@@ -30,7 +43,14 @@
     ],
     "acceptedAnswers": [
       "Jag tycker inte om kaffe."
-    ]
+    ],
+    "translation": "I do not like coffee.",
+    "wordGlossary": {
+      "jag": "I",
+      "gillar": "like",
+      "inte": "not",
+      "kaffe": "coffee"
+    }
   },
   {
     "id": "sv-gr-13",
@@ -40,7 +60,13 @@
     "correctAnswer": "Vi är studenter.",
     "hints": [
       "'Är' is the same for every person; 'student' → 'studenter'."
-    ]
+    ],
+    "translation": "We are students.",
+    "wordGlossary": {
+      "vi": "we",
+      "är": "are",
+      "studenter": "students"
+    }
   },
   {
     "id": "sv-gr-14",
@@ -58,7 +84,14 @@
       "studerat",
       "studerande"
     ],
-    "translation": "He studies English every day."
+    "translation": "He studies English every day.",
+    "wordGlossary": {
+      "han": "he",
+      "studerar": "studies",
+      "engelska": "English",
+      "varje": "every",
+      "dag": "day"
+    }
   },
   {
     "id": "sv-gr-15",
@@ -71,7 +104,16 @@
     ],
     "acceptedAnswers": [
       "Det ligger en bok på bordet."
-    ]
+    ],
+    "translation": "There is a book on the table.",
+    "wordGlossary": {
+      "det": "there",
+      "finns": "is",
+      "en": "a",
+      "bok": "book",
+      "på": "on",
+      "bordet": "the table"
+    }
   },
   {
     "id": "sv-gr-16",
@@ -84,7 +126,13 @@
     ],
     "acceptedAnswers": [
       "Tycker du om te?"
-    ]
+    ],
+    "translation": "Do you like tea?",
+    "wordGlossary": {
+      "gillar": "like",
+      "du": "you",
+      "te": "tea"
+    }
   },
   {
     "id": "sv-gr-17",
@@ -102,7 +150,13 @@
       "det",
       "den"
     ],
-    "translation": "She has an umbrella."
+    "translation": "She has an umbrella.",
+    "wordGlossary": {
+      "hon": "she",
+      "har": "has",
+      "ett": "an",
+      "paraply": "umbrella"
+    }
   },
   {
     "id": "sv-gr-18",
@@ -113,7 +167,14 @@
     "hints": [
       "'Inte' follows the verb: 'Jag är inte'."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I am not tired.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "inte": "not",
+      "trött": "tired"
+    }
   },
   {
     "id": "sv-gr-19",
@@ -126,7 +187,12 @@
     ],
     "acceptedAnswers": [
       "Katterna ligger och sover."
-    ]
+    ],
+    "translation": "The cats are sleeping.",
+    "wordGlossary": {
+      "katterna": "the cats",
+      "sover": "are sleeping"
+    }
   },
   {
     "level": "a1",
@@ -136,7 +202,16 @@
     "hints": [
       "'Går' is the same for every person; 'till skolan' = to school."
     ],
-    "id": "sv-gr-a1-39"
+    "id": "sv-gr-a1-39",
+    "translation": "She goes to school every day.",
+    "wordGlossary": {
+      "hon": "she",
+      "går": "goes",
+      "till": "to",
+      "skolan": "school",
+      "varje": "every",
+      "dag": "day"
+    }
   },
   {
     "level": "a1",
@@ -150,7 +225,13 @@
     "id": "sv-gr-a1-40",
     "acceptedAnswers": [
       "De är glada."
-    ]
+    ],
+    "translation": "They are happy.",
+    "wordGlossary": {
+      "de": "they",
+      "är": "are",
+      "lyckliga": "happy"
+    }
   },
   {
     "level": "a1",
@@ -161,7 +242,15 @@
       "Grammar-check question."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-gr-a1-41"
+    "id": "sv-gr-a1-41",
+    "translation": "Is this sentence correct?",
+    "wordGlossary": {
+      "är": "is",
+      "den": "this",
+      "här": "this",
+      "meningen": "sentence",
+      "korrekt": "correct"
+    }
   },
   {
     "id": "sv-gr-4",
@@ -175,7 +264,15 @@
     "acceptedAnswers": [
       "Jag gick till mataffären igår.",
       "Igår gick jag till affären."
-    ]
+    ],
+    "translation": "I went to the supermarket yesterday.",
+    "wordGlossary": {
+      "jag": "I",
+      "gick": "went",
+      "till": "to",
+      "stormarknaden": "the supermarket",
+      "igår": "yesterday"
+    }
   },
   {
     "id": "sv-gr-5",
@@ -188,7 +285,16 @@
     ],
     "acceptedAnswers": [
       "Hon har väntat en timme."
-    ]
+    ],
+    "translation": "She has been waiting for an hour.",
+    "wordGlossary": {
+      "hon": "she",
+      "har": "has",
+      "väntat": "waited",
+      "i": "for",
+      "en": "an",
+      "timme": "hour"
+    }
   },
   {
     "id": "sv-gr-6",
@@ -201,7 +307,16 @@
     ],
     "acceptedAnswers": [
       "Om det regnar kommer vi att stanna inne."
-    ]
+    ],
+    "translation": "If it rains we stay inside.",
+    "wordGlossary": {
+      "om": "if",
+      "det": "it",
+      "regnar": "rains",
+      "stannar": "stay",
+      "vi": "we",
+      "inne": "inside"
+    }
   },
   {
     "id": "sv-gr-20",
@@ -219,7 +334,15 @@
       "gått",
       "gå"
     ],
-    "translation": "Last Saturday I went to the movies."
+    "translation": "Last Saturday I went to the movies.",
+    "wordGlossary": {
+      "i": "last",
+      "lördags": "Saturday",
+      "gick": "went",
+      "jag": "I",
+      "på": "to",
+      "bio": "movies"
+    }
   },
   {
     "id": "sv-gr-21",
@@ -233,7 +356,16 @@
     "acceptedAnswers": [
       "Han jobbade klockan sju i morse.",
       "Klockan sju i morse höll han på att jobba."
-    ]
+    ],
+    "translation": "At seven o'clock this morning he was working.",
+    "wordGlossary": {
+      "klockan": "o'clock",
+      "sju": "seven",
+      "i": "this morning",
+      "morse": "this morning",
+      "jobbade": "was working",
+      "han": "he"
+    }
   },
   {
     "id": "sv-gr-22",
@@ -243,7 +375,17 @@
     "correctAnswer": "Vi har bott här i fem år.",
     "hints": [
       "Perfect tense (har bott) + 'i' for a duration up to now."
-    ]
+    ],
+    "translation": "We have lived here for five years.",
+    "wordGlossary": {
+      "vi": "we",
+      "har": "have",
+      "bott": "lived",
+      "här": "here",
+      "i": "for",
+      "fem": "five",
+      "år": "years"
+    }
   },
   {
     "id": "sv-gr-23",
@@ -261,7 +403,17 @@
       "mycket",
       "fler"
     ],
-    "translation": "This book is more interesting than the other one."
+    "translation": "This book is more interesting than the other one.",
+    "wordGlossary": {
+      "den": "this",
+      "här": "this",
+      "boken": "book",
+      "är": "is",
+      "mer": "more",
+      "intressant": "interesting",
+      "än": "than",
+      "andra": "other"
+    }
   },
   {
     "id": "sv-gr-24",
@@ -274,7 +426,15 @@
     ],
     "acceptedAnswers": [
       "Har du någonsin varit i Paris?"
-    ]
+    ],
+    "translation": "Have you been to Paris?",
+    "wordGlossary": {
+      "har": "have",
+      "du": "you",
+      "varit": "been",
+      "i": "in",
+      "paris": "Paris"
+    }
   },
   {
     "id": "sv-gr-25",
@@ -284,7 +444,17 @@
     "correctAnswer": "Hon brukade spela piano när hon var ung.",
     "hints": [
       "'Used to' expresses a past habit that no longer continues."
-    ]
+    ],
+    "translation": "She used to play the piano when she was young.",
+    "wordGlossary": {
+      "hon": "she",
+      "brukade": "used to",
+      "spela": "play",
+      "piano": "piano",
+      "när": "when",
+      "var": "was",
+      "ung": "young"
+    }
   },
   {
     "id": "sv-gr-26",
@@ -297,7 +467,15 @@
     ],
     "acceptedAnswers": [
       "Du borde dricka mer vatten."
-    ]
+    ],
+    "translation": "You should drink more water.",
+    "wordGlossary": {
+      "du": "you",
+      "bör": "should",
+      "dricka": "drink",
+      "mer": "more",
+      "vatten": "water"
+    }
   },
   {
     "level": "a2",
@@ -307,7 +485,17 @@
     "hints": [
       "Present perfect for duration."
     ],
-    "id": "sv-gr-a2-49"
+    "id": "sv-gr-a2-49",
+    "translation": "I have lived here for two years.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "bott": "lived",
+      "här": "here",
+      "i": "for",
+      "två": "two",
+      "år": "years"
+    }
   },
   {
     "level": "a2",
@@ -318,7 +506,18 @@
       "First conditional pattern."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-gr-a2-50"
+    "id": "sv-gr-a2-50",
+    "translation": "If it rains we will stay home.",
+    "wordGlossary": {
+      "om": "if",
+      "det": "it",
+      "regnar": "rains",
+      "kommer": "will",
+      "vi": "we",
+      "att": "to",
+      "stanna": "stay",
+      "hemma": "home"
+    }
   },
   {
     "level": "a2",
@@ -336,7 +535,15 @@
       "mer",
       "mest"
     ],
-    "translation": "I have a lot of friends in Stockholm."
+    "translation": "I have a lot of friends in Stockholm.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "många": "many",
+      "vänner": "friends",
+      "i": "in",
+      "stockholm": "Stockholm"
+    }
   },
   {
     "id": "sv-gr-7",
@@ -346,7 +553,21 @@
     "correctAnswer": "Om jag hade mer tid skulle jag lära mig ett tredje språk.",
     "hints": [
       "'Om' + past tense, then 'skulle' + infinitive; note the inverted 'skulle jag'."
-    ]
+    ],
+    "translation": "If I had more time I would learn a third language.",
+    "wordGlossary": {
+      "om": "if",
+      "jag": "I",
+      "hade": "had",
+      "mer": "more",
+      "tid": "time",
+      "skulle": "would",
+      "lära": "learn",
+      "mig": "learn",
+      "ett": "a",
+      "tredje": "third",
+      "språk": "language"
+    }
   },
   {
     "id": "sv-gr-8",
@@ -359,7 +580,18 @@
     ],
     "acceptedAnswers": [
       "När hon kommer kommer vi att ha ätit klart."
-    ]
+    ],
+    "translation": "When she comes we will have already eaten.",
+    "wordGlossary": {
+      "när": "when",
+      "hon": "she",
+      "kommer": "comes",
+      "har": "have",
+      "vi": "we",
+      "redan": "already",
+      "ätit": "eaten",
+      "klart": "finished"
+    }
   },
   {
     "id": "sv-gr-9",
@@ -372,7 +604,17 @@
     ],
     "acceptedAnswers": [
       "Trots tröttheten fortsatte hon att jobba."
-    ]
+    ],
+    "translation": "Despite being tired she continued to work.",
+    "wordGlossary": {
+      "trots": "despite",
+      "att": "that",
+      "hon": "she",
+      "var": "was",
+      "trött": "tired",
+      "fortsatte": "continued",
+      "arbeta": "to work"
+    }
   },
   {
     "id": "sv-gr-27",
@@ -390,7 +632,15 @@
       "skrivit",
       "skrivs"
     ],
-    "translation": "The report was written by the team last week."
+    "translation": "The report was written by the team last week.",
+    "wordGlossary": {
+      "rapporten": "report",
+      "skrevs": "was written",
+      "av": "by",
+      "teamet": "team",
+      "förra": "last",
+      "veckan": "week"
+    }
   },
   {
     "id": "sv-gr-28",
@@ -400,7 +650,19 @@
     "correctAnswer": "Han berättade för mig att han redan hade skickat e-postmeddelandet.",
     "hints": [
       "Reported speech shifts tense: 'has sent' → 'had sent'."
-    ]
+    ],
+    "translation": "He told me that he had already sent the email.",
+    "wordGlossary": {
+      "han": "he",
+      "berättade": "told",
+      "för": "to",
+      "mig": "me",
+      "att": "that",
+      "redan": "already",
+      "hade": "had",
+      "skickat": "sent",
+      "e-postmeddelandet": "the email"
+    }
   },
   {
     "id": "sv-gr-29",
@@ -410,7 +672,17 @@
     "correctAnswer": "Jag önskar att jag hade mer tid att öva.",
     "hints": [
       "'Önska att' + past tense for an unreal present wish."
-    ]
+    ],
+    "translation": "I wish I had more time to practice.",
+    "wordGlossary": {
+      "jag": "I",
+      "önskar": "wish",
+      "att": "that",
+      "hade": "had",
+      "mer": "more",
+      "tid": "time",
+      "öva": "to practice"
+    }
   },
   {
     "id": "sv-gr-30",
@@ -423,7 +695,19 @@
     ],
     "acceptedAnswers": [
       "Inte nog med att hon vann loppet, hon slog också rekordet."
-    ]
+    ],
+    "translation": "She not only won the race, but also broke the record.",
+    "wordGlossary": {
+      "hon": "she",
+      "vann": "won",
+      "inte": "not",
+      "bara": "only",
+      "loppet": "the race",
+      "utan": "but",
+      "slog": "broke",
+      "också": "also",
+      "rekordet": "the record"
+    }
   },
   {
     "id": "sv-gr-31",
@@ -433,7 +717,17 @@
     "correctAnswer": "Hon är van vid att vakna tidigt.",
     "hints": [
       "'Vara van vid att' + infinitive = to be used to doing."
-    ]
+    ],
+    "translation": "She is used to waking up early.",
+    "wordGlossary": {
+      "hon": "she",
+      "är": "is",
+      "van": "used",
+      "vid": "to",
+      "att": "to",
+      "vakna": "wake up",
+      "tidigt": "early"
+    }
   },
   {
     "id": "sv-gr-32",
@@ -443,7 +737,19 @@
     "correctAnswer": "Mötet ställdes in på grund av de dåliga väderförhållandena.",
     "hints": [
       "'Owing to' is a formal way of saying 'because of'."
-    ]
+    ],
+    "translation": "The meeting was canceled due to the bad weather conditions.",
+    "wordGlossary": {
+      "mötet": "the meeting",
+      "ställdes": "was canceled",
+      "in": "was canceled",
+      "på": "because of",
+      "grund": "because of",
+      "av": "because of",
+      "de": "the",
+      "dåliga": "bad",
+      "väderförhållandena": "weather conditions"
+    }
   },
   {
     "id": "sv-gr-33",
@@ -461,7 +767,15 @@
       "vars",
       "vad"
     ],
-    "translation": "The person who called didn't leave a message."
+    "translation": "The person who called didn't leave a message.",
+    "wordGlossary": {
+      "personen": "the person",
+      "som": "who",
+      "ringde": "called",
+      "lämnade": "left",
+      "inget": "no",
+      "meddelande": "message"
+    }
   },
   {
     "level": "b1",
@@ -471,7 +785,17 @@
     "hints": [
       "Use past form after 'wish' for present unreal situations."
     ],
-    "id": "sv-gr-b1-59"
+    "id": "sv-gr-b1-59",
+    "translation": "I wish I had more time to practice.",
+    "wordGlossary": {
+      "jag": "I",
+      "önskar": "wish",
+      "att": "that",
+      "hade": "had",
+      "mer": "more",
+      "tid": "time",
+      "öva": "to practice"
+    }
   },
   {
     "level": "b1",
@@ -482,7 +806,19 @@
       "Relative clause example."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-gr-b1-60"
+    "id": "sv-gr-b1-60",
+    "translation": "The report that you sent was of great help.",
+    "wordGlossary": {
+      "den": "the",
+      "rapport": "report",
+      "som": "that",
+      "du": "you",
+      "skickade": "sent",
+      "var": "was",
+      "till": "of",
+      "stor": "great",
+      "hjälp": "help"
+    }
   },
   {
     "level": "b1",
@@ -500,7 +836,15 @@
       "passiva",
       "passivet"
     ],
-    "translation": "When should I use the passive form?"
+    "translation": "When should I use the passive form?",
+    "wordGlossary": {
+      "när": "when",
+      "ska": "should",
+      "jag": "I",
+      "använda": "use",
+      "passiv": "passive",
+      "form": "form"
+    }
   },
   {
     "id": "sv-gr-10",
@@ -510,7 +854,19 @@
     "correctAnswer": "Hade jag vetat om förseningen hade jag tagit ett tidigare tåg.",
     "hints": [
       "Inverted third conditional: 'Had I...' replaces 'If I had...'"
-    ]
+    ],
+    "translation": "Had I known about the delay, I would have taken an earlier train.",
+    "wordGlossary": {
+      "hade": "had",
+      "jag": "I",
+      "vetat": "known",
+      "om": "about",
+      "förseningen": "the delay",
+      "tagit": "taken",
+      "ett": "an",
+      "tidigare": "earlier",
+      "tåg": "train"
+    }
   },
   {
     "id": "sv-gr-11",
@@ -520,7 +876,19 @@
     "correctAnswer": "Sällan har jag sett en sådan uppmärksamhet på detaljer.",
     "hints": [
       "The verb comes second in Swedish: after 'Sällan' comes 'har jag'."
-    ]
+    ],
+    "translation": "Rarely have I seen such attention to detail.",
+    "wordGlossary": {
+      "sällan": "rarely",
+      "har": "have",
+      "jag": "I",
+      "sett": "seen",
+      "en": "a",
+      "sådan": "such",
+      "uppmärksamhet": "attention",
+      "på": "to",
+      "detaljer": "detail"
+    }
   },
   {
     "id": "sv-gr-12",
@@ -530,7 +898,18 @@
     "correctAnswer": "Förslaget, som utarbetats under flera månader, avvisades slutligen.",
     "hints": [
       "Non-defining relative clause in commas; past perfect passive."
-    ]
+    ],
+    "translation": "The proposal, which had been prepared over several months, was finally rejected.",
+    "wordGlossary": {
+      "förslaget": "the proposal",
+      "som": "which",
+      "utarbetats": "had been prepared",
+      "under": "over",
+      "flera": "several",
+      "månader": "months",
+      "avvisades": "was rejected",
+      "slutligen": "finally"
+    }
   },
   {
     "id": "sv-gr-34",
@@ -540,7 +919,17 @@
     "correctAnswer": "Hon hade knappt kommit förrän mötet började.",
     "hints": [
       "'Knappt ... förrän' = no sooner ... than."
-    ]
+    ],
+    "translation": "She had hardly arrived before the meeting began.",
+    "wordGlossary": {
+      "hon": "she",
+      "hade": "had",
+      "knappt": "hardly",
+      "kommit": "arrived",
+      "förrän": "before",
+      "mötet": "the meeting",
+      "började": "began"
+    }
   },
   {
     "id": "sv-gr-35",
@@ -550,7 +939,21 @@
     "correctAnswer": "Det är hög tid att vi behandlar de underliggande strukturella frågorna.",
     "hints": [
       "'Det är hög tid att' + clause; Swedish keeps normal tense here."
-    ]
+    ],
+    "translation": "It is high time we address the underlying structural issues.",
+    "wordGlossary": {
+      "det": "it",
+      "är": "is",
+      "hög": "high",
+      "tid": "time",
+      "att": "that",
+      "vi": "we",
+      "behandlar": "address",
+      "de": "the",
+      "underliggande": "underlying",
+      "strukturella": "structural",
+      "frågorna": "issues"
+    }
   },
   {
     "id": "sv-gr-36",
@@ -568,7 +971,17 @@
       "analyserade",
       "analyserat"
     ],
-    "translation": "The data must be analyzed before any conclusions can be drawn."
+    "translation": "The data must be analyzed before any conclusions can be drawn.",
+    "wordGlossary": {
+      "uppgifterna": "the data",
+      "måste": "must",
+      "analyseras": "be analyzed",
+      "innan": "before",
+      "några": "any",
+      "slutsatser": "conclusions",
+      "kan": "can",
+      "dras": "be drawn"
+    }
   },
   {
     "id": "sv-gr-37",
@@ -581,7 +994,19 @@
     ],
     "acceptedAnswers": [
       "Om hon sökte tjänsten skulle hon vara en stark kandidat."
-    ]
+    ],
+    "translation": "If she were to apply for the position, she would be a strong candidate.",
+    "wordGlossary": {
+      "om": "if",
+      "hon": "she",
+      "skulle": "were to",
+      "söka": "apply for",
+      "tjänsten": "position",
+      "vore": "would be",
+      "en": "a",
+      "stark": "strong",
+      "kandidat": "candidate"
+    }
   },
   {
     "id": "sv-gr-38",
@@ -591,7 +1016,17 @@
     "correctAnswer": "Ju mer du övar, desto mer flytande blir du.",
     "hints": [
       "'Ju ... desto ...' = the more ... the more ..."
-    ]
+    ],
+    "translation": "The more you practice, the more fluent you become.",
+    "wordGlossary": {
+      "ju": "the",
+      "mer": "more",
+      "du": "you",
+      "övar": "practice",
+      "desto": "the",
+      "flytande": "fluent",
+      "blir": "become"
+    }
   },
   {
     "level": "b2",
@@ -601,7 +1036,17 @@
     "hints": [
       "Inverted third conditional."
     ],
-    "id": "sv-gr-b2-69"
+    "id": "sv-gr-b2-69",
+    "translation": "Had I known earlier, I would have prepared differently.",
+    "wordGlossary": {
+      "hade": "had",
+      "jag": "I",
+      "vetat": "known",
+      "tidigare": "earlier",
+      "förberett": "prepared",
+      "mig": "myself",
+      "annorlunda": "differently"
+    }
   },
   {
     "level": "b2",
@@ -619,7 +1064,20 @@
       "och",
       "eller"
     ],
-    "translation": "Not only did she finish on time, she also improved the draft."
+    "translation": "Not only did she finish on time, she also improved the draft.",
+    "wordGlossary": {
+      "hon": "she",
+      "blev": "finished",
+      "inte": "not",
+      "bara": "only",
+      "klar": "finished",
+      "i": "on time",
+      "tid": "on time",
+      "utan": "but",
+      "förbättrade": "improved",
+      "också": "also",
+      "utkastet": "draft"
+    }
   },
   {
     "level": "b2",
@@ -631,6 +1089,22 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-gr-b2-71",
-    "answerEnglish": "How does the emphasis change when we move a phrase to the start of the sentence?"
+    "answerEnglish": "How does the emphasis change when we move a phrase to the start of the sentence?",
+    "translation": "How does the stress change when we move a phrase to the beginning of the sentence?",
+    "wordGlossary": {
+      "hur": "how",
+      "förändras": "changes",
+      "betoningen": "stress",
+      "när": "when",
+      "vi": "we",
+      "flyttar": "move",
+      "fram": "forward",
+      "en": "a",
+      "fras": "phrase",
+      "till": "to",
+      "början": "beginning",
+      "av": "of",
+      "meningen": "sentence"
+    }
   }
 ]

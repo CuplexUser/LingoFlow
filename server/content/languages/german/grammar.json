@@ -7,7 +7,13 @@
     "correctAnswer": "Sie ist Lehrerin.",
     "hints": [
       "No article before professions; feminine -in: Lehrerin."
-    ]
+    ],
+    "translation": "She is a teacher.",
+    "wordGlossary": {
+      "sie": "she",
+      "ist": "is",
+      "lehrerin": "teacher"
+    }
   },
   {
     "id": "de-gr-2",
@@ -20,7 +26,14 @@
     ],
     "acceptedAnswers": [
       "Das sind meine Freunde."
-    ]
+    ],
+    "translation": "They are my friends.",
+    "wordGlossary": {
+      "sie": "they",
+      "sind": "are",
+      "meine": "my",
+      "freunde": "friends"
+    }
   },
   {
     "id": "de-gr-3",
@@ -33,7 +46,14 @@
     ],
     "acceptedAnswers": [
       "Ich mag Kaffee nicht."
-    ]
+    ],
+    "translation": "I do not like coffee.",
+    "wordGlossary": {
+      "ich": "I",
+      "mag": "like",
+      "keinen": "no",
+      "kaffee": "coffee"
+    }
   },
   {
     "id": "de-gr-13",
@@ -47,7 +67,13 @@
     "acceptedAnswers": [
       "Wir sind Studentinnen.",
       "Wir sind Schüler."
-    ]
+    ],
+    "translation": "We are students.",
+    "wordGlossary": {
+      "wir": "we",
+      "sind": "are",
+      "studenten": "students"
+    }
   },
   {
     "id": "de-gr-14",
@@ -65,7 +91,14 @@
       "lerne",
       "lernst",
       "lernen"
-    ]
+    ],
+    "wordGlossary": {
+      "er": "he",
+      "lernt": "learns",
+      "jeden": "every",
+      "tag": "day",
+      "englisch": "English"
+    }
   },
   {
     "id": "de-gr-15",
@@ -79,7 +112,16 @@
     "acceptedAnswers": [
       "Es gibt ein Buch auf dem Tisch.",
       "Ein Buch liegt auf dem Tisch."
-    ]
+    ],
+    "translation": "A book is lying on the table.",
+    "wordGlossary": {
+      "auf": "on",
+      "dem": "the",
+      "tisch": "table",
+      "liegt": "lies",
+      "ein": "a",
+      "buch": "book"
+    }
   },
   {
     "id": "de-gr-16",
@@ -93,7 +135,13 @@
     "acceptedAnswers": [
       "Trinkst du gern Tee?",
       "Mögen Sie Tee?"
-    ]
+    ],
+    "translation": "Do you like tea?",
+    "wordGlossary": {
+      "magst": "like",
+      "du": "you",
+      "tee": "tea"
+    }
   },
   {
     "id": "de-gr-17",
@@ -111,7 +159,13 @@
       "ein",
       "eine",
       "einem"
-    ]
+    ],
+    "wordGlossary": {
+      "sie": "she",
+      "hat": "has",
+      "einen": "an",
+      "schirm": "umbrella"
+    }
   },
   {
     "id": "de-gr-18",
@@ -122,7 +176,14 @@
     "hints": [
       "'Nicht' goes before the adjective."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I am not tired.",
+    "wordGlossary": {
+      "ich": "I",
+      "bin": "am",
+      "nicht": "not",
+      "müde": "tired"
+    }
   },
   {
     "id": "de-gr-19",
@@ -132,7 +193,13 @@
     "correctAnswer": "Die Katzen schlafen.",
     "hints": [
       "German has no continuous tense: 'schlafen' covers 'sleep' and 'are sleeping'."
-    ]
+    ],
+    "translation": "The cats are sleeping.",
+    "wordGlossary": {
+      "die": "the",
+      "katzen": "cats",
+      "schlafen": "are sleeping"
+    }
   },
   {
     "level": "a1",
@@ -142,7 +209,16 @@
     "hints": [
       "'Zur Schule' = zu + der Schule."
     ],
-    "id": "de-gr-a1-39"
+    "id": "de-gr-a1-39",
+    "translation": "She goes to school every day.",
+    "wordGlossary": {
+      "sie": "she",
+      "geht": "goes",
+      "jeden": "every",
+      "tag": "day",
+      "zur": "to the",
+      "schule": "school"
+    }
   },
   {
     "level": "a1",
@@ -156,7 +232,13 @@
     "id": "de-gr-a1-40",
     "acceptedAnswers": [
       "Sie sind froh."
-    ]
+    ],
+    "translation": "They are happy.",
+    "wordGlossary": {
+      "sie": "they",
+      "sind": "are",
+      "glücklich": "happy"
+    }
   },
   {
     "level": "a1",
@@ -167,7 +249,14 @@
       "Grammar-check question."
     ],
     "exerciseType": "flashcard",
-    "id": "de-gr-a1-41"
+    "id": "de-gr-a1-41",
+    "translation": "Is this sentence correct?",
+    "wordGlossary": {
+      "ist": "is",
+      "dieser": "this",
+      "satz": "sentence",
+      "richtig": "correct"
+    }
   },
   {
     "id": "de-gr-4",
@@ -181,7 +270,17 @@
     "acceptedAnswers": [
       "Gestern bin ich in den Supermarkt gegangen.",
       "Ich war gestern im Supermarkt."
-    ]
+    ],
+    "translation": "I went to the supermarket yesterday.",
+    "wordGlossary": {
+      "ich": "I",
+      "bin": "have",
+      "gestern": "yesterday",
+      "in": "to",
+      "den": "the",
+      "supermarkt": "supermarket",
+      "gegangen": "gone"
+    }
   },
   {
     "id": "de-gr-5",
@@ -194,7 +293,15 @@
     ],
     "acceptedAnswers": [
       "Sie wartet schon eine Stunde."
-    ]
+    ],
+    "translation": "She has been waiting for an hour.",
+    "wordGlossary": {
+      "sie": "she",
+      "wartet": "is waiting",
+      "seit": "for",
+      "einer": "an",
+      "stunde": "hour"
+    }
   },
   {
     "id": "de-gr-6",
@@ -204,7 +311,16 @@
     "correctAnswer": "Wenn es regnet, bleiben wir drinnen.",
     "hints": [
       "'Wenn' sends the verb to the end; German uses the present for the future."
-    ]
+    ],
+    "translation": "If it rains, we stay inside.",
+    "wordGlossary": {
+      "wenn": "if",
+      "es": "it",
+      "regnet": "rains",
+      "bleiben": "stay",
+      "wir": "we",
+      "drinnen": "inside"
+    }
   },
   {
     "id": "de-gr-20",
@@ -222,7 +338,15 @@
       "gehe",
       "gegangen",
       "gingen"
-    ]
+    ],
+    "wordGlossary": {
+      "letzten": "last",
+      "samstag": "Saturday",
+      "ging": "went",
+      "ich": "I",
+      "ins": "to the",
+      "kino": "cinema"
+    }
   },
   {
     "id": "de-gr-21",
@@ -235,7 +359,17 @@
     ],
     "acceptedAnswers": [
       "Heute Morgen um sieben war er bei der Arbeit."
-    ]
+    ],
+    "translation": "He worked this morning at seven.",
+    "wordGlossary": {
+      "er": "he",
+      "hat": "has",
+      "heute": "today",
+      "morgen": "morning",
+      "um": "at",
+      "sieben": "seven",
+      "gearbeitet": "worked"
+    }
   },
   {
     "id": "de-gr-22",
@@ -248,7 +382,16 @@
     ],
     "acceptedAnswers": [
       "Wir leben seit fünf Jahren hier."
-    ]
+    ],
+    "translation": "We have been living here for five years.",
+    "wordGlossary": {
+      "wir": "we",
+      "wohnen": "live",
+      "seit": "for",
+      "fünf": "five",
+      "jahren": "years",
+      "hier": "here"
+    }
   },
   {
     "id": "de-gr-23",
@@ -266,7 +409,16 @@
       "mehr interessant",
       "interessant",
       "am interessantesten"
-    ]
+    ],
+    "wordGlossary": {
+      "dieses": "this",
+      "buch": "book",
+      "ist": "is",
+      "interessanter": "more interesting",
+      "als": "than",
+      "das": "the",
+      "andere": "other"
+    }
   },
   {
     "id": "de-gr-24",
@@ -280,7 +432,15 @@
     "acceptedAnswers": [
       "Bist du schon mal in Paris gewesen?",
       "Waren Sie schon in Paris?"
-    ]
+    ],
+    "translation": "Have you already been to Paris?",
+    "wordGlossary": {
+      "warst": "were",
+      "du": "you",
+      "schon": "already",
+      "in": "in",
+      "paris": "Paris"
+    }
   },
   {
     "id": "de-gr-25",
@@ -293,7 +453,17 @@
     ],
     "acceptedAnswers": [
       "Früher, als sie jung war, hat sie Klavier gespielt."
-    ]
+    ],
+    "translation": "When she was young, she used to play the piano.",
+    "wordGlossary": {
+      "als": "when",
+      "sie": "she",
+      "jung": "young",
+      "war": "was",
+      "spielte": "played",
+      "früher": "formerly",
+      "klavier": "piano"
+    }
   },
   {
     "id": "de-gr-26",
@@ -306,7 +476,15 @@
     ],
     "acceptedAnswers": [
       "Sie sollten mehr Wasser trinken."
-    ]
+    ],
+    "translation": "You should drink more water.",
+    "wordGlossary": {
+      "du": "you",
+      "solltest": "should",
+      "mehr": "more",
+      "wasser": "water",
+      "trinken": "drink"
+    }
   },
   {
     "level": "a2",
@@ -319,7 +497,16 @@
     "id": "de-gr-a2-49",
     "acceptedAnswers": [
       "Ich lebe seit zwei Jahren hier."
-    ]
+    ],
+    "translation": "I have been living here for two years.",
+    "wordGlossary": {
+      "ich": "I",
+      "wohne": "live",
+      "seit": "for",
+      "zwei": "two",
+      "jahren": "years",
+      "hier": "here"
+    }
   },
   {
     "level": "a2",
@@ -330,7 +517,17 @@
       "First conditional pattern."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-gr-a2-50"
+    "id": "de-gr-a2-50",
+    "translation": "If it rains, we stay at home.",
+    "wordGlossary": {
+      "wenn": "if",
+      "es": "it",
+      "regnet": "rains",
+      "bleiben": "stay",
+      "wir": "we",
+      "zu": "at",
+      "hause": "home"
+    }
   },
   {
     "level": "a2",
@@ -348,7 +545,15 @@
       "viel",
       "vielen",
       "vieles"
-    ]
+    ],
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "viele": "many",
+      "freunde": "friends",
+      "in": "in",
+      "berlin": "Berlin"
+    }
   },
   {
     "id": "de-gr-7",
@@ -358,7 +563,20 @@
     "correctAnswer": "Wenn ich mehr Zeit hätte, würde ich eine dritte Sprache lernen.",
     "hints": [
       "'Wenn' + Konjunktiv II (hätte), then 'würde' + infinitive."
-    ]
+    ],
+    "translation": "If I had more time, I would learn a third language.",
+    "wordGlossary": {
+      "wenn": "if",
+      "ich": "I",
+      "mehr": "more",
+      "zeit": "time",
+      "hätte": "had",
+      "würde": "would",
+      "eine": "a",
+      "dritte": "third",
+      "sprache": "language",
+      "lernen": "learn"
+    }
   },
   {
     "id": "de-gr-8",
@@ -372,7 +590,20 @@
     "acceptedAnswers": [
       "Bis sie ankommt, haben wir schon gegessen.",
       "Bis sie ankommt, werden wir schon zu Abend gegessen haben."
-    ]
+    ],
+    "translation": "By the time she arrives, we will be finished with dinner.",
+    "wordGlossary": {
+      "bis": "by the time",
+      "sie": "she",
+      "ankommt": "arrives",
+      "werden": "will",
+      "wir": "we",
+      "mit": "with",
+      "dem": "the",
+      "abendessen": "dinner",
+      "fertig": "finished",
+      "sein": "be"
+    }
   },
   {
     "id": "de-gr-9",
@@ -385,7 +616,16 @@
     ],
     "acceptedAnswers": [
       "Trotz ihrer Müdigkeit arbeitete sie weiter."
-    ]
+    ],
+    "translation": "Although she was tired, she kept working.",
+    "wordGlossary": {
+      "obwohl": "although",
+      "sie": "she",
+      "müde": "tired",
+      "war": "was",
+      "arbeitete": "kept working",
+      "weiter": "kept working"
+    }
   },
   {
     "id": "de-gr-27",
@@ -403,7 +643,17 @@
       "wird",
       "war",
       "hat"
-    ]
+    ],
+    "wordGlossary": {
+      "der": "the",
+      "bericht": "report",
+      "wurde": "was",
+      "letzte": "last",
+      "woche": "week",
+      "vom": "by the",
+      "team": "team",
+      "geschrieben": "written"
+    }
   },
   {
     "id": "de-gr-28",
@@ -413,7 +663,19 @@
     "correctAnswer": "Er sagte mir, dass er die E-Mail bereits geschickt hatte.",
     "hints": [
       "Pluperfect: hatte + participle at the end of the 'dass' clause."
-    ]
+    ],
+    "translation": "He told me that he had already sent the email.",
+    "wordGlossary": {
+      "er": "he",
+      "sagte": "said",
+      "mir": "me",
+      "dass": "that",
+      "die": "the",
+      "e-mail": "email",
+      "bereits": "already",
+      "geschickt": "sent",
+      "hatte": "had"
+    }
   },
   {
     "id": "de-gr-29",
@@ -427,7 +689,17 @@
     "acceptedAnswers": [
       "Ich wünschte, ich hätte mehr Zeit zu üben.",
       "Wenn ich nur mehr Zeit zum Üben hätte!"
-    ]
+    ],
+    "translation": "I wish I had more time to practice.",
+    "wordGlossary": {
+      "ich": "I",
+      "wünschte": "wish",
+      "hätte": "had",
+      "mehr": "more",
+      "zeit": "time",
+      "zum": "to",
+      "üben": "practice"
+    }
   },
   {
     "id": "de-gr-30",
@@ -437,7 +709,22 @@
     "correctAnswer": "Sie hat nicht nur das Rennen gewonnen, sondern auch den Rekord gebrochen.",
     "hints": [
       "'Nicht nur..., sondern auch...'. A record is 'gebrochen' or 'aufgestellt'."
-    ]
+    ],
+    "translation": "She not only won the race, but also broke the record.",
+    "wordGlossary": {
+      "sie": "she",
+      "hat": "has",
+      "nicht": "not",
+      "nur": "only",
+      "das": "the",
+      "rennen": "race",
+      "gewonnen": "won",
+      "sondern": "but",
+      "auch": "also",
+      "den": "the",
+      "rekord": "record",
+      "gebrochen": "broken"
+    }
   },
   {
     "id": "de-gr-31",
@@ -451,7 +738,16 @@
     "acceptedAnswers": [
       "Sie ist es gewohnt, früh aufzustehen.",
       "Sie ist gewohnt, früh aufzustehen."
-    ]
+    ],
+    "translation": "She is used to waking up early.",
+    "wordGlossary": {
+      "sie": "she",
+      "ist": "is",
+      "es": "it",
+      "gewohnt": "accustomed",
+      "früh": "early",
+      "aufzuwachen": "to wake up"
+    }
   },
   {
     "id": "de-gr-32",
@@ -461,7 +757,18 @@
     "correctAnswer": "Das Treffen wurde aufgrund der schlechten Wetterbedingungen abgesagt.",
     "hints": [
       "'Owing to' is a formal way of saying 'because of'."
-    ]
+    ],
+    "translation": "The meeting was canceled due to bad weather conditions.",
+    "wordGlossary": {
+      "das": "the",
+      "treffen": "meeting",
+      "wurde": "was",
+      "aufgrund": "due to",
+      "der": "the",
+      "schlechten": "bad",
+      "wetterbedingungen": "weather conditions",
+      "abgesagt": "canceled"
+    }
   },
   {
     "id": "de-gr-33",
@@ -479,7 +786,16 @@
       "der",
       "das",
       "wer"
-    ]
+    ],
+    "wordGlossary": {
+      "die": "the",
+      "person": "person",
+      "angerufen": "called",
+      "hat": "has",
+      "keine": "no",
+      "nachricht": "message",
+      "hinterlassen": "left"
+    }
   },
   {
     "level": "b1",
@@ -489,7 +805,17 @@
     "hints": [
       "Use past form after 'wish' for present unreal situations."
     ],
-    "id": "de-gr-b1-59"
+    "id": "de-gr-b1-59",
+    "translation": "I wish I had more time to practice.",
+    "wordGlossary": {
+      "ich": "I",
+      "wünschte": "wish",
+      "hätte": "had",
+      "mehr": "more",
+      "zeit": "time",
+      "zum": "to",
+      "üben": "practice"
+    }
   },
   {
     "level": "b1",
@@ -500,7 +826,19 @@
       "Relative clause example."
     ],
     "exerciseType": "build_sentence",
-    "id": "de-gr-b1-60"
+    "id": "de-gr-b1-60",
+    "translation": "The report you sent was very helpful.",
+    "wordGlossary": {
+      "der": "the",
+      "bericht": "report",
+      "den": "that",
+      "sie": "you",
+      "geschickt": "sent",
+      "haben": "have",
+      "war": "was",
+      "sehr": "very",
+      "hilfreich": "helpful"
+    }
   },
   {
     "level": "b1",
@@ -518,7 +856,15 @@
       "Aktiv",
       "Präteritum",
       "Perfekt"
-    ]
+    ],
+    "wordGlossary": {
+      "wann": "when",
+      "sollte": "should",
+      "ich": "I",
+      "das": "the",
+      "passiv": "passive",
+      "verwenden": "use"
+    }
   },
   {
     "id": "de-gr-10",
@@ -528,7 +874,20 @@
     "correctAnswer": "Hätte ich von der Verspätung gewusst, hätte ich einen früheren Zug genommen.",
     "hints": [
       "Verb-first 'Hätte ich...' replaces 'wenn ich ... hätte'."
-    ]
+    ],
+    "translation": "Had I known about the delay, I would have taken an earlier train.",
+    "wordGlossary": {
+      "hätte": "had",
+      "ich": "I",
+      "von": "about",
+      "der": "the",
+      "verspätung": "delay",
+      "gewusst": "known",
+      "einen": "an",
+      "früheren": "earlier",
+      "zug": "train",
+      "genommen": "taken"
+    }
   },
   {
     "id": "de-gr-11",
@@ -541,7 +900,19 @@
     ],
     "acceptedAnswers": [
       "Selten habe ich diese Liebe zum Detail gesehen."
-    ]
+    ],
+    "translation": "Rarely have I seen so much attention to detail.",
+    "wordGlossary": {
+      "selten": "rarely",
+      "habe": "have",
+      "ich": "I",
+      "so": "so",
+      "viel": "much",
+      "liebe": "attention",
+      "zum": "to",
+      "detail": "detail",
+      "gesehen": "seen"
+    }
   },
   {
     "id": "de-gr-12",
@@ -551,7 +922,19 @@
     "correctAnswer": "Der über mehrere Monate erstellte Vorschlag wurde schließlich abgelehnt.",
     "hints": [
       "Non-defining relative clause in commas; past perfect passive."
-    ]
+    ],
+    "translation": "The proposal compiled over several months was finally rejected.",
+    "wordGlossary": {
+      "der": "the",
+      "über": "over",
+      "mehrere": "several",
+      "monate": "months",
+      "erstellte": "created",
+      "vorschlag": "proposal",
+      "wurde": "was",
+      "schließlich": "finally",
+      "abgelehnt": "rejected"
+    }
   },
   {
     "id": "de-gr-34",
@@ -561,7 +944,17 @@
     "correctAnswer": "Kaum war sie angekommen, begann die Besprechung.",
     "hints": [
       "'Kaum' + verb-first clause = no sooner."
-    ]
+    ],
+    "translation": "Hardly had she arrived when the meeting began.",
+    "wordGlossary": {
+      "kaum": "hardly",
+      "war": "was",
+      "sie": "she",
+      "angekommen": "arrived",
+      "begann": "began",
+      "die": "the",
+      "besprechung": "meeting"
+    }
   },
   {
     "id": "de-gr-35",
@@ -571,7 +964,24 @@
     "correctAnswer": "Es ist höchste Zeit, dass wir uns mit den zugrunde liegenden strukturellen Fragen befassen.",
     "hints": [
       "'Es ist höchste Zeit, dass' + indicative."
-    ]
+    ],
+    "translation": "It is high time we addressed the underlying structural issues.",
+    "wordGlossary": {
+      "es": "it",
+      "ist": "is",
+      "höchste": "highest",
+      "zeit": "time",
+      "dass": "that",
+      "wir": "we",
+      "uns": "ourselves",
+      "mit": "with",
+      "den": "the",
+      "zugrunde": "underlying",
+      "liegenden": "underlying",
+      "strukturellen": "structural",
+      "fragen": "issues",
+      "befassen": "address"
+    }
   },
   {
     "id": "de-gr-36",
@@ -592,7 +1002,19 @@
     ],
     "acceptedAnswers": [
       "ausgewertet"
-    ]
+    ],
+    "wordGlossary": {
+      "die": "the",
+      "daten": "data",
+      "müssen": "must",
+      "analysiert": "analyzed",
+      "werden": "be",
+      "bevor": "before",
+      "man": "one",
+      "schlussfolgerungen": "conclusions",
+      "ziehen": "draw",
+      "kann": "can"
+    }
   },
   {
     "id": "de-gr-37",
@@ -602,7 +1024,21 @@
     "correctAnswer": "Würde sie sich bewerben, wäre sie eine starke Kandidatin für die Stelle.",
     "hints": [
       "Inverted conditional with 'were to' for formal, hypothetical situations."
-    ]
+    ],
+    "translation": "If she applied, she would be a strong candidate for the position.",
+    "wordGlossary": {
+      "würde": "would",
+      "sie": "she",
+      "sich": "herself",
+      "bewerben": "apply",
+      "wäre": "would be",
+      "eine": "a",
+      "starke": "strong",
+      "kandidatin": "candidate",
+      "für": "for",
+      "die": "the",
+      "stelle": "position"
+    }
   },
   {
     "id": "de-gr-38",
@@ -616,7 +1052,17 @@
     "acceptedAnswers": [
       "Je mehr Sie üben, desto fließender werden Sie.",
       "Je mehr du übst, umso fließender sprichst du."
-    ]
+    ],
+    "translation": "The more you practice, the more fluent you become.",
+    "wordGlossary": {
+      "je": "the",
+      "mehr": "more",
+      "du": "you",
+      "übst": "practice",
+      "desto": "the",
+      "fließender": "more fluent",
+      "wirst": "become"
+    }
   },
   {
     "level": "b2",
@@ -626,7 +1072,18 @@
     "hints": [
       "Inverted third conditional."
     ],
-    "id": "de-gr-b2-69"
+    "id": "de-gr-b2-69",
+    "translation": "Had I known it earlier, I would have prepared differently.",
+    "wordGlossary": {
+      "hätte": "had",
+      "ich": "I",
+      "es": "it",
+      "früher": "earlier",
+      "gewusst": "known",
+      "mich": "myself",
+      "anders": "differently",
+      "vorbereitet": "prepared"
+    }
   },
   {
     "level": "b2",
@@ -644,7 +1101,21 @@
       "aber",
       "oder",
       "denn"
-    ]
+    ],
+    "wordGlossary": {
+      "sie": "she",
+      "war": "was",
+      "nicht": "not",
+      "nur": "only",
+      "pünktlich": "on time",
+      "fertig": "ready",
+      "sondern": "but",
+      "hat": "has",
+      "auch": "also",
+      "den": "the",
+      "entwurf": "draft",
+      "verbessert": "improved"
+    }
   },
   {
     "level": "b2",
@@ -655,6 +1126,23 @@
       "Advanced grammar awareness question."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "de-gr-b2-71"
+    "id": "de-gr-b2-71",
+    "translation": "Yes. How does the stress change when we put a sentence part at the beginning?",
+    "wordGlossary": {
+      "ja": "yes",
+      "wie": "how",
+      "verändert": "changes",
+      "sich": "itself",
+      "die": "the",
+      "betonung": "stress",
+      "wenn": "when",
+      "wir": "we",
+      "einen": "a",
+      "satzteil": "sentence part",
+      "an": "at",
+      "den": "the",
+      "anfang": "beginning",
+      "stellen": "put"
+    }
   }
 ]

@@ -11,7 +11,14 @@
     "acceptedAnswers": [
       "Vad kostar det här?",
       "Hur mycket kostar det här?"
-    ]
+    ],
+    "translation": "How much does this cost?",
+    "wordGlossary": {
+      "hur": "how",
+      "mycket": "much",
+      "kostar": "costs",
+      "detta": "this"
+    }
   },
   {
     "id": "sv-mf-a1-2",
@@ -25,7 +32,16 @@
     "acceptedAnswers": [
       "Jag har inte tillräckligt pengar.",
       "Jag har inte råd."
-    ]
+    ],
+    "translation": "I do not have enough money.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "inte": "not",
+      "tillräckligt": "enough",
+      "med": "enough",
+      "pengar": "money"
+    }
   },
   {
     "id": "sv-mf-a1-3",
@@ -38,7 +54,15 @@
     ],
     "acceptedAnswers": [
       "Går det att betala med kort?"
-    ]
+    ],
+    "translation": "Can I pay by card?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "betala": "pay",
+      "med": "with",
+      "kort": "card"
+    }
   },
   {
     "id": "sv-mf-a1-4",
@@ -48,7 +72,14 @@
     "correctAnswer": "Priset är för högt.",
     "hints": [
       "Use 'too + adjective' for something excessive."
-    ]
+    ],
+    "translation": "The price is too high.",
+    "wordGlossary": {
+      "priset": "the price",
+      "är": "is",
+      "för": "too",
+      "högt": "high"
+    }
   },
   {
     "id": "sv-mf-a1-5",
@@ -63,7 +94,13 @@
       "Tar du kontanter?",
       "Accepterar ni kontanter?"
     ],
-    "culturalNote": "Sweden is one of the most cashless countries in the world; many shops and cafés no longer accept cash."
+    "culturalNote": "Sweden is one of the most cashless countries in the world; many shops and cafés no longer accept cash.",
+    "translation": "Do you take cash?",
+    "wordGlossary": {
+      "tar": "take",
+      "ni": "you",
+      "kontanter": "cash"
+    }
   },
   {
     "id": "sv-mf-a1-6",
@@ -74,7 +111,11 @@
     "hints": [
       "Different from a credit card."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "payment card",
+    "wordGlossary": {
+      "betalkort": "payment card"
+    }
   },
   {
     "id": "sv-mf-a1-7",
@@ -88,7 +129,15 @@
     "acceptedAnswers": [
       "Jag behöver gå till en bankomat.",
       "Jag måste gå till uttagsautomaten."
-    ]
+    ],
+    "translation": "I have to go to the ATM.",
+    "wordGlossary": {
+      "jag": "I",
+      "måste": "must",
+      "gå": "go",
+      "till": "to",
+      "bankomaten": "the ATM"
+    }
   },
   {
     "id": "sv-mf-a1-8",
@@ -102,7 +151,15 @@
     "acceptedAnswers": [
       "Jag får lön varje månad.",
       "Min lön betalas ut varje månad."
-    ]
+    ],
+    "translation": "The salary is paid out every month.",
+    "wordGlossary": {
+      "lönen": "the salary",
+      "betalas": "is paid",
+      "ut": "out",
+      "varje": "every",
+      "månad": "month"
+    }
   },
   {
     "id": "sv-mf-a1-9",
@@ -116,7 +173,16 @@
     "acceptedAnswers": [
       "Kan jag få kvitto?",
       "Kan jag få ett kvitto, snälla?"
-    ]
+    ],
+    "translation": "Can I get a receipt, please?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "få": "get",
+      "ett": "a",
+      "kvitto": "receipt",
+      "tack": "please"
+    }
   },
   {
     "id": "sv-mf-a1-10",
@@ -126,7 +192,16 @@
     "correctAnswer": "Jag sparar lite pengar varje månad.",
     "hints": [
       "'A little' is used with uncountable nouns."
-    ]
+    ],
+    "translation": "I save a little money every month.",
+    "wordGlossary": {
+      "jag": "I",
+      "sparar": "save",
+      "lite": "little",
+      "pengar": "money",
+      "varje": "every",
+      "månad": "month"
+    }
   },
   {
     "level": "a1",
@@ -136,7 +211,16 @@
     "hints": [
       "Basic finance phrase."
     ],
-    "id": "sv-mo-a1-39"
+    "id": "sv-mo-a1-39",
+    "translation": "I need to save money this month.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "spara": "save",
+      "pengar": "money",
+      "denna": "this",
+      "månad": "month"
+    }
   },
   {
     "level": "a1",
@@ -147,7 +231,14 @@
       "Price sentence."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-mo-a1-40"
+    "id": "sv-mo-a1-40",
+    "translation": "The coffee costs three dollars.",
+    "wordGlossary": {
+      "kaffet": "the coffee",
+      "kostar": "costs",
+      "tre": "three",
+      "dollar": "dollars"
+    }
   },
   {
     "id": "sv-mf-a2-1",
@@ -157,7 +248,16 @@
     "correctAnswer": "Jag har ett sparkonto på banken.",
     "hints": [
       "A savings account earns interest on deposits."
-    ]
+    ],
+    "translation": "I have a savings account at the bank.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "ett": "a",
+      "sparkonto": "savings account",
+      "på": "at",
+      "banken": "the bank"
+    }
   },
   {
     "id": "sv-mf-a2-2",
@@ -167,7 +267,19 @@
     "correctAnswer": "Finns det en avgift för att använda denna tjänst?",
     "hints": [
       "'A charge' means a fee or cost."
-    ]
+    ],
+    "translation": "Is there a fee to use this service?",
+    "wordGlossary": {
+      "finns": "is there",
+      "det": "is there",
+      "en": "a",
+      "avgift": "fee",
+      "för": "for",
+      "att": "to",
+      "använda": "use",
+      "denna": "this",
+      "tjänst": "service"
+    }
   },
   {
     "id": "sv-mf-a2-3",
@@ -177,7 +289,19 @@
     "correctAnswer": "Jag spenderar för mycket pengar på att äta ute.",
     "hints": [
       "'Spend money on' + noun/gerund."
-    ]
+    ],
+    "translation": "I spend too much money on eating out.",
+    "wordGlossary": {
+      "jag": "I",
+      "spenderar": "spend",
+      "för": "too",
+      "mycket": "much",
+      "pengar": "money",
+      "på": "on",
+      "att": "to",
+      "äta": "eat",
+      "ute": "out"
+    }
   },
   {
     "id": "sv-mf-a2-4",
@@ -187,7 +311,17 @@
     "correctAnswer": "Vad är den nuvarande växelkursen för euro?",
     "hints": [
       "The exchange rate is how much one currency is worth in another."
-    ]
+    ],
+    "translation": "What is the current exchange rate for euros?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "den": "the",
+      "nuvarande": "current",
+      "växelkursen": "exchange rate",
+      "för": "for",
+      "euro": "euros"
+    }
   },
   {
     "id": "sv-mf-a2-5",
@@ -201,7 +335,18 @@
     "acceptedAnswers": [
       "Jag överförde pengarna online i morse.",
       "Jag swishade pengarna i morse."
-    ]
+    ],
+    "translation": "I transferred the money via online banking this morning.",
+    "wordGlossary": {
+      "jag": "I",
+      "förde": "transferred",
+      "över": "transferred",
+      "pengarna": "the money",
+      "via": "via",
+      "internetbanken": "online banking",
+      "i": "this morning",
+      "morse": "this morning"
+    }
   },
   {
     "id": "sv-mf-a2-6",
@@ -211,7 +356,19 @@
     "correctAnswer": "Hyran dras från mitt konto den första varje månad.",
     "hints": [
       "'Comes out of' means is deducted from."
-    ]
+    ],
+    "translation": "The rent is deducted from my account on the first of every month.",
+    "wordGlossary": {
+      "hyran": "the rent",
+      "dras": "is deducted",
+      "från": "from",
+      "mitt": "my",
+      "konto": "account",
+      "den": "the",
+      "första": "first",
+      "varje": "every",
+      "månad": "month"
+    }
   },
   {
     "id": "sv-mf-a2-7",
@@ -224,7 +381,18 @@
     ],
     "acceptedAnswers": [
       "Kan jag lägga upp autogiro för den här betalningen?"
-    ]
+    ],
+    "translation": "Can I pay this bill via direct debit?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "betala": "pay",
+      "den": "this",
+      "här": "this",
+      "räkningen": "bill",
+      "via": "via",
+      "autogiro": "direct debit"
+    }
   },
   {
     "id": "sv-mf-a2-8",
@@ -234,7 +402,17 @@
     "correctAnswer": "Jag försöker skära ner på onödiga utgifter.",
     "hints": [
       "'Cut back on' means reduce."
-    ]
+    ],
+    "translation": "I am trying to cut back on unnecessary expenses.",
+    "wordGlossary": {
+      "jag": "I",
+      "försöker": "am trying",
+      "skära": "cut",
+      "ner": "down",
+      "på": "on",
+      "onödiga": "unnecessary",
+      "utgifter": "expenses"
+    }
   },
   {
     "id": "sv-mf-a2-9",
@@ -244,7 +422,20 @@
     "correctAnswer": "Jag tog ett lån för att köpa min första bil.",
     "hints": [
       "'Take out a loan' means borrow money from a bank."
-    ]
+    ],
+    "translation": "I took out a loan to buy my first car.",
+    "wordGlossary": {
+      "jag": "I",
+      "tog": "took",
+      "ett": "a",
+      "lån": "loan",
+      "för": "to",
+      "att": "to",
+      "köpa": "buy",
+      "min": "my",
+      "första": "first",
+      "bil": "car"
+    }
   },
   {
     "id": "sv-mf-a2-10",
@@ -254,7 +445,18 @@
     "correctAnswer": "Måste jag betala någon skatt på denna inkomst?",
     "hints": [
       "Income tax is paid on money you earn."
-    ]
+    ],
+    "translation": "Do I have to pay any tax on this income?",
+    "wordGlossary": {
+      "måste": "must",
+      "jag": "I",
+      "betala": "pay",
+      "någon": "any",
+      "skatt": "tax",
+      "på": "on",
+      "denna": "this",
+      "inkomst": "income"
+    }
   },
   {
     "level": "a2",
@@ -267,7 +469,18 @@
     "id": "sv-mo-a2-49",
     "acceptedAnswers": [
       "Varje vecka gör jag en budget för maten."
-    ]
+    ],
+    "translation": "I set a budget for grocery shopping every week.",
+    "wordGlossary": {
+      "jag": "I",
+      "sätter": "set",
+      "en": "a",
+      "budget": "budget",
+      "för": "for",
+      "matinköp": "grocery shopping",
+      "varje": "every",
+      "vecka": "week"
+    }
   },
   {
     "level": "a2",
@@ -278,7 +491,15 @@
       "Past simple for changes."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-mo-a2-50"
+    "id": "sv-mo-a2-50",
+    "translation": "My rent increased last year.",
+    "wordGlossary": {
+      "min": "my",
+      "hyra": "rent",
+      "ökade": "increased",
+      "förra": "last",
+      "året": "year"
+    }
   },
   {
     "level": "a2",
@@ -296,7 +517,16 @@
       "sparade",
       "sparat"
     ],
-    "translation": "How much should I save each month?"
+    "translation": "How much should I save each month?",
+    "wordGlossary": {
+      "hur": "how",
+      "mycket": "much",
+      "ska": "should",
+      "jag": "I",
+      "spara": "save",
+      "varje": "every",
+      "månad": "month"
+    }
   },
   {
     "id": "sv-mf-b1-1",
@@ -309,7 +539,22 @@
     ],
     "acceptedAnswers": [
       "Jag har försökt bygga upp en buffert som täcker tre månaders utgifter."
-    ]
+    ],
+    "translation": "I have tried to build up an emergency fund that covers three months of expenses.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "försökt": "tried",
+      "bygga": "build",
+      "upp": "up",
+      "en": "an",
+      "nödfond": "emergency fund",
+      "som": "that",
+      "täcker": "covers",
+      "tre": "three",
+      "månaders": "months of",
+      "utgifter": "expenses"
+    }
   },
   {
     "id": "sv-mf-b1-2",
@@ -319,7 +564,22 @@
     "correctAnswer": "Skulle det löna sig att amortera extra på bolånet för att korta löptiden?",
     "hints": [
       "'Amortera' = pay down a loan; 'löptid' = the term of the loan."
-    ]
+    ],
+    "translation": "Would it pay off to make extra payments on the mortgage to shorten the term?",
+    "wordGlossary": {
+      "skulle": "would",
+      "det": "it",
+      "löna": "pay",
+      "sig": "off",
+      "att": "to",
+      "amortera": "pay off principal",
+      "extra": "extra",
+      "på": "on",
+      "bolånet": "mortgage",
+      "för": "in order",
+      "korta": "to shorten",
+      "löptiden": "term"
+    }
   },
   {
     "id": "sv-mf-b1-3",
@@ -329,7 +589,24 @@
     "correctAnswer": "Jag försöker sprida mina inkomstkällor i stället för att bara förlita mig på lönen.",
     "hints": [
       "'Diversify' = spread; 'income streams' = different sources of money."
-    ]
+    ],
+    "translation": "I try to diversify my sources of income instead of just relying on my salary.",
+    "wordGlossary": {
+      "jag": "I",
+      "försöker": "try",
+      "sprida": "diversify",
+      "mina": "my",
+      "inkomstkällor": "income sources",
+      "i": "instead of",
+      "stället": "instead of",
+      "för": "instead of",
+      "att": "to",
+      "bara": "just",
+      "förlita": "rely",
+      "mig": "myself",
+      "på": "on",
+      "lönen": "salary"
+    }
   },
   {
     "id": "sv-mf-b1-4",
@@ -339,7 +616,25 @@
     "correctAnswer": "Ränta på ränta innebär att ditt sparande växer snabbare ju längre du låter det vara investerat.",
     "hints": [
       "'Ränta på ränta' (interest on interest) = compound interest."
-    ]
+    ],
+    "translation": "Compound interest means that your savings grow faster the longer you let it remain invested.",
+    "wordGlossary": {
+      "ränta": "compound interest",
+      "på": "compound interest",
+      "innebär": "means",
+      "att": "that",
+      "ditt": "your",
+      "sparande": "savings",
+      "växer": "grow",
+      "snabbare": "faster",
+      "ju": "the",
+      "längre": "longer",
+      "du": "you",
+      "låter": "let",
+      "det": "it",
+      "vara": "be",
+      "investerat": "invested"
+    }
   },
   {
     "id": "sv-mf-b1-5",
@@ -349,7 +644,21 @@
     "correctAnswer": "Vad är avgiften för att lösa det här lånet i förtid?",
     "hints": [
       "'Early repayment' = paying off a loan before the agreed end date."
-    ]
+    ],
+    "translation": "What is the fee for paying off this loan early?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "avgiften": "fee",
+      "för": "for",
+      "att": "to",
+      "lösa": "pay off",
+      "det": "this",
+      "här": "this",
+      "lånet": "loan",
+      "i": "early",
+      "förtid": "early"
+    }
   },
   {
     "id": "sv-mf-b1-6",
@@ -359,7 +668,23 @@
     "correctAnswer": "Jag gör en månadsbudget för att hålla koll på vart pengarna tar vägen.",
     "hints": [
       "'Keep a budget' = maintain a record; 'track' = monitor."
-    ]
+    ],
+    "translation": "I make a monthly budget to keep track of where the money is going.",
+    "wordGlossary": {
+      "jag": "I",
+      "gör": "make",
+      "en": "a",
+      "månadsbudget": "monthly budget",
+      "för": "to",
+      "att": "to",
+      "hålla": "keep",
+      "koll": "track",
+      "på": "on",
+      "vart": "where",
+      "pengarna": "money",
+      "tar": "goes",
+      "vägen": "goes"
+    }
   },
   {
     "id": "sv-mf-b1-7",
@@ -369,7 +694,16 @@
     "correctAnswer": "Mina pensionsavsättningar dras från min bruttolön.",
     "hints": [
       "'Deducted' = removed; 'before tax' = pre-tax; passive voice here."
-    ]
+    ],
+    "translation": "My pension contributions are deducted from my gross salary.",
+    "wordGlossary": {
+      "mina": "my",
+      "pensionsavsättningar": "pension contributions",
+      "dras": "are deducted",
+      "från": "from",
+      "min": "my",
+      "bruttolön": "gross salary"
+    }
   },
   {
     "id": "sv-mf-b1-8",
@@ -381,7 +715,24 @@
       "Give a practical, specific strategy."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I paid off the highest-interest debt first, while keeping a small emergency fund."
+    "answerEnglish": "I paid off the highest-interest debt first, while keeping a small emergency fund.",
+    "translation": "I first paid off the debt with the highest interest rate, while keeping a small buffer.",
+    "wordGlossary": {
+      "jag": "I",
+      "betalade": "paid",
+      "först": "first",
+      "av": "off",
+      "skulden": "debt",
+      "med": "with",
+      "högst": "highest",
+      "ränta": "interest rate",
+      "samtidigt": "while",
+      "som": "while",
+      "behöll": "kept",
+      "en": "a",
+      "liten": "small",
+      "buffert": "buffer"
+    }
   },
   {
     "id": "sv-mf-b1-9",
@@ -391,7 +742,21 @@
     "correctAnswer": "Jag gick igenom mina prenumerationer och sa upp dem jag inte använde.",
     "hints": [
       "'Reviewed' = went through carefully; 'subscriptions' = regular paid services."
-    ]
+    ],
+    "translation": "I went through my subscriptions and canceled the ones I wasn't using.",
+    "wordGlossary": {
+      "jag": "I",
+      "gick": "went",
+      "igenom": "through",
+      "mina": "my",
+      "prenumerationer": "subscriptions",
+      "och": "and",
+      "sa": "canceled",
+      "upp": "canceled",
+      "dem": "the ones",
+      "inte": "not",
+      "använde": "used"
+    }
   },
   {
     "id": "sv-mf-b1-10",
@@ -402,7 +767,19 @@
     "hints": [
       "ISK = investeringssparkonto, an investment savings account."
     ],
-    "culturalNote": "The Swedish ISK (investeringssparkonto), introduced in 2012, is taxed with a flat standard rate based on the account's value instead of on actual gains, which makes it popular for saving in stocks and funds."
+    "culturalNote": "The Swedish ISK (investeringssparkonto), introduced in 2012, is taxed with a flat standard rate based on the account's value instead of on actual gains, which makes it popular for saving in stocks and funds.",
+    "translation": "What is the difference between an ISK and a regular savings account?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "skillnaden": "difference",
+      "mellan": "between",
+      "ett": "an",
+      "isk": "investment savings account",
+      "och": "and",
+      "vanligt": "regular",
+      "sparkonto": "savings account"
+    }
   },
   {
     "level": "b1",
@@ -412,7 +789,21 @@
     "hints": [
       "Purpose clause at B1."
     ],
-    "id": "sv-mo-b1-59"
+    "id": "sv-mo-b1-59",
+    "translation": "I keep track of my expenses to avoid unnecessary costs.",
+    "wordGlossary": {
+      "jag": "I",
+      "håller": "keep",
+      "koll": "track",
+      "på": "on",
+      "mina": "my",
+      "utgifter": "expenses",
+      "för": "to",
+      "att": "to",
+      "undvika": "avoid",
+      "onödiga": "unnecessary",
+      "kostnader": "costs"
+    }
   },
   {
     "level": "b1",
@@ -423,7 +814,16 @@
       "Common finance concept."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-mo-b1-60"
+    "id": "sv-mo-b1-60",
+    "translation": "Interest rates affect how much people borrow.",
+    "wordGlossary": {
+      "räntor": "interest rates",
+      "påverkar": "affect",
+      "hur": "how",
+      "mycket": "much",
+      "människor": "people",
+      "lånar": "borrow"
+    }
   },
   {
     "level": "b1",
@@ -441,7 +841,19 @@
       "förlust",
       "räkning"
     ],
-    "translation": "What's the safest way to build up a financial cushion?"
+    "translation": "What's the safest way to build up a financial cushion?",
+    "wordGlossary": {
+      "vad": "what",
+      "är": "is",
+      "det": "the",
+      "säkraste": "safest",
+      "sättet": "way",
+      "att": "to",
+      "bygga": "build",
+      "upp": "up",
+      "en": "a",
+      "buffert": "buffer"
+    }
   },
   {
     "id": "sv-mf-b2-1",
@@ -451,7 +863,19 @@
     "correctAnswer": "Sambandet mellan ekonomisk kunnighet och långsiktig förmögenhetsuppbyggnad är väldokumenterat.",
     "hints": [
       "'Correlation' = a relationship between two things; 'wealth accumulation' = building up assets."
-    ]
+    ],
+    "translation": "The connection between financial literacy and long-term wealth accumulation is well documented.",
+    "wordGlossary": {
+      "sambandet": "connection",
+      "mellan": "between",
+      "ekonomisk": "financial",
+      "kunnighet": "literacy",
+      "och": "and",
+      "långsiktig": "long-term",
+      "förmögenhetsuppbyggnad": "wealth accumulation",
+      "är": "is",
+      "väldokumenterat": "well documented"
+    }
   },
   {
     "id": "sv-mf-b2-2",
@@ -461,7 +885,21 @@
     "correctAnswer": "I vilken utsträckning tror du att beteendeekonomi förklarar irrationellt ekonomiskt beslutsfattande?",
     "hints": [
       "'Behavioral economics' studies how psychology affects economic choices."
-    ]
+    ],
+    "translation": "To what extent do you think behavioral economics explains irrational economic decision-making?",
+    "wordGlossary": {
+      "i": "to",
+      "vilken": "what",
+      "utsträckning": "extent",
+      "tror": "think",
+      "du": "you",
+      "att": "that",
+      "beteendeekonomi": "behavioral economics",
+      "förklarar": "explains",
+      "irrationellt": "irrational",
+      "ekonomiskt": "economic",
+      "beslutsfattande": "decision-making"
+    }
   },
   {
     "id": "sv-mf-b2-3",
@@ -471,7 +909,22 @@
     "correctAnswer": "Kvantitativa lättnader innebär att centralbanker ökar penningmängden för att stimulera den ekonomiska aktiviteten.",
     "hints": [
       "'Quantitative easing' = QE; a monetary policy tool used in financial crises."
-    ]
+    ],
+    "translation": "Quantitative easing means that central banks increase the money supply to stimulate economic activity.",
+    "wordGlossary": {
+      "kvantitativa": "quantitative",
+      "lättnader": "easing",
+      "innebär": "means",
+      "att": "that",
+      "centralbanker": "central banks",
+      "ökar": "increase",
+      "penningmängden": "money supply",
+      "för": "to",
+      "stimulera": "stimulate",
+      "den": "the",
+      "ekonomiska": "economic",
+      "aktiviteten": "activity"
+    }
   },
   {
     "id": "sv-mf-b2-4",
@@ -481,7 +934,25 @@
     "correctAnswer": "Regelverket för innovation inom fintech har svårt att hålla jämna steg med den tekniska utvecklingen.",
     "hints": [
       "'Fintech' = financial technology; 'regulatory framework' = the rules and laws that govern an area."
-    ]
+    ],
+    "translation": "The regulatory framework for fintech innovation has difficulty keeping pace with technological development.",
+    "wordGlossary": {
+      "regelverket": "regulatory framework",
+      "för": "for",
+      "innovation": "innovation",
+      "inom": "in",
+      "fintech": "fintech",
+      "har": "has",
+      "svårt": "difficulty",
+      "att": "to",
+      "hålla": "keep pace",
+      "jämna": "keep pace",
+      "steg": "keep pace",
+      "med": "with",
+      "den": "the",
+      "tekniska": "technological",
+      "utvecklingen": "development"
+    }
   },
   {
     "id": "sv-mf-b2-5",
@@ -491,7 +962,20 @@
     "correctAnswer": "Statsskuldskriser kan destabilisera hela regionala ekonomier om långivarna förlorar förtroendet.",
     "hints": [
       "'Sovereign debt' = money owed by a government; 'creditors' = those who lend money."
-    ]
+    ],
+    "translation": "Sovereign debt crises can destabilize entire regional economies if lenders lose confidence.",
+    "wordGlossary": {
+      "statsskuldskriser": "sovereign debt crises",
+      "kan": "can",
+      "destabilisera": "destabilize",
+      "hela": "entire",
+      "regionala": "regional",
+      "ekonomier": "economies",
+      "om": "if",
+      "långivarna": "lenders",
+      "förlorar": "lose",
+      "förtroendet": "confidence"
+    }
   },
   {
     "id": "sv-mf-b2-6",
@@ -501,7 +985,17 @@
     "correctAnswer": "Vad skiljer värdeinvestering från tillväxtinvestering som portföljstrategier?",
     "hints": [
       "'Value investing' = buying undervalued assets; 'growth investing' = buying high-growth-potential companies."
-    ]
+    ],
+    "translation": "What distinguishes value investing from growth investing as portfolio strategies?",
+    "wordGlossary": {
+      "vad": "what",
+      "skiljer": "distinguishes",
+      "värdeinvestering": "value investing",
+      "från": "from",
+      "tillväxtinvestering": "growth investing",
+      "som": "as",
+      "portföljstrategier": "portfolio strategies"
+    }
   },
   {
     "id": "sv-mf-b2-7",
@@ -511,7 +1005,24 @@
     "correctAnswer": "Inflationstrycket har urholkat den reala köpkraften och drabbat hushåll med låga inkomster oproportionerligt hårt.",
     "hints": [
       "'Real purchasing power' = what money can actually buy; 'disproportionately' = more than one would expect."
-    ]
+    ],
+    "translation": "Inflationary pressure has eroded real purchasing power and hit low-income households disproportionately hard.",
+    "wordGlossary": {
+      "inflationstrycket": "inflationary pressure",
+      "har": "has",
+      "urholkat": "eroded",
+      "den": "the",
+      "reala": "real",
+      "köpkraften": "purchasing power",
+      "och": "and",
+      "drabbat": "hit",
+      "hushåll": "households",
+      "med": "with",
+      "låga": "low",
+      "inkomster": "incomes",
+      "oproportionerligt": "disproportionately",
+      "hårt": "hard"
+    }
   },
   {
     "id": "sv-mf-b2-8",
@@ -522,7 +1033,20 @@
     "hints": [
       "ESG = Environmental, Social, Governance — factors for ethical investing."
     ],
-    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates."
+    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates.",
+    "translation": "ESG criteria increasingly affect institutional investment decisions within asset classes.",
+    "wordGlossary": {
+      "esg-kriterierna": "the ESG criteria",
+      "påverkar": "affect",
+      "i": "increasingly",
+      "allt": "increasingly",
+      "högre": "increasingly",
+      "grad": "increasingly",
+      "institutionella": "institutional",
+      "investeringsbeslut": "investment decisions",
+      "inom": "within",
+      "tillgångsklasserna": "the asset classes"
+    }
   },
   {
     "level": "b2",
@@ -532,7 +1056,20 @@
     "hints": [
       "Formal financial wording."
     ],
-    "id": "sv-mo-b2-69"
+    "id": "sv-mo-b2-69",
+    "translation": "Long-term financial stability builds on disciplined savings and diversified investments.",
+    "wordGlossary": {
+      "långsiktig": "long-term",
+      "finansiell": "financial",
+      "stabilitet": "stability",
+      "bygger": "builds",
+      "på": "on",
+      "disciplinerat": "disciplined",
+      "sparande": "savings",
+      "och": "and",
+      "diversifierade": "diversified",
+      "investeringar": "investments"
+    }
   },
   {
     "level": "b2",
@@ -550,7 +1087,18 @@
       "köpkraftig",
       "arbetskraften"
     ],
-    "translation": "Inflation erodes purchasing power when wages don't keep up."
+    "translation": "Inflation erodes purchasing power when wages don't keep up.",
+    "wordGlossary": {
+      "inflationen": "the inflation",
+      "urholkar": "erodes",
+      "köpkraften": "the purchasing power",
+      "när": "when",
+      "lönerna": "the wages",
+      "inte": "not",
+      "håller": "keep pace",
+      "jämna": "keep pace",
+      "steg": "keep pace"
+    }
   },
   {
     "level": "b2",
@@ -562,6 +1110,21 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-mo-b2-71",
-    "answerEnglish": "Which policies are most effective in reducing household debt risk?"
+    "answerEnglish": "Which policies are most effective in reducing household debt risk?",
+    "translation": "Which measures are most effective for reducing the risk of over-indebtedness among households?",
+    "wordGlossary": {
+      "vilka": "which",
+      "åtgärder": "measures",
+      "är": "are",
+      "mest": "most",
+      "effektiva": "effective",
+      "för": "for",
+      "att": "to",
+      "minska": "reduce",
+      "risken": "the risk",
+      "överskuldsättning": "over-indebtedness",
+      "bland": "among",
+      "hushållen": "the households"
+    }
   }
 ]

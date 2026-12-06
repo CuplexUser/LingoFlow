@@ -10,7 +10,14 @@
     ],
     "acceptedAnswers": [
       "Jag mår dåligt."
-    ]
+    ],
+    "translation": "I do not feel well.",
+    "wordGlossary": {
+      "jag": "I",
+      "mår": "feel",
+      "inte": "not",
+      "bra": "well"
+    }
   },
   {
     "id": "sv-he-2",
@@ -23,7 +30,14 @@
     ],
     "acceptedAnswers": [
       "Var ligger närmaste sjukhus?"
-    ]
+    ],
+    "translation": "Where is the nearest hospital?",
+    "wordGlossary": {
+      "var": "where",
+      "är": "is",
+      "närmaste": "nearest",
+      "sjukhus": "hospital"
+    }
   },
   {
     "id": "sv-he-3",
@@ -36,7 +50,13 @@
     ],
     "acceptedAnswers": [
       "Jag har ont i huvudet."
-    ]
+    ],
+    "translation": "I have a headache.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "huvudvärk": "headache"
+    }
   },
   {
     "id": "sv-he-13",
@@ -47,7 +67,13 @@
     "hints": [
       "Use 'I have a...' for symptoms."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I have a fever.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "feber": "fever"
+    }
   },
   {
     "id": "sv-he-14",
@@ -57,7 +83,16 @@
     "correctAnswer": "Finns det ett apotek i närheten?",
     "hints": [
       "Swedish pharmacies are called 'apotek'; 'i närheten' = nearby."
-    ]
+    ],
+    "translation": "Is there a pharmacy nearby?",
+    "wordGlossary": {
+      "finns": "there is",
+      "det": "there",
+      "ett": "a",
+      "apotek": "pharmacy",
+      "i": "nearby",
+      "närheten": "nearby"
+    }
   },
   {
     "id": "sv-he-15",
@@ -70,7 +105,14 @@
     ],
     "acceptedAnswers": [
       "Jag har ont i magen."
-    ]
+    ],
+    "translation": "My stomach hurts.",
+    "wordGlossary": {
+      "min": "my",
+      "mage": "stomach",
+      "gör": "hurts",
+      "ont": "hurts"
+    }
   },
   {
     "id": "sv-he-16",
@@ -81,7 +123,11 @@
     "hints": [
       "Think of who you visit when you are ill."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "doctor",
+    "wordGlossary": {
+      "läkare": "doctor"
+    }
   },
   {
     "id": "sv-he-17",
@@ -91,7 +137,15 @@
     "correctAnswer": "Jag är allergisk mot penicillin.",
     "hints": [
       "An important phrase in a medical emergency."
-    ]
+    ],
+    "translation": "I am allergic to penicillin.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "allergisk": "allergic",
+      "mot": "to",
+      "penicillin": "penicillin"
+    }
   },
   {
     "id": "sv-he-18",
@@ -101,7 +155,14 @@
     "correctAnswer": "Kan du ringa ambulans?",
     "hints": [
       "Use 'can you' for urgent requests."
-    ]
+    ],
+    "translation": "Can you call an ambulance?",
+    "wordGlossary": {
+      "kan": "can",
+      "du": "you",
+      "ringa": "call",
+      "ambulans": "ambulance"
+    }
   },
   {
     "id": "sv-he-19",
@@ -112,7 +173,14 @@
     "hints": [
       "Short, clear phrase for emergencies."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I need a doctor.",
+    "wordGlossary": {
+      "jag": "I",
+      "behöver": "need",
+      "en": "a",
+      "läkare": "doctor"
+    }
   },
   {
     "level": "a1",
@@ -123,7 +191,14 @@
       "Useful health question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-he-a1-40"
+    "id": "sv-he-a1-40",
+    "translation": "Where is the nearest pharmacy?",
+    "wordGlossary": {
+      "var": "where",
+      "är": "is",
+      "närmaste": "nearest",
+      "apotek": "pharmacy"
+    }
   },
   {
     "level": "a1",
@@ -134,7 +209,15 @@
       "Healthy habit statement."
     ],
     "exerciseType": "flashcard",
-    "id": "sv-he-a1-41"
+    "id": "sv-he-a1-41",
+    "translation": "I drink water every day.",
+    "wordGlossary": {
+      "jag": "I",
+      "dricker": "drink",
+      "vatten": "water",
+      "varje": "every",
+      "dag": "day"
+    }
   },
   {
     "id": "sv-he-4",
@@ -144,7 +227,18 @@
     "correctAnswer": "Jag har haft ont i halsen i tre dagar.",
     "hints": [
       "Use the present perfect for ongoing symptoms."
-    ]
+    ],
+    "translation": "I have had a sore throat for three days.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "haft": "had",
+      "ont": "sore throat",
+      "i": "for",
+      "halsen": "sore throat",
+      "tre": "three",
+      "dagar": "days"
+    }
   },
   {
     "id": "sv-he-5",
@@ -157,7 +251,19 @@
     ],
     "acceptedAnswers": [
       "Kan jag boka en tid hos läkaren idag?"
-    ]
+    ],
+    "translation": "Can I get an appointment with the doctor today?",
+    "wordGlossary": {
+      "kan": "can",
+      "jag": "I",
+      "få": "get",
+      "en": "an",
+      "tid": "appointment",
+      "hos": "at",
+      "läkaren": "the doctor",
+      "i": "today",
+      "dag": "today"
+    }
   },
   {
     "id": "sv-he-6",
@@ -167,7 +273,19 @@
     "correctAnswer": "Jag måste ta dessa tabletter två gånger om dagen.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "I must take these tablets twice a day.",
+    "wordGlossary": {
+      "jag": "I",
+      "måste": "must",
+      "ta": "take",
+      "dessa": "these",
+      "tabletter": "tablets",
+      "två": "two",
+      "gånger": "times",
+      "om": "per",
+      "dagen": "the day"
+    }
   },
   {
     "id": "sv-he-20",
@@ -180,7 +298,18 @@
     ],
     "acceptedAnswers": [
       "Jag har varit yr sedan i morse."
-    ]
+    ],
+    "translation": "I have been feeling dizzy since this morning.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "känt": "felt",
+      "mig": "myself",
+      "yr": "dizzy",
+      "sedan": "since",
+      "i": "this morning",
+      "morse": "this morning"
+    }
   },
   {
     "id": "sv-he-21",
@@ -190,7 +319,16 @@
     "correctAnswer": "Vilka är biverkningarna av detta läkemedel?",
     "hints": [
       "Use 'what are' to ask about multiple things."
-    ]
+    ],
+    "translation": "What are the side effects of this medicine?",
+    "wordGlossary": {
+      "vilka": "what",
+      "är": "are",
+      "biverkningarna": "side effects",
+      "av": "of",
+      "detta": "this",
+      "läkemedel": "medicine"
+    }
   },
   {
     "id": "sv-he-22",
@@ -203,7 +341,18 @@
     ],
     "acceptedAnswers": [
       "Jag vrickade foten när jag vandrade."
-    ]
+    ],
+    "translation": "I sprained my foot when I was out hiking.",
+    "wordGlossary": {
+      "jag": "I",
+      "stukade": "sprained",
+      "foten": "foot",
+      "när": "when",
+      "var": "was",
+      "ute": "out",
+      "och": "and",
+      "vandrade": "hiked"
+    }
   },
   {
     "id": "sv-he-23",
@@ -216,7 +365,17 @@
     ],
     "acceptedAnswers": [
       "Behöver man recept på den här medicinen?"
-    ]
+    ],
+    "translation": "Do I need a prescription for this medicine?",
+    "wordGlossary": {
+      "behöver": "need",
+      "jag": "I",
+      "recept": "prescription",
+      "på": "for",
+      "det": "this",
+      "här": "this",
+      "läkemedlet": "medicine"
+    }
   },
   {
     "id": "sv-he-24",
@@ -226,7 +385,15 @@
     "correctAnswer": "Jag har utslag på armen.",
     "hints": [
       "Body parts usually take the definite form: 'på armen', not 'på min arm'."
-    ]
+    ],
+    "translation": "I have a rash on my arm.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "utslag": "rash",
+      "på": "on",
+      "armen": "arm"
+    }
   },
   {
     "id": "sv-he-25",
@@ -237,7 +404,17 @@
     "hints": [
       "Use 'gets worse' to describe worsening symptoms."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "The pain gets worse when I move.",
+    "wordGlossary": {
+      "smärtan": "pain",
+      "blir": "becomes",
+      "värre": "worse",
+      "när": "when",
+      "jag": "I",
+      "rör": "move",
+      "mig": "myself"
+    }
   },
   {
     "id": "sv-he-26",
@@ -247,7 +424,13 @@
     "correctAnswer": "Är detta smittsamt?",
     "hints": [
       "Simple yes/no question with 'is this'."
-    ]
+    ],
+    "translation": "Is this contagious?",
+    "wordGlossary": {
+      "är": "is",
+      "detta": "this",
+      "smittsamt": "contagious"
+    }
   },
   {
     "level": "a2",
@@ -260,7 +443,16 @@
     "id": "sv-he-a2-49",
     "acceptedAnswers": [
       "Jag borde sova mer under veckan."
-    ]
+    ],
+    "translation": "I should sleep more on weekdays.",
+    "wordGlossary": {
+      "jag": "I",
+      "borde": "should",
+      "sova": "sleep",
+      "mer": "more",
+      "på": "on",
+      "vardagarna": "weekdays"
+    }
   },
   {
     "level": "a2",
@@ -271,7 +463,14 @@
       "Routine health question."
     ],
     "exerciseType": "build_sentence",
-    "id": "sv-he-a2-50"
+    "id": "sv-he-a2-50",
+    "translation": "How often do you work out?",
+    "wordGlossary": {
+      "hur": "how",
+      "ofta": "often",
+      "tränar": "work out",
+      "du": "you"
+    }
   },
   {
     "level": "a2",
@@ -289,7 +488,14 @@
       "hälsosammast",
       "hälsa"
     ],
-    "translation": "I started cooking healthier meals."
+    "translation": "I started cooking healthier meals.",
+    "wordGlossary": {
+      "jag": "I",
+      "började": "started",
+      "laga": "cook",
+      "hälsosammare": "healthier",
+      "måltider": "meals"
+    }
   },
   {
     "id": "sv-he-7",
@@ -299,7 +505,20 @@
     "correctAnswer": "Jag har en sjukdom sedan tidigare som kräver regelbunden medicinering.",
     "hints": [
       "'Pre-existing condition' means a health issue you already had before."
-    ]
+    ],
+    "translation": "I have a pre-existing medical condition that requires regular medication.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "en": "a",
+      "sjukdom": "condition",
+      "sedan": "pre-existing",
+      "tidigare": "pre-existing",
+      "som": "that",
+      "kräver": "requires",
+      "regelbunden": "regular",
+      "medicinering": "medication"
+    }
   },
   {
     "id": "sv-he-8",
@@ -309,7 +528,19 @@
     "correctAnswer": "Skulle det vara säkert att träna med detta tillstånd?",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "Would it be safe to exercise with this condition?",
+    "wordGlossary": {
+      "skulle": "would",
+      "det": "it",
+      "vara": "be",
+      "säkert": "safe",
+      "att": "to",
+      "träna": "exercise",
+      "med": "with",
+      "detta": "this",
+      "tillstånd": "condition"
+    }
   },
   {
     "id": "sv-he-9",
@@ -322,7 +553,22 @@
     ],
     "acceptedAnswers": [
       "Jag skulle vilja ha en second opinion innan jag bestämmer mig för operation."
-    ]
+    ],
+    "translation": "I would like to get a second opinion before I decide on surgery.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "få": "get",
+      "en": "a",
+      "ny": "new",
+      "bedömning": "opinion",
+      "innan": "before",
+      "bestämmer": "decide on",
+      "mig": "decide on",
+      "för": "decide on",
+      "operation": "surgery"
+    }
   },
   {
     "id": "sv-he-27",
@@ -332,7 +578,17 @@
     "correctAnswer": "Symptomen började gradvis och har blivit värre.",
     "hints": [
       "Use present perfect continuous for an ongoing trend."
-    ]
+    ],
+    "translation": "The symptoms started gradually and have gotten worse.",
+    "wordGlossary": {
+      "symptomen": "symptoms",
+      "började": "started",
+      "gradvis": "gradually",
+      "och": "and",
+      "har": "have",
+      "blivit": "become",
+      "värre": "worse"
+    }
   },
   {
     "id": "sv-he-28",
@@ -342,7 +598,19 @@
     "correctAnswer": "Hur länge ska jag vänta innan antibiotikan börjar verka?",
     "hints": [
       "Use 'should I' for advice-seeking questions."
-    ]
+    ],
+    "translation": "How long should I wait before the antibiotics start working?",
+    "wordGlossary": {
+      "hur": "how",
+      "länge": "long",
+      "ska": "should",
+      "jag": "I",
+      "vänta": "wait",
+      "innan": "before",
+      "antibiotikan": "antibiotics",
+      "börjar": "start",
+      "verka": "working"
+    }
   },
   {
     "id": "sv-he-29",
@@ -355,7 +623,20 @@
     ],
     "acceptedAnswers": [
       "Jag har följt en saltfattig diet på läkarens inrådan."
-    ]
+    ],
+    "translation": "I have eaten a low-salt diet on the advice of my doctor.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "ätit": "eaten",
+      "saltfattig": "low-salt",
+      "kost": "diet",
+      "på": "on",
+      "inrådan": "advice",
+      "av": "of",
+      "min": "my",
+      "läkare": "doctor"
+    }
   },
   {
     "id": "sv-he-30",
@@ -365,7 +646,19 @@
     "correctAnswer": "Jag är orolig över att mitt blodtryck har svängt.",
     "hints": [
       "Express worry with 'I am concerned that'."
-    ]
+    ],
+    "translation": "I am worried that my blood pressure has fluctuated.",
+    "wordGlossary": {
+      "jag": "I",
+      "är": "am",
+      "orolig": "worried",
+      "över": "about",
+      "att": "that",
+      "mitt": "my",
+      "blodtryck": "blood pressure",
+      "har": "has",
+      "svängt": "fluctuated"
+    }
   },
   {
     "id": "sv-he-31",
@@ -377,7 +670,22 @@
       "Give specific detail and use 'lately' for recent changes."
     ],
     "exerciseType": "roleplay",
-    "answerEnglish": "I usually get about six hours, but lately I've been waking up at night."
+    "answerEnglish": "I usually get about six hours, but lately I've been waking up at night.",
+    "translation": "I usually sleep around six hours, but lately I have been waking up at night.",
+    "wordGlossary": {
+      "jag": "I",
+      "brukar": "usually",
+      "sova": "sleep",
+      "runt": "around",
+      "sex": "six",
+      "timmar": "hours",
+      "men": "but",
+      "på": "on",
+      "sistone": "lately",
+      "har": "have",
+      "vaknat": "woken up",
+      "nätterna": "the nights"
+    }
   },
   {
     "id": "sv-he-32",
@@ -387,7 +695,17 @@
     "correctAnswer": "Jag tar för närvarande medicin för högt blodtryck.",
     "hints": [
       "'För närvarande' = currently; medicine is taken 'mot' a condition."
-    ]
+    ],
+    "translation": "I am currently taking medication for high blood pressure.",
+    "wordGlossary": {
+      "jag": "I",
+      "tar": "take",
+      "för": "for",
+      "närvarande": "currently",
+      "medicin": "medication",
+      "högt": "high",
+      "blodtryck": "blood pressure"
+    }
   },
   {
     "id": "sv-he-33",
@@ -397,7 +715,21 @@
     "correctAnswer": "Finns det några livsstilsförändringar jag bör göra tillsammans med denna behandling?",
     "hints": [
       "Use 'alongside' to mean 'in addition to'."
-    ]
+    ],
+    "translation": "Are there any lifestyle changes I should make along with this treatment?",
+    "wordGlossary": {
+      "finns": "are there",
+      "det": "there",
+      "några": "any",
+      "livsstilsförändringar": "lifestyle changes",
+      "jag": "I",
+      "bör": "should",
+      "göra": "make",
+      "tillsammans": "along with",
+      "med": "along with",
+      "denna": "this",
+      "behandling": "treatment"
+    }
   },
   {
     "level": "b1",
@@ -407,7 +739,16 @@
     "hints": [
       "Health impact sentence."
     ],
-    "id": "sv-he-b1-59"
+    "id": "sv-he-b1-59",
+    "translation": "Stress affects my concentration at work.",
+    "wordGlossary": {
+      "stress": "stress",
+      "påverkar": "affects",
+      "min": "my",
+      "koncentration": "concentration",
+      "på": "at",
+      "jobbet": "the work"
+    }
   },
   {
     "level": "b1",
@@ -421,7 +762,19 @@
     "id": "sv-he-b1-60",
     "acceptedAnswers": [
       "Vad hjälper dig att återhämta dig efter en svår vecka?"
-    ]
+    ],
+    "translation": "What helps you recover after a tough week?",
+    "wordGlossary": {
+      "vad": "what",
+      "hjälper": "helps",
+      "dig": "you",
+      "att": "to",
+      "återhämta": "recover",
+      "efter": "after",
+      "en": "a",
+      "tuff": "tough",
+      "vecka": "week"
+    }
   },
   {
     "level": "b1",
@@ -439,7 +792,18 @@
       "sockren",
       "sockra"
     ],
-    "translation": "I cut down on the sugar and got more energy."
+    "translation": "I cut down on the sugar and got more energy.",
+    "wordGlossary": {
+      "jag": "I",
+      "drog": "cut down on",
+      "ner": "cut down on",
+      "på": "cut down on",
+      "sockret": "the sugar",
+      "och": "and",
+      "fick": "got",
+      "mer": "more",
+      "energi": "energy"
+    }
   },
   {
     "id": "sv-he-10",
@@ -449,7 +813,20 @@
     "correctAnswer": "Jag skulle uppskatta en remiss till en specialist för vidare utredning.",
     "hints": [
       "'Remiss' = a doctor's referral to a specialist."
-    ]
+    ],
+    "translation": "I would appreciate a referral to a specialist for further investigation.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "uppskatta": "appreciate",
+      "en": "a",
+      "remiss": "referral",
+      "till": "to",
+      "specialist": "specialist",
+      "för": "for",
+      "vidare": "further",
+      "utredning": "investigation"
+    }
   },
   {
     "id": "sv-he-11",
@@ -459,7 +836,19 @@
     "correctAnswer": "Vilka blir de långsiktiga konsekvenserna om det inte behandlas?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "What will the long-term consequences be if it is not treated?",
+    "wordGlossary": {
+      "vilka": "what",
+      "blir": "will be",
+      "de": "the",
+      "långsiktiga": "long-term",
+      "konsekvenserna": "consequences",
+      "om": "if",
+      "det": "it",
+      "inte": "not",
+      "behandlas": "is treated"
+    }
   },
   {
     "id": "sv-he-12",
@@ -469,7 +858,21 @@
     "correctAnswer": "Jag skulle vilja diskutera risker och fördelar innan jag samtycker till ingreppet.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I would like to discuss risks and benefits before I consent to the procedure.",
+    "wordGlossary": {
+      "jag": "I",
+      "skulle": "would",
+      "vilja": "like",
+      "diskutera": "discuss",
+      "risker": "risks",
+      "och": "and",
+      "fördelar": "benefits",
+      "innan": "before",
+      "samtycker": "consent",
+      "till": "to",
+      "ingreppet": "the procedure"
+    }
   },
   {
     "id": "sv-he-34",
@@ -479,7 +882,19 @@
     "correctAnswer": "Forskningen tyder på att tidiga insatser avsevärt förbättrar resultaten.",
     "hints": [
       "Formal, evidence-based language typical of medical discussions."
-    ]
+    ],
+    "translation": "Research suggests that early interventions significantly improve outcomes.",
+    "wordGlossary": {
+      "forskningen": "the research",
+      "tyder": "suggests",
+      "på": "suggests",
+      "att": "that",
+      "tidiga": "early",
+      "insatser": "interventions",
+      "avsevärt": "significantly",
+      "förbättrar": "improve",
+      "resultaten": "the outcomes"
+    }
   },
   {
     "id": "sv-he-35",
@@ -489,7 +904,19 @@
     "correctAnswer": "Finns det kontraindikationer med tanke på min befintliga medicin?",
     "hints": [
       "'Contraindications' are reasons a treatment should not be used."
-    ]
+    ],
+    "translation": "Are there any contraindications considering my current medication?",
+    "wordGlossary": {
+      "finns": "are there",
+      "det": "there",
+      "kontraindikationer": "contraindications",
+      "med": "considering",
+      "tanke": "considering",
+      "på": "considering",
+      "min": "my",
+      "befintliga": "existing",
+      "medicin": "medication"
+    }
   },
   {
     "id": "sv-he-36",
@@ -499,7 +926,21 @@
     "correctAnswer": "Jag vill undersöka icke-invasiva alternativ innan jag bestämmer mig för en operation.",
     "hints": [
       "'Non-invasive' means no cutting or entering the body."
-    ]
+    ],
+    "translation": "I want to explore non-invasive alternatives before I decide on surgery.",
+    "wordGlossary": {
+      "jag": "I",
+      "vill": "want",
+      "undersöka": "explore",
+      "icke-invasiva": "non-invasive",
+      "alternativ": "alternatives",
+      "innan": "before",
+      "bestämmer": "decide on",
+      "mig": "decide on",
+      "för": "decide on",
+      "en": "an",
+      "operation": "operation"
+    }
   },
   {
     "id": "sv-he-37",
@@ -509,7 +950,19 @@
     "correctAnswer": "Försämringen i mitt tillstånd verkar korrelera med ökade stressnivåer.",
     "hints": [
       "'Deterioration' means worsening; 'correlate with' means linked to."
-    ]
+    ],
+    "translation": "The deterioration in my condition seems to correlate with increased stress levels.",
+    "wordGlossary": {
+      "försämringen": "the deterioration",
+      "i": "in",
+      "mitt": "my",
+      "tillstånd": "condition",
+      "verkar": "seems",
+      "korrelera": "to correlate",
+      "med": "with",
+      "ökade": "increased",
+      "stressnivåer": "stress levels"
+    }
   },
   {
     "id": "sv-he-38",
@@ -519,7 +972,23 @@
     "correctAnswer": "Skulle en förebyggande behandling vara tillrådlig med tanke på ärftligheten i min familj?",
     "hints": [
       "'Preventive' means aimed at stopping a problem before it starts."
-    ]
+    ],
+    "translation": "Would a preventative treatment be advisable considering the heredity in my family?",
+    "wordGlossary": {
+      "skulle": "would",
+      "en": "a",
+      "förebyggande": "preventative",
+      "behandling": "treatment",
+      "vara": "be",
+      "tillrådlig": "advisable",
+      "med": "considering",
+      "tanke": "considering",
+      "på": "considering",
+      "ärftligheten": "the heredity",
+      "i": "in",
+      "min": "my",
+      "familj": "family"
+    }
   },
   {
     "level": "b2",
@@ -529,7 +998,17 @@
     "hints": [
       "Advanced health framing."
     ],
-    "id": "sv-he-b2-69"
+    "id": "sv-he-b2-69",
+    "translation": "Preventive care is more effective than reactive treatment.",
+    "wordGlossary": {
+      "förebyggande": "preventive",
+      "vård": "care",
+      "är": "is",
+      "effektivare": "more effective",
+      "än": "than",
+      "reaktiv": "reactive",
+      "behandling": "treatment"
+    }
   },
   {
     "level": "b2",
@@ -547,7 +1026,17 @@
       "psykiatriskt",
       "psykiater"
     ],
-    "translation": "Which measures can improve access to psychiatric care?"
+    "translation": "Which measures can improve access to psychiatric care?",
+    "wordGlossary": {
+      "vilka": "what",
+      "åtgärder": "measures",
+      "kan": "can",
+      "förbättra": "improve",
+      "tillgången": "the access",
+      "till": "to",
+      "psykiatrisk": "psychiatric",
+      "vård": "care"
+    }
   },
   {
     "level": "b2",
@@ -559,6 +1048,16 @@
     ],
     "exerciseType": "dialogue_turn",
     "id": "sv-he-b2-71",
-    "answerEnglish": "Sustainable routines matter more than short-term motivation."
+    "answerEnglish": "Sustainable routines matter more than short-term motivation.",
+    "translation": "Sustainable routines matter more than short-term motivation.",
+    "wordGlossary": {
+      "hållbara": "sustainable",
+      "rutiner": "routines",
+      "betyder": "matter",
+      "mer": "more",
+      "än": "than",
+      "kortsiktig": "short-term",
+      "motivation": "motivation"
+    }
   }
 ]

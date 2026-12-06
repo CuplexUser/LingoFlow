@@ -8,7 +8,11 @@
     "correctAnswer": "noll",
     "hints": [
       "What do you score if you miss every shot?"
-    ]
+    ],
+    "translation": "zero",
+    "wordGlossary": {
+      "noll": "zero"
+    }
   },
   {
     "id": "sv-num-a1-2",
@@ -22,7 +26,11 @@
     ],
     "acceptedAnswers": [
       "en"
-    ]
+    ],
+    "translation": "one",
+    "wordGlossary": {
+      "ett": "one"
+    }
   },
   {
     "id": "sv-num-a1-3",
@@ -50,7 +58,11 @@
     "correctAnswer": "tre",
     "hints": [
       "Swedes say 'Alla goda ting är ___' — all good things come in threes."
-    ]
+    ],
+    "translation": "three",
+    "wordGlossary": {
+      "tre": "three"
+    }
   },
   {
     "id": "sv-num-a1-5",
@@ -61,7 +73,11 @@
     "correctAnswer": "fyra",
     "hints": [
       "A table has ___ legs."
-    ]
+    ],
+    "translation": "four",
+    "wordGlossary": {
+      "fyra": "four"
+    }
   },
   {
     "id": "sv-num-a1-6",
@@ -89,7 +105,11 @@
     "correctAnswer": "sex",
     "hints": [
       "A standard die has ___ sides."
-    ]
+    ],
+    "translation": "six",
+    "wordGlossary": {
+      "sex": "six"
+    }
   },
   {
     "id": "sv-num-a1-8",
@@ -100,7 +120,11 @@
     "correctAnswer": "sju",
     "hints": [
       "There are ___ days in a week."
-    ]
+    ],
+    "translation": "seven",
+    "wordGlossary": {
+      "sju": "seven"
+    }
   },
   {
     "id": "sv-num-a1-9",
@@ -128,7 +152,11 @@
     "correctAnswer": "nio",
     "hints": [
       "A cat has ___ lives — at least according to the saying."
-    ]
+    ],
+    "translation": "nine",
+    "wordGlossary": {
+      "nio": "nine"
+    }
   },
   {
     "id": "sv-num-a1-11",
@@ -139,7 +167,11 @@
     "correctAnswer": "tio",
     "hints": [
       "You have ___ fingers in total."
-    ]
+    ],
+    "translation": "ten",
+    "wordGlossary": {
+      "tio": "ten"
+    }
   },
   {
     "id": "sv-num-a1-12",
@@ -157,7 +189,14 @@
       "sex",
       "åtta",
       "fem"
-    ]
+    ],
+    "wordGlossary": {
+      "en": "a",
+      "vecka": "week",
+      "har": "has",
+      "sju": "seven",
+      "dagar": "days"
+    }
   },
   {
     "id": "sv-num-a1-13",
@@ -185,7 +224,11 @@
     "correctAnswer": "minus",
     "hints": [
       "If you take something away, you use this symbol."
-    ]
+    ],
+    "translation": "minus",
+    "wordGlossary": {
+      "minus": "minus"
+    }
   },
   {
     "id": "sv-num-a1-15",
@@ -196,7 +239,12 @@
     "correctAnswer": "lika med",
     "hints": [
       "Both sides of the equation have the same value."
-    ]
+    ],
+    "translation": "equals",
+    "wordGlossary": {
+      "lika": "equals",
+      "med": "equals"
+    }
   },
   {
     "id": "sv-num-a1-16",
@@ -210,7 +258,17 @@
     "acceptedAnswers": [
       "Två plus tre är fem.",
       "Två plus tre blir fem."
-    ]
+    ],
+    "translation": "Two plus three is equal to five.",
+    "wordGlossary": {
+      "två": "two",
+      "plus": "plus",
+      "tre": "three",
+      "är": "is",
+      "lika": "equal",
+      "med": "to",
+      "fem": "five"
+    }
   },
   {
     "id": "sv-num-a1-17",
@@ -228,7 +286,10 @@
       "fyra",
       "två",
       "fem"
-    ]
+    ],
+    "wordGlossary": {
+      "tre": "three"
+    }
   },
   {
     "id": "sv-num-a1-18",
@@ -256,7 +317,11 @@
     "correctAnswer": "elva",
     "hints": [
       "A football team has ___ players on the pitch."
-    ]
+    ],
+    "translation": "eleven",
+    "wordGlossary": {
+      "elva": "eleven"
+    }
   },
   {
     "id": "sv-num-a1-20",
@@ -267,7 +332,11 @@
     "correctAnswer": "tolv",
     "hints": [
       "A year has ___ months."
-    ]
+    ],
+    "translation": "twelve",
+    "wordGlossary": {
+      "tolv": "twelve"
+    }
   },
   {
     "id": "sv-num-a1-21",
@@ -302,7 +371,16 @@
       "fyra",
       "sex",
       "tio"
-    ]
+    ],
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "fem": "five",
+      "fingrar": "fingers",
+      "på": "on",
+      "varje": "each",
+      "hand": "hand"
+    }
   },
   {
     "id": "sv-num-a2-1",
@@ -313,7 +391,11 @@
     "correctAnswer": "tjugo",
     "hints": [
       "Two groups of ten."
-    ]
+    ],
+    "translation": "twenty",
+    "wordGlossary": {
+      "tjugo": "twenty"
+    }
   },
   {
     "id": "sv-num-a2-2",
@@ -341,7 +423,11 @@
     "correctAnswer": "hundra",
     "hints": [
       "A century is also ___ years."
-    ]
+    ],
+    "translation": "hundred",
+    "wordGlossary": {
+      "hundra": "hundred"
+    }
   },
   {
     "id": "sv-num-a2-4",
@@ -356,7 +442,11 @@
     "acceptedAnswers": [
       "ettusen",
       "ett tusen"
-    ]
+    ],
+    "translation": "thousand",
+    "wordGlossary": {
+      "tusen": "thousand"
+    }
   },
   {
     "id": "sv-num-a2-5",
@@ -388,7 +478,12 @@
     "acceptedAnswers": [
       "delat i",
       "dividerat med"
-    ]
+    ],
+    "translation": "divided by",
+    "wordGlossary": {
+      "delat": "divided",
+      "med": "by"
+    }
   },
   {
     "id": "sv-num-a2-7",
@@ -402,7 +497,15 @@
     "acceptedAnswers": [
       "Tre gånger fyra är lika med tolv.",
       "Tre gånger fyra blir tolv."
-    ]
+    ],
+    "translation": "Three times four is twelve.",
+    "wordGlossary": {
+      "tre": "three",
+      "gånger": "times",
+      "fyra": "four",
+      "är": "is",
+      "tolv": "twelve"
+    }
   },
   {
     "id": "sv-num-a2-8",
@@ -420,7 +523,10 @@
       "två",
       "tjugo",
       "tolv"
-    ]
+    ],
+    "wordGlossary": {
+      "fem": "five"
+    }
   },
   {
     "id": "sv-num-a2-9",
@@ -455,7 +561,14 @@
       "tjugotre",
       "tjugofem",
       "fjorton"
-    ]
+    ],
+    "wordGlossary": {
+      "ett": "a",
+      "dygn": "24-hour day",
+      "har": "has",
+      "tjugofyra": "twenty-four",
+      "timmar": "hours"
+    }
   },
   {
     "id": "sv-num-a2-11",
@@ -466,7 +579,12 @@
     "correctAnswer": "en miljon",
     "hints": [
       "A lottery jackpot is often worth several ___."
-    ]
+    ],
+    "translation": "one million",
+    "wordGlossary": {
+      "en": "one",
+      "miljon": "million"
+    }
   },
   {
     "id": "sv-num-a2-12",
@@ -493,7 +611,11 @@
     "correctAnswer": "nittonhundranittionio",
     "hints": [
       "Swedish reads years with 'hundra': nitton-hundra-nittionio, written as one word."
-    ]
+    ],
+    "translation": "nineteen ninety-nine",
+    "wordGlossary": {
+      "nittonhundranittionio": "nineteen ninety-nine"
+    }
   },
   {
     "id": "sv-num-a2-14",
@@ -511,7 +633,14 @@
       "tjog",
       "par",
       "tiotal"
-    ]
+    ],
+    "wordGlossary": {
+      "ett": "a",
+      "dussin": "dozen",
+      "ägg": "eggs",
+      "är": "is",
+      "tolv": "twelve"
+    }
   },
   {
     "id": "sv-num-a2-15",
@@ -542,7 +671,11 @@
     ],
     "acceptedAnswers": [
       "förste"
-    ]
+    ],
+    "translation": "first",
+    "wordGlossary": {
+      "första": "first"
+    }
   },
   {
     "id": "sv-num-a2-17",
@@ -556,7 +689,11 @@
     ],
     "acceptedAnswers": [
       "andre"
-    ]
+    ],
+    "translation": "second",
+    "wordGlossary": {
+      "andra": "second"
+    }
   },
   {
     "id": "sv-num-a2-18",
@@ -591,7 +728,17 @@
       "fyra",
       "tredje",
       "femte"
-    ]
+    ],
+    "wordGlossary": {
+      "hon": "she",
+      "kom": "came",
+      "på": "in",
+      "fjärde": "fourth",
+      "plats": "place",
+      "precis": "just",
+      "utanför": "outside",
+      "pallen": "podium"
+    }
   },
   {
     "id": "sv-num-a2-20",
@@ -601,7 +748,14 @@
     "correctAnswer": "fem fem fem, noll ett nio nio",
     "hints": [
       "Phone numbers are said digit by digit. 0 is 'noll', 1 is 'ett'."
-    ]
+    ],
+    "translation": "five five five, zero one nine nine",
+    "wordGlossary": {
+      "fem": "five",
+      "noll": "zero",
+      "ett": "one",
+      "nio": "nine"
+    }
   },
   {
     "id": "sv-num-b1-1",
@@ -612,7 +766,12 @@
     "correctAnswer": "en halv",
     "hints": [
       "Cut a pizza into two equal slices — each is ___."
-    ]
+    ],
+    "translation": "a half",
+    "wordGlossary": {
+      "en": "a",
+      "halv": "half"
+    }
   },
   {
     "id": "sv-num-b1-2",
@@ -623,7 +782,12 @@
     "correctAnswer": "en fjärdedel",
     "hints": [
       "Four equal parts. Fifteen minutes is 'en kvart'."
-    ]
+    ],
+    "translation": "a quarter",
+    "wordGlossary": {
+      "en": "a",
+      "fjärdedel": "quarter"
+    }
   },
   {
     "id": "sv-num-b1-3",
@@ -658,7 +822,18 @@
       "Två tredjedelar",
       "Hälften",
       "Tre femtedelar"
-    ]
+    ],
+    "wordGlossary": {
+      "tre": "three",
+      "fjärdedelar": "quarters",
+      "av": "of",
+      "klassen": "class",
+      "klarade": "passed",
+      "provet": "test",
+      "trettio": "thirty",
+      "fyrtio": "forty",
+      "elever": "students"
+    }
   },
   {
     "id": "sv-num-b1-5",
@@ -669,7 +844,11 @@
     "correctAnswer": "procent",
     "hints": [
       "From Latin 'per centum': out of a hundred."
-    ]
+    ],
+    "translation": "percent",
+    "wordGlossary": {
+      "procent": "percent"
+    }
   },
   {
     "id": "sv-num-b1-6",
@@ -683,7 +862,15 @@
     "acceptedAnswers": [
       "Tjugo procent rabatt.",
       "Det är tjugo procents rabatt."
-    ]
+    ],
+    "translation": "There is a twenty percent discount.",
+    "wordGlossary": {
+      "det": "there",
+      "är": "is",
+      "tjugo": "twenty",
+      "procent": "percent",
+      "rabatt": "discount"
+    }
   },
   {
     "id": "sv-num-b1-7",
@@ -711,7 +898,11 @@
     "correctAnswer": "summan",
     "hints": [
       "What do you get when you add two numbers together?"
-    ]
+    ],
+    "translation": "the sum",
+    "wordGlossary": {
+      "summan": "sum"
+    }
   },
   {
     "id": "sv-num-b1-9",
@@ -726,7 +917,11 @@
     "acceptedAnswers": [
       "differens",
       "skillnaden"
-    ]
+    ],
+    "translation": "difference",
+    "wordGlossary": {
+      "skillnad": "difference"
+    }
   },
   {
     "id": "sv-num-b1-10",
@@ -761,7 +956,20 @@
       "delar",
       "delat",
       "lägga"
-    ]
+    ],
+    "wordGlossary": {
+      "vi": "we",
+      "måste": "must",
+      "dela": "split",
+      "på": "on",
+      "notan": "bill",
+      "i": "in",
+      "tre": "three",
+      "ungefär": "about",
+      "tjugo": "twenty",
+      "euro": "euros",
+      "var": "each"
+    }
   },
   {
     "id": "sv-num-b1-12",
@@ -772,7 +980,11 @@
     "correctAnswer": "ungefär",
     "hints": [
       "'The project costs ___ ten thousand euros.'"
-    ]
+    ],
+    "translation": "approximately",
+    "wordGlossary": {
+      "ungefär": "approximately"
+    }
   },
   {
     "id": "sv-num-b1-13",
@@ -782,7 +994,13 @@
     "correctAnswer": "tre komma fem",
     "hints": [
       "Swedish uses a decimal comma, read 'komma'."
-    ]
+    ],
+    "translation": "three point five",
+    "wordGlossary": {
+      "tre": "three",
+      "komma": "point",
+      "fem": "five"
+    }
   },
   {
     "id": "sv-num-b1-14",
@@ -820,7 +1038,17 @@
       "fyrtioårsåldern",
       "tjugoårsåldern",
       "trettio"
-    ]
+    ],
+    "wordGlossary": {
+      "han": "he",
+      "är": "is",
+      "i": "in",
+      "trettioårsåldern": "thirties",
+      "fyllde": "turned",
+      "trettiofem": "thirty-five",
+      "förra": "last",
+      "veckan": "week"
+    }
   },
   {
     "id": "sv-num-b1-16",
@@ -852,7 +1080,11 @@
     "acceptedAnswers": [
       "jämna tal",
       "jämn"
-    ]
+    ],
+    "translation": "even",
+    "wordGlossary": {
+      "jämna": "even"
+    }
   },
   {
     "id": "sv-num-b1-18",
@@ -874,7 +1106,19 @@
       "exakt tjugo",
       "ungefär tolv",
       "minst tjugo"
-    ]
+    ],
+    "wordGlossary": {
+      "biljetten": "ticket",
+      "kostar": "costs",
+      "ungefär": "about",
+      "tjugo": "twenty",
+      "euro": "euros",
+      "några": "few",
+      "cent": "cents",
+      "hit": "give or take",
+      "eller": "give or take",
+      "dit": "give or take"
+    }
   },
   {
     "id": "sv-num-b1-19",
@@ -888,7 +1132,12 @@
     "acceptedAnswers": [
       "det dubbla priset",
       "två gånger priset"
-    ]
+    ],
+    "translation": "double the price",
+    "wordGlossary": {
+      "dubbla": "double",
+      "priset": "price"
+    }
   },
   {
     "id": "sv-num-b1-20",
@@ -916,7 +1165,16 @@
     "correctAnswer": "slå två flugor i en smäll",
     "hints": [
       "Literally 'to hit two flies with one swat'."
-    ]
+    ],
+    "translation": "kill two birds with one stone",
+    "wordGlossary": {
+      "slå": "kill two birds with one stone",
+      "två": "kill two birds with one stone",
+      "flugor": "kill two birds with one stone",
+      "i": "kill two birds with one stone",
+      "en": "kill two birds with one stone",
+      "smäll": "kill two birds with one stone"
+    }
   },
   {
     "id": "sv-num-b2-2",
@@ -951,7 +1209,18 @@
       "ut",
       "av",
       "bort"
-    ]
+    ],
+    "wordGlossary": {
+      "kalkylen": "the calculation",
+      "går": "goes",
+      "inte": "not",
+      "ihop": "add up",
+      "kostnaderna": "the costs",
+      "är": "are",
+      "alldeles": "quite",
+      "för": "too",
+      "höga": "high"
+    }
   },
   {
     "id": "sv-num-b2-4",
@@ -966,7 +1235,12 @@
     "acceptedAnswers": [
       "köra fifty-fifty",
       "dela fifty-fifty"
-    ]
+    ],
+    "translation": "split evenly",
+    "wordGlossary": {
+      "dela": "share",
+      "lika": "equally"
+    }
   },
   {
     "id": "sv-num-b2-5",
@@ -1001,7 +1275,19 @@
       "nummer två",
       "ett nummer",
       "nummer första"
-    ]
+    ],
+    "wordGlossary": {
+      "hon": "she",
+      "är": "is",
+      "misstänkt": "suspect",
+      "nummer": "number",
+      "ett": "one",
+      "kommissarien": "the detective",
+      "fokuserar": "focuses",
+      "helt": "completely",
+      "på": "on",
+      "henne": "her"
+    }
   },
   {
     "id": "sv-num-b2-7",
@@ -1016,7 +1302,11 @@
     "acceptedAnswers": [
       "kvoten",
       "kvotient"
-    ]
+    ],
+    "translation": "quotient",
+    "wordGlossary": {
+      "kvot": "quotient"
+    }
   },
   {
     "id": "sv-num-b2-8",
@@ -1047,7 +1337,18 @@
     "acceptedAnswers": [
       "Två tredjedelar av de tillfrågade höll med om förslaget.",
       "Två tredjedelar av respondenterna höll med om förslaget."
-    ]
+    ],
+    "translation": "Two thirds of the respondents agreed to the proposal.",
+    "wordGlossary": {
+      "två": "two",
+      "tredjedelar": "thirds",
+      "av": "of",
+      "respondenterna": "the respondents",
+      "gick": "agreed to",
+      "med": "agreed to",
+      "på": "agreed to",
+      "förslaget": "the proposal"
+    }
   },
   {
     "id": "sv-num-b2-10",
@@ -1065,7 +1366,22 @@
       "Alla pengar",
       "Några pengar",
       "Ingen pengar"
-    ]
+    ],
+    "wordGlossary": {
+      "inga": "no",
+      "pengar": "money",
+      "i": "in",
+      "världen": "the world",
+      "skulle": "would",
+      "få": "get",
+      "mig": "me",
+      "att": "to",
+      "flyga": "fly",
+      "igen": "again",
+      "efter": "after",
+      "den": "that",
+      "upplevelsen": "experience"
+    }
   },
   {
     "id": "sv-num-b2-11",
@@ -1097,7 +1413,14 @@
     "acceptedAnswers": [
       "att lita på någon",
       "räkna med någon"
-    ]
+    ],
+    "translation": "to count on someone",
+    "wordGlossary": {
+      "att": "to",
+      "räkna": "count",
+      "med": "on",
+      "någon": "someone"
+    }
   },
   {
     "id": "sv-num-b2-13",
@@ -1115,7 +1438,18 @@
       "högvarv",
       "sparbank",
       "autopilot"
-    ]
+    ],
+    "wordGlossary": {
+      "efter": "after",
+      "flera": "several",
+      "år": "years",
+      "av": "of",
+      "nedskärningar": "cutbacks",
+      "drivs": "is run",
+      "organisationen": "the organization",
+      "på": "on a shoestring",
+      "sparlåga": "on a shoestring"
+    }
   },
   {
     "id": "sv-num-b2-14",
@@ -1142,6 +1476,17 @@
     "correctAnswer": "Jag har besökt otaliga städer i hela Europa.",
     "hints": [
       "'Countless' means too many to count — more emphatic than 'many'."
-    ]
+    ],
+    "translation": "I have visited countless cities all over Europe.",
+    "wordGlossary": {
+      "jag": "I",
+      "har": "have",
+      "besökt": "visited",
+      "otaliga": "countless",
+      "städer": "cities",
+      "i": "in",
+      "hela": "whole",
+      "europa": "Europe"
+    }
   }
 ]

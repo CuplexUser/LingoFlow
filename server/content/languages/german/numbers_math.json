@@ -8,7 +8,11 @@
     "correctAnswer": "null",
     "hints": [
       "What do you score if you miss every shot?"
-    ]
+    ],
+    "translation": "zero",
+    "wordGlossary": {
+      "null": "zero"
+    }
   },
   {
     "id": "de-num-a1-2",
@@ -19,7 +23,11 @@
     "correctAnswer": "eins",
     "hints": [
       "There is only ___ sun in our solar system."
-    ]
+    ],
+    "translation": "one",
+    "wordGlossary": {
+      "eins": "one"
+    }
   },
   {
     "id": "de-num-a1-3",
@@ -47,7 +55,11 @@
     "correctAnswer": "drei",
     "hints": [
       "Germans say 'Aller guten Dinge sind ___' — all good things come in threes."
-    ]
+    ],
+    "translation": "three",
+    "wordGlossary": {
+      "drei": "three"
+    }
   },
   {
     "id": "de-num-a1-5",
@@ -58,7 +70,11 @@
     "correctAnswer": "vier",
     "hints": [
       "A table has ___ legs."
-    ]
+    ],
+    "translation": "four",
+    "wordGlossary": {
+      "vier": "four"
+    }
   },
   {
     "id": "de-num-a1-6",
@@ -86,7 +102,11 @@
     "correctAnswer": "sechs",
     "hints": [
       "A standard die has ___ sides."
-    ]
+    ],
+    "translation": "six",
+    "wordGlossary": {
+      "sechs": "six"
+    }
   },
   {
     "id": "de-num-a1-8",
@@ -97,7 +117,11 @@
     "correctAnswer": "sieben",
     "hints": [
       "There are ___ days in a week."
-    ]
+    ],
+    "translation": "seven",
+    "wordGlossary": {
+      "sieben": "seven"
+    }
   },
   {
     "id": "de-num-a1-9",
@@ -125,7 +149,11 @@
     "correctAnswer": "neun",
     "hints": [
       "Count on: sieben, acht, ___, zehn."
-    ]
+    ],
+    "translation": "nine",
+    "wordGlossary": {
+      "neun": "nine"
+    }
   },
   {
     "id": "de-num-a1-11",
@@ -136,7 +164,11 @@
     "correctAnswer": "zehn",
     "hints": [
       "You have ___ fingers in total."
-    ]
+    ],
+    "translation": "ten",
+    "wordGlossary": {
+      "zehn": "ten"
+    }
   },
   {
     "id": "de-num-a1-12",
@@ -154,7 +186,14 @@
       "sechs",
       "acht",
       "fünf"
-    ]
+    ],
+    "wordGlossary": {
+      "eine": "a",
+      "woche": "week",
+      "hat": "has",
+      "sieben": "seven",
+      "tage": "days"
+    }
   },
   {
     "id": "de-num-a1-13",
@@ -182,7 +221,11 @@
     "correctAnswer": "minus",
     "hints": [
       "If you take something away, you use this symbol."
-    ]
+    ],
+    "translation": "minus",
+    "wordGlossary": {
+      "minus": "minus"
+    }
   },
   {
     "id": "de-num-a1-15",
@@ -193,7 +236,11 @@
     "correctAnswer": "gleich",
     "hints": [
       "Both sides of the equation have the same value."
-    ]
+    ],
+    "translation": "equals",
+    "wordGlossary": {
+      "gleich": "equals"
+    }
   },
   {
     "id": "de-num-a1-16",
@@ -208,7 +255,15 @@
       "Zwei plus drei ist fünf.",
       "Zwei plus drei ist gleich fünf.",
       "Zwei plus drei gleich fünf."
-    ]
+    ],
+    "translation": "Two plus three are five.",
+    "wordGlossary": {
+      "zwei": "two",
+      "plus": "plus",
+      "drei": "three",
+      "sind": "are",
+      "fünf": "five"
+    }
   },
   {
     "id": "de-num-a1-17",
@@ -226,7 +281,10 @@
       "vier",
       "zwei",
       "fünf"
-    ]
+    ],
+    "wordGlossary": {
+      "drei": "three"
+    }
   },
   {
     "id": "de-num-a1-18",
@@ -254,7 +312,11 @@
     "correctAnswer": "elf",
     "hints": [
       "A football team has ___ players on the pitch."
-    ]
+    ],
+    "translation": "eleven",
+    "wordGlossary": {
+      "elf": "eleven"
+    }
   },
   {
     "id": "de-num-a1-20",
@@ -265,7 +327,11 @@
     "correctAnswer": "zwölf",
     "hints": [
       "A year has ___ months."
-    ]
+    ],
+    "translation": "twelve",
+    "wordGlossary": {
+      "zwölf": "twelve"
+    }
   },
   {
     "id": "de-num-a1-21",
@@ -300,7 +366,16 @@
       "vier",
       "sechs",
       "zehn"
-    ]
+    ],
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "an": "on",
+      "jeder": "each",
+      "hand": "hand",
+      "fünf": "five",
+      "finger": "fingers"
+    }
   },
   {
     "id": "de-num-a2-1",
@@ -311,7 +386,11 @@
     "correctAnswer": "zwanzig",
     "hints": [
       "Two groups of ten."
-    ]
+    ],
+    "translation": "twenty",
+    "wordGlossary": {
+      "zwanzig": "twenty"
+    }
   },
   {
     "id": "de-num-a2-2",
@@ -342,7 +421,11 @@
     ],
     "acceptedAnswers": [
       "einhundert"
-    ]
+    ],
+    "translation": "hundred",
+    "wordGlossary": {
+      "hundert": "hundred"
+    }
   },
   {
     "id": "de-num-a2-4",
@@ -353,7 +436,11 @@
     "correctAnswer": "tausend",
     "hints": [
       "A millennium is a ___ years. A kilogram is a ___ grams."
-    ]
+    ],
+    "translation": "thousand",
+    "wordGlossary": {
+      "tausend": "thousand"
+    }
   },
   {
     "id": "de-num-a2-5",
@@ -381,7 +468,12 @@
     "correctAnswer": "geteilt durch",
     "hints": [
       "You use this to split something into equal parts."
-    ]
+    ],
+    "translation": "divided by",
+    "wordGlossary": {
+      "geteilt": "divided",
+      "durch": "by"
+    }
   },
   {
     "id": "de-num-a2-7",
@@ -397,7 +489,14 @@
       "Drei mal vier ist zwölf.",
       "Drei mal vier ist gleich zwölf.",
       "Drei mal vier sind zwölf."
-    ]
+    ],
+    "translation": "Three times four are twelve.",
+    "wordGlossary": {
+      "dreimal": "three times",
+      "vier": "four",
+      "sind": "are",
+      "zwölf": "twelve"
+    }
   },
   {
     "id": "de-num-a2-8",
@@ -415,7 +514,10 @@
       "zwei",
       "zwanzig",
       "zwölf"
-    ]
+    ],
+    "wordGlossary": {
+      "fünf": "five"
+    }
   },
   {
     "id": "de-num-a2-9",
@@ -450,7 +552,14 @@
       "zweiundvierzig",
       "dreiundzwanzig",
       "fünfundzwanzig"
-    ]
+    ],
+    "wordGlossary": {
+      "ein": "a",
+      "tag": "day",
+      "hat": "has",
+      "vierundzwanzig": "twenty-four",
+      "stunden": "hours"
+    }
   },
   {
     "id": "de-num-a2-11",
@@ -461,7 +570,12 @@
     "correctAnswer": "eine Million",
     "hints": [
       "A lottery jackpot is often worth several ___."
-    ]
+    ],
+    "translation": "a million",
+    "wordGlossary": {
+      "eine": "a",
+      "million": "million"
+    }
   },
   {
     "id": "de-num-a2-12",
@@ -488,7 +602,11 @@
     "correctAnswer": "neunzehnhundertneunundneunzig",
     "hints": [
       "German reads years before 2000 with 'hundert': neunzehn-hundert-neunundneunzig, written as one word."
-    ]
+    ],
+    "translation": "nineteen ninety-nine",
+    "wordGlossary": {
+      "neunzehnhundertneunundneunzig": "nineteen ninety-nine"
+    }
   },
   {
     "id": "de-num-a2-14",
@@ -506,7 +624,14 @@
       "Paar",
       "Karton",
       "Hundert"
-    ]
+    ],
+    "wordGlossary": {
+      "ein": "a",
+      "dutzend": "dozen",
+      "eier": "eggs",
+      "sind": "are",
+      "zwölf": "twelve"
+    }
   },
   {
     "id": "de-num-a2-15",
@@ -534,7 +659,11 @@
     "correctAnswer": "erste",
     "hints": [
       "The winner of a race finishes in this place."
-    ]
+    ],
+    "translation": "first",
+    "wordGlossary": {
+      "erste": "first"
+    }
   },
   {
     "id": "de-num-a2-17",
@@ -545,7 +674,11 @@
     "correctAnswer": "zweite",
     "hints": [
       "The runner-up finishes in this place."
-    ]
+    ],
+    "translation": "second",
+    "wordGlossary": {
+      "zweite": "second"
+    }
   },
   {
     "id": "de-num-a2-18",
@@ -580,7 +713,19 @@
       "vierte",
       "vier",
       "dritten"
-    ]
+    ],
+    "wordGlossary": {
+      "sie": "she",
+      "landete": "finished",
+      "auf": "in",
+      "dem": "the",
+      "vierten": "fourth",
+      "platz": "place",
+      "knapp": "just",
+      "am": "the",
+      "podest": "podium",
+      "vorbei": "missing"
+    }
   },
   {
     "id": "de-num-a2-20",
@@ -590,7 +735,14 @@
     "correctAnswer": "fünf fünf fünf, null eins neun neun",
     "hints": [
       "Phone numbers are said digit by digit. 0 is 'null'."
-    ]
+    ],
+    "translation": "five five five, zero one nine nine",
+    "wordGlossary": {
+      "fünf": "five",
+      "null": "zero",
+      "eins": "one",
+      "neun": "nine"
+    }
   },
   {
     "id": "de-num-b1-1",
@@ -606,7 +758,12 @@
       "die Hälfte",
       "ein Halb",
       "einhalb"
-    ]
+    ],
+    "translation": "a half",
+    "wordGlossary": {
+      "eine": "a",
+      "hälfte": "half"
+    }
   },
   {
     "id": "de-num-b1-2",
@@ -620,7 +777,12 @@
     ],
     "acceptedAnswers": [
       "Viertel"
-    ]
+    ],
+    "translation": "a quarter",
+    "wordGlossary": {
+      "ein": "a",
+      "viertel": "quarter"
+    }
   },
   {
     "id": "de-num-b1-3",
@@ -655,7 +817,21 @@
       "Zwei Drittel",
       "Die Hälfte",
       "Drei Fünftel"
-    ]
+    ],
+    "wordGlossary": {
+      "drei": "three",
+      "viertel": "quarters",
+      "der": "of the",
+      "klasse": "class",
+      "haben": "have",
+      "den": "the",
+      "test": "test",
+      "bestanden": "passed",
+      "dreißig": "thirty",
+      "von": "of",
+      "vierzig": "forty",
+      "schülern": "students"
+    }
   },
   {
     "id": "de-num-b1-5",
@@ -666,7 +842,11 @@
     "correctAnswer": "Prozent",
     "hints": [
       "From Latin 'per centum': out of a hundred."
-    ]
+    ],
+    "translation": "percent",
+    "wordGlossary": {
+      "prozent": "percent"
+    }
   },
   {
     "id": "de-num-b1-6",
@@ -680,7 +860,15 @@
     "acceptedAnswers": [
       "Zwanzig Prozent Rabatt.",
       "Es gibt 20 Prozent Rabatt."
-    ]
+    ],
+    "translation": "There is a twenty percent discount.",
+    "wordGlossary": {
+      "es": "there is",
+      "gibt": "there is",
+      "zwanzig": "twenty",
+      "prozent": "percent",
+      "rabatt": "discount"
+    }
   },
   {
     "id": "de-num-b1-7",
@@ -711,7 +899,12 @@
     ],
     "acceptedAnswers": [
       "Summe"
-    ]
+    ],
+    "translation": "the sum",
+    "wordGlossary": {
+      "die": "the",
+      "summe": "sum"
+    }
   },
   {
     "id": "de-num-b1-9",
@@ -725,7 +918,12 @@
     ],
     "acceptedAnswers": [
       "Differenz"
-    ]
+    ],
+    "translation": "the difference",
+    "wordGlossary": {
+      "die": "the",
+      "differenz": "difference"
+    }
   },
   {
     "id": "de-num-b1-10",
@@ -763,7 +961,21 @@
     ],
     "acceptedAnswers": [
       "dividieren"
-    ]
+    ],
+    "wordGlossary": {
+      "wir": "we",
+      "müssen": "have to",
+      "die": "the",
+      "rechnung": "bill",
+      "durch": "by",
+      "drei": "three",
+      "teilen": "split",
+      "etwa": "about",
+      "zwanzig": "twenty",
+      "euro": "euros",
+      "pro": "per",
+      "person": "person"
+    }
   },
   {
     "id": "de-num-b1-12",
@@ -778,7 +990,11 @@
     "acceptedAnswers": [
       "ungefähr",
       "circa"
-    ]
+    ],
+    "translation": "about",
+    "wordGlossary": {
+      "etwa": "about"
+    }
   },
   {
     "id": "de-num-b1-13",
@@ -788,7 +1004,13 @@
     "correctAnswer": "drei Komma fünf",
     "hints": [
       "German uses a decimal comma, read 'Komma'."
-    ]
+    ],
+    "translation": "three point five",
+    "wordGlossary": {
+      "drei": "three",
+      "komma": "point",
+      "fünf": "five"
+    }
   },
   {
     "id": "de-num-b1-14",
@@ -828,7 +1050,16 @@
       "Anfang dreißig",
       "Ende dreißig",
       "Mitte vierzig"
-    ]
+    ],
+    "wordGlossary": {
+      "er": "he",
+      "ist": "is",
+      "mitte": "mid",
+      "dreißig": "thirties",
+      "letzte": "last",
+      "woche": "week",
+      "geworden": "turned"
+    }
   },
   {
     "id": "de-num-b1-16",
@@ -859,7 +1090,11 @@
     ],
     "acceptedAnswers": [
       "gerade Zahlen"
-    ]
+    ],
+    "translation": "even",
+    "wordGlossary": {
+      "gerade": "even"
+    }
   },
   {
     "id": "de-num-b1-18",
@@ -881,7 +1116,21 @@
       "genau zwanzig",
       "etwa zwölf",
       "höchstens zwanzig"
-    ]
+    ],
+    "wordGlossary": {
+      "das": "the",
+      "ticket": "ticket",
+      "kostet": "costs",
+      "etwa": "about",
+      "zwanzig": "twenty",
+      "euro": "euros",
+      "ein": "a",
+      "paar": "few",
+      "cent": "cents",
+      "mehr": "more",
+      "oder": "or",
+      "weniger": "less"
+    }
   },
   {
     "id": "de-num-b1-19",
@@ -895,7 +1144,13 @@
     "acceptedAnswers": [
       "doppelter Preis",
       "das Doppelte"
-    ]
+    ],
+    "translation": "double the price",
+    "wordGlossary": {
+      "der": "the",
+      "doppelte": "double",
+      "preis": "price"
+    }
   },
   {
     "id": "de-num-b1-20",
@@ -923,7 +1178,13 @@
     "correctAnswer": "unter vier Augen",
     "hints": [
       "Literally 'under four eyes'."
-    ]
+    ],
+    "translation": "in private",
+    "wordGlossary": {
+      "unter": "in private",
+      "vier": "in private",
+      "augen": "in private"
+    }
   },
   {
     "id": "de-num-b2-2",
@@ -958,7 +1219,20 @@
       "an",
       "aus",
       "ab"
-    ]
+    ],
+    "wordGlossary": {
+      "die": "the",
+      "rechnung": "calculation",
+      "geht": "adds up",
+      "einfach": "simply",
+      "nicht": "not",
+      "auf": "adds up",
+      "kosten": "costs",
+      "sind": "are",
+      "viel": "much",
+      "zu": "too",
+      "hoch": "high"
+    }
   },
   {
     "id": "de-num-b2-4",
@@ -972,7 +1246,12 @@
     ],
     "acceptedAnswers": [
       "fifty-fifty machen"
-    ]
+    ],
+    "translation": "to go fifty-fifty",
+    "wordGlossary": {
+      "halbe-halbe": "fifty-fifty",
+      "machen": "to go"
+    }
   },
   {
     "id": "de-num-b2-5",
@@ -1007,7 +1286,20 @@
       "Nummer zwei",
       "Nummer erste",
       "Eins Nummer"
-    ]
+    ],
+    "wordGlossary": {
+      "sie": "she",
+      "ist": "is",
+      "die": "the",
+      "verdächtige": "suspect",
+      "nummer": "number",
+      "eins": "one",
+      "kommissarin": "detective",
+      "konzentriert": "focuses",
+      "sich": "focuses",
+      "ganz": "entirely",
+      "auf": "on"
+    }
   },
   {
     "id": "de-num-b2-7",
@@ -1021,7 +1313,12 @@
     ],
     "acceptedAnswers": [
       "Quotient"
-    ]
+    ],
+    "translation": "the quotient",
+    "wordGlossary": {
+      "der": "the",
+      "quotient": "quotient"
+    }
   },
   {
     "id": "de-num-b2-8",
@@ -1048,7 +1345,18 @@
     "correctAnswer": "Zwei Drittel der Befragten stimmten dem Vorschlag zu.",
     "hints": [
       "When 'two thirds of' precedes a plural noun, the verb is also plural."
-    ]
+    ],
+    "translation": "Two thirds of those surveyed agreed to the proposal.",
+    "wordGlossary": {
+      "zwei": "two",
+      "drittel": "thirds",
+      "der": "of the",
+      "befragten": "surveyed respondents",
+      "stimmten": "agreed to",
+      "dem": "the",
+      "vorschlag": "proposal",
+      "zu": "agreed to"
+    }
   },
   {
     "id": "de-num-b2-10",
@@ -1066,7 +1374,21 @@
       "Zehn",
       "Keine",
       "Alle zehn"
-    ]
+    ],
+    "wordGlossary": {
+      "keine": "no",
+      "zehn": "ten",
+      "pferde": "horses",
+      "bringen": "bring",
+      "mich": "me",
+      "nach": "after",
+      "dieser": "this",
+      "erfahrung": "experience",
+      "wieder": "again",
+      "in": "into",
+      "ein": "an",
+      "flugzeug": "airplane"
+    }
   },
   {
     "id": "de-num-b2-11",
@@ -1097,7 +1419,13 @@
     ],
     "acceptedAnswers": [
       "sich auf jemanden verlassen"
-    ]
+    ],
+    "translation": "to count on someone",
+    "wordGlossary": {
+      "auf": "on",
+      "jemanden": "someone",
+      "zählen": "to count"
+    }
   },
   {
     "id": "de-num-b2-13",
@@ -1115,7 +1443,20 @@
       "Hochtouren",
       "Sparkasse",
       "Autopilot"
-    ]
+    ],
+    "wordGlossary": {
+      "nach": "after",
+      "jahren": "years",
+      "der": "of the",
+      "kürzungen": "cuts",
+      "läuft": "runs",
+      "die": "the",
+      "hilfsorganisation": "aid organization",
+      "nur": "only",
+      "noch": "still",
+      "auf": "on a shoestring",
+      "sparflamme": "on a shoestring"
+    }
   },
   {
     "id": "de-num-b2-14",
@@ -1142,6 +1483,17 @@
     "correctAnswer": "Ich habe unzählige Städte in ganz Europa besucht.",
     "hints": [
       "'Countless' means too many to count — more emphatic than 'many'."
-    ]
+    ],
+    "translation": "I have visited countless cities all over Europe.",
+    "wordGlossary": {
+      "ich": "I",
+      "habe": "have",
+      "unzählige": "countless",
+      "städte": "cities",
+      "in": "in",
+      "ganz": "all of",
+      "europa": "Europe",
+      "besucht": "visited"
+    }
   }
 ]
