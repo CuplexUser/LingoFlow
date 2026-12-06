@@ -85,3 +85,10 @@ test("the word cache takes the meaning most exercises give a word", () => {
   assert.equal(meaning("italian", "per"), "for");
   assert.equal(meanings.length, 4);
 });
+
+test("new fields use the file's own line endings", () => {
+  const raw = '[\r\n  {\r\n    "id": "es-1",\r\n    "correctAnswer": "Hola."\r\n  }\r\n]\r\n';
+  const out = insertFields(raw, [{ index: 0, translation: "Hello.", glossary: { hola: "hello" } }]);
+  assert.equal(out.replace(/\r\n/g, "").includes("\n"), false);
+  assert.deepEqual(JSON.parse(out)[0].wordGlossary, { hola: "hello" });
+});

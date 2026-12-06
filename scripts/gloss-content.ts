@@ -184,8 +184,14 @@ function itemSpans(raw: string): Array<[number, number]> {
   return spans;
 }
 
-// Adds the new fields at the end of each edited item, indented like its other fields.
+// Adds the new fields at the end of each edited item, indented like its other fields and
+// with the file's own line endings (CRLF in a Windows checkout).
 function insertFields(raw: string, edits: Edit[]): string {
+  const eol = raw.includes("\r\n") ? "\r\n" : "\n";
+  return insertFieldsLf(raw.replace(/\r\n/g, "\n"), edits).replace(/\n/g, eol);
+}
+
+function insertFieldsLf(raw: string, edits: Edit[]): string {
   const spans = itemSpans(raw);
   let out = raw;
   for (const edit of [...edits].sort((a, b) => b.index - a.index)) {
