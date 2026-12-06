@@ -40,3 +40,13 @@ jobs:
 
       - name: Test client
         run: npm run test:client
+
+  # The API on Cloud Run, which the apps and the web /api rewrite call. Only a push to main
+  # deploys, and only once every check above has passed.
+  deploy:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/deploy-cloud-run.yml

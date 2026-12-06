@@ -1,21 +1,22 @@
 name: Deploy API to Cloud Run
 
-# Manual for now; switch to `push: branches: [main]` once the Vercel /api rewrite points here.
+# CI calls this after its checks pass on a push to main; run it by hand to redeploy.
 on:
+  workflow_call:
   workflow_dispatch:
 
 permissions:
   contents: read
   id-token: write # Workload Identity Federation, no stored service-account keys
 
-concurrency:
-  group: deploy-cloud-run
-  cancel-in-progress: false
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: production
+    # One deploy at a time; a newer push waits for the running one instead of cancelling it.
+    concurrency:
+      group: deploy-cloud-run
+      cancel-in-progress: false
 
     steps:
       - uses: actions/checkout@v4

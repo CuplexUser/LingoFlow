@@ -277,7 +277,8 @@ binding isn't built.
    `REVENUECAT_SECRET_API_KEY` and `REVENUECAT_WEBHOOK_AUTH`.
 3. **Deploy:** by hand with `gcloud run deploy lingoflow-api --source . --region
    europe-west3`, or with the **Deploy API to Cloud Run** workflow
-   (`.github/workflows/deploy-cloud-run.yml`). The workflow signs in with Workload Identity
+   (`.github/workflows/deploy-cloud-run.yml`), which CI runs on every push to `main` once
+   its checks pass. The workflow signs in with Workload Identity
    Federation and needs the repository variables `GCP_PROJECT_ID`, `GCP_REGION`,
    `GCP_WIF_PROVIDER`, `GCP_DEPLOY_SERVICE_ACCOUNT`, `PUBLIC_APP_URL`, `EMAIL_FROM`,
    `GOOGLE_OAUTH_REDIRECT_URI`, `TTS_CACHE_BUCKET` and `LIBRETRANSLATE_URL`.

@@ -1,7 +1,7 @@
 # Deploying LingoFlow
 
-Pushing to `main` deploys nothing. CI runs the tests, and each part of the app is then
-deployed by hand. This page explains what runs where, how each part is deployed, and
+Pushing to `main` runs CI, which deploys the API once its checks pass. The other parts
+are deployed by hand. This page explains what runs where, how each part is deployed, and
 what to check before and after a release.
 
 ## What runs where
@@ -9,7 +9,7 @@ what to check before and after a release.
 | Part | Where | Deployed by | When it needs a deploy |
 |---|---|---|---|
 | Web client (`client/`) | Vercel, [lingoflow.cuplex.se](https://lingoflow.cuplex.se) | Vercel CLI, from your machine | `client/` changed |
-| API (`server/`, including `server/content/`) | Cloud Run service `lingoflow-api`, `europe-west3` | **Deploy API to Cloud Run** workflow | `server/` changed, content changed, or an API variable or secret changed |
+| API (`server/`, including `server/content/`) | Cloud Run service `lingoflow-api`, `europe-west3` | CI, on every push to `main` (**Deploy API to Cloud Run** workflow) | `server/` changed, content changed, or an API variable or secret changed |
 | LibreTranslate (word lookups) | Cloud Run service `libretranslate`, private | **Deploy LibreTranslate to Cloud Run** workflow | `deploy/libretranslate/Dockerfile` changed |
 | Database | Neon Postgres | Nothing; the API migrates it at startup | Never deployed directly |
 | Android app | Separate private repo | Google Play | Not covered here, but it shares the API |
@@ -26,8 +26,9 @@ How the parts connect:
 ### CI (`.github/workflows/ci.yml`)
 
 CI runs on every push and pull request to `main`. It lints, type-checks the client and
-the server, and runs the server and client tests. No deploy waits for it, so check that
-it is green before you deploy.
+the server, and runs the server and client tests. On a push to `main`, its `deploy` job
+then deploys the API, but only if all of that passed. The web client and LibreTranslate
+don't wait for it, so check that it is green before you deploy them.
 
 ### Web client: Vercel
 
@@ -55,14 +56,16 @@ Then deploy, so the new value is built in.
 
 ### API: Cloud Run (`.github/workflows/deploy-cloud-run.yml`)
 
-Run it from the Actions tab, or:
+CI calls this workflow on every push to `main`, after its checks pass. Deploys run one at
+a time, so a push during a deploy waits for it. To redeploy without a push, for example
+after changing a variable or secret, run it from the Actions tab, or:
 
 ```sh
 gh workflow run deploy-cloud-run.yml --ref main
 gh run watch
 ```
 
-The workflow checks out the branch it runs on, so **push first**. It builds the repo's
+The workflow checks out the commit it runs on. It builds the repo's
 `Dockerfile` with Cloud Build, deploys a new revision, and finishes with a smoke test
 against `/api/health`.
 
@@ -129,8 +132,7 @@ loaded. Its URL stays the same across deploys, so the API needs no redeploy afte
 
 ### Deploying
 
-- [ ] API changed: `gh workflow run deploy-cloud-run.yml --ref main`, and it finished
-      green.
+- [ ] API changed: pushed to `main`, and CI's `deploy` job finished green.
 - [ ] Web client changed: `vercel --prod` from the clean `main` checkout, after the API.
 - [ ] LibreTranslate image changed: `gh workflow run deploy-libretranslate.yml --ref main`.
 - [ ] New release tag: `APP_VERSION` set for production and preview, then a Vercel
