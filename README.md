@@ -384,7 +384,9 @@ The admin page's Word Cache tab has three actions:
   included, and re-seeds the content. Use it only when the stored translations are wrong.
 
 `npm run gloss:content` writes the glossaries, and a `translation` of the whole sentence
-where there is none, with Gemini (`GEMINI_API_KEY`; `GLOSS_MODEL` picks the model). Each
+where there is none, with Gemini. It reads `GEMINI_API_KEY` from the environment or
+`server/.env`. `GLOSS_MODEL` picks the model (`gemini-flash-lite-latest` by default), and
+`--models` lists the ones the key can use. Each
 word gets its meaning in that sentence, so "tiempo" is "time" in "ahorro tiempo" and
 "weather" in "hace buen tiempo". The questions carry both to the apps, which show the
 translation once the exercise is answered. Items that already have a glossary are skipped,

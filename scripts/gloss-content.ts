@@ -8,7 +8,7 @@
 // stops can be started again. The fields are inserted into each item's own text, so the
 // rest of every file stays exactly as it was and the diff shows only what was added.
 //
-// Usage (GEMINI_API_KEY in the environment; GLOSS_MODEL picks another model):
+// Usage (GEMINI_API_KEY in the environment or server/.env; GLOSS_MODEL picks another model):
 //   npm run gloss:content -- --lang=spanish --category=food_cooking --dry-run --limit=10
 //   npm run gloss:content -- --lang=spanish
 //   npm run gloss:content                       every course but English
@@ -16,16 +16,21 @@
 //   --dry-run     print what would be added, write nothing
 //   --limit=N     at most N items in this run
 //   --batch=N     items per request (default 15)
+//   --models      list the Gemini models the key can use for text, and stop
 //
 // Then check the result with `npm run lint:content -- --rule=glossary-word-missing`.
 
 const fs = require("node:fs");
 const path = require("node:path");
 const { CONTENT_DIR } = require("../server/src/paths.ts");
+
+// The key can live in server/.env, as it does for the server.
+require("dotenv").config({ path: path.join(__dirname, "..", "server", ".env"), quiet: true });
 const { glossKey, glossSentence, glossWords } = require("../server/src/data/glossText.ts");
 
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/models";
-const DEFAULT_MODEL = "gemini-3.8-flash";
+// An alias Google moves to its newest Flash-Lite model.
+const DEFAULT_MODEL = "gemini-flash-lite-latest";
 const MAX_GLOSS_LENGTH = 60;
 const PAUSE_MS = 1000;
 const MAX_RETRIES = 5;
@@ -65,9 +70,17 @@ function instructions(language: string): string {
     "For each item return:",
     '- "translation": a natural English translation of the whole sentence.',
     '- "words": for every listed word, what it means in English as used in this sentence, in one to four words.',
-    'Gloss each word as it works here: a verb form with its person and tense ("comimos": "we ate"), each word of a fixed',
-    'expression with the expression\'s meaning ("por" and "favor" in "por favor": "please"), and an article or',
-    'particle by its job ("the", "to"). Keep names as they are.',
+    "",
+    "A learner taps one word and reads its gloss, so each gloss must make sense in this sentence:",
+    "1. Words that only mean something together get the meaning of the whole expression, each of them, never a",
+    '   word-by-word rendering: "у" and "меня" in "у меня болит" are both "I have / my", not "at" and "me";',
+    '   "потому" and "что" are both "because"; "перед", "тем" and "как" in "перед тем, как" are all "before";',
+    '   "por" and "favor" are both "please"; "il" and "y" in "il y a" are both "there is"; "es" and "gibt" in',
+    '   "es gibt" are both "there is".',
+    '2. A verb form gets its person and tense as used here ("comimos": "we ate", "вызовите": "call (please)").',
+    '3. A pronoun or noun gets its role here ("её" as an object is "her"; "мне нравится": "мне" is "I (like)").',
+    '4. An article, particle or preposition gets its job here ("the", "to", "since").',
+    "Keep names as they are.",
     "Use exactly the ids and words given."
   ].join("\n");
 }
@@ -211,7 +224,7 @@ function sameExceptAdded(before: Item[], after: Item[], edits: Edit[]): boolean 
 }
 
 async function glossFile(language: string, file: string, options: ReturnType<typeof parseArgs>, budget: { left: number }) {
-  const filePath = path.join(CONTENT_DIR, "languages", language, file);
+  const filePath = path.join(CONTENT_DIR, language, file);
   const raw = fs.readFileSync(filePath, "utf8");
   const items: Item[] = JSON.parse(raw);
   if (!Array.isArray(items)) return 0;
@@ -259,9 +272,31 @@ async function glossFile(language: string, file: string, options: ReturnType<typ
   return edits.length;
 }
 
+// The models this key can call generateContent on, for picking GLOSS_MODEL.
+async function listModels() {
+  const apiKey = String(process.env.GEMINI_API_KEY || "").trim();
+  if (!apiKey) throw new Error("GEMINI_API_KEY is not set");
+  const names: string[] = [];
+  let pageToken = "";
+  do {
+    const url = `${API_URL}?pageSize=1000${pageToken ? `&pageToken=${pageToken}` : ""}`;
+    const response = await fetch(url, { headers: { "x-goog-api-key": apiKey } });
+    if (!response.ok) throw new Error(`Gemini error ${response.status}: ${(await response.text()).slice(0, 300)}`);
+    const payload = (await response.json()) as any;
+    for (const model of payload.models || []) {
+      if ((model.supportedGenerationMethods || []).includes("generateContent")) {
+        names.push(`${String(model.name).replace(/^models\//, "")}  ${model.displayName || ""}`);
+      }
+    }
+    pageToken = payload.nextPageToken || "";
+  } while (pageToken);
+  console.log(names.sort().join("\n"));
+}
+
 async function main() {
+  if (process.argv.includes("--models")) return listModels();
   const options = parseArgs(process.argv.slice(2));
-  const languagesDir = path.join(CONTENT_DIR, "languages");
+  const languagesDir = CONTENT_DIR;
   const languages = fs
     .readdirSync(languagesDir)
     .filter((name: string) => name !== "english" && (!options.lang || name === options.lang));
@@ -280,7 +315,7 @@ async function main() {
   console.log(options.dryRun ? `${total} items would be glossed.` : `${total} items glossed.`);
 }
 
-module.exports = { insertFields, itemSpans, cleanGloss };
+module.exports = { insertFields, itemSpans, cleanGloss, requestGlosses };
 
 if (require.main === module) {
   main().catch((error) => {

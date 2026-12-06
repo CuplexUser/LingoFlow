@@ -8,6 +8,7 @@ const { glossKey, glossSentence, glossWords } = require("../data/glossText.ts");
 
 test("the glossed sentence is a cloze with its gap filled, or the answer", () => {
   assert.equal(glossSentence({ prompt: "Ahorro ___ en el tren.", correctAnswer: "tiempo" }), "Ahorro tiempo en el tren.");
+  assert.equal(glossSentence({ prompt: "Cloze: Врач сказал мне ___ больше воды.", correctAnswer: "пить" }), "Врач сказал мне пить больше воды.");
   assert.equal(glossSentence({ prompt: "Say: Good morning.", correctAnswer: "¡Buenos días!" }), "¡Buenos días!");
   assert.equal(glossSentence({ exerciseType: "multiple_choice", correctAnswer: "time" }), "");
   assert.deepEqual(glossWords("¡Buenos días! Buenos amigos."), ["buenos", "días", "amigos"]);
