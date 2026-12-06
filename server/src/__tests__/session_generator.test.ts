@@ -638,3 +638,38 @@ test("authored options always include the answer and drop words that also fit", 
     assert.equal(question.clozeOptions.length, 4);
   }
 });
+
+// ─── Translations and word meanings ─────────────────────────────────────────
+
+test("questions carry the sentence's translation and word meanings, but a reverse question doesn't give its answer away", () => {
+  const { createQuestion } = require("../data/session/questions.ts");
+  const item = {
+    id: "es-t-1",
+    level: "a1",
+    difficulty: "a1",
+    prompt: "Say: I save time.",
+    correctAnswer: "Ahorro tiempo.",
+    translation: "I save time.",
+    wordGlossary: { ahorro: "I save", tiempo: "time" }
+  };
+  const pool = [
+    { id: "p1", level: "a1", prompt: "Say: Good morning.", correctAnswer: "Buenos días." },
+    { id: "p2", level: "a1", prompt: "Say: The weather is nice.", correctAnswer: "Hace buen tiempo." },
+    { id: "p3", level: "a1", prompt: "Say: I have a cat.", correctAnswer: "Tengo un gato." }
+  ];
+  const context = {
+    pool,
+    category: "essentials",
+    language: "spanish",
+    englishRoleplayAnswerByPrompt: new Map(),
+    randomFn: () => 0.5
+  };
+
+  const forward = createQuestion(item, "build_sentence", context, false);
+  assert.equal(forward.translation, "I save time.");
+  assert.deepEqual(forward.wordGlossary, { ahorro: "I save", tiempo: "time" });
+
+  const reverse = createQuestion(item, "build_sentence", context, true);
+  assert.equal(reverse.direction, "reverse");
+  assert.equal(reverse.translation, undefined);
+});

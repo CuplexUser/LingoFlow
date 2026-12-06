@@ -151,6 +151,7 @@ npm run test:server:pg     # Server tests against Postgres
 npm run verify             # Lint and client tests
 npm run lint               # ESLint (lint:fix to fix)
 npm run lint:content       # Check the course content files
+npm run gloss:content      # Write sentence translations and word meanings with Gemini
 npm run review:content     # Content review tool
 npm run format             # Prettier (format:check to check only)
 npm run translate:language # Generate content for a language with LibreTranslate
@@ -363,7 +364,8 @@ checked in order:
 
 At startup the content entries of the cache are rebuilt from the content itself (story
 glossaries, `wordGlossary` fields, `"Vocabulary: X"` flashcards and single-word hints), so
-known words never need a lookup. Looked-up translations are cleaned before they're cached:
+known words never need a lookup. A `wordGlossary` gives a word's meaning in its own
+sentence, so the cache takes the meaning most exercises give the word. Looked-up translations are cleaned before they're cached:
 trailing punctuation is removed and the text is lowercased.
 
 Some words are never sent. In a course with its own script (Russian), words outside it
@@ -380,6 +382,19 @@ The admin page's Word Cache tab has three actions:
   and keeps the LibreTranslate ones.
 - **Clear the whole cache** deletes everything, LibreTranslate translations and misses
   included, and re-seeds the content. Use it only when the stored translations are wrong.
+
+`npm run gloss:content` writes the glossaries, and a `translation` of the whole sentence
+where there is none, with Gemini (`GEMINI_API_KEY`; `GLOSS_MODEL` picks the model). Each
+word gets its meaning in that sentence, so "tiempo" is "time" in "ahorro tiempo" and
+"weather" in "hace buen tiempo". The questions carry both to the apps, which show the
+translation once the exercise is answered. Items that already have a glossary are skipped,
+so a run that stops can be started again. Try a few first:
+
+```bash
+npm run gloss:content -- --lang=spanish --category=food_cooking --dry-run --limit=10
+npm run gloss:content -- --lang=spanish      # one course, then check the diff
+npm run lint:content -- --rule=glossary-word-missing
+```
 
 A glossary on an exercise looks like this:
 

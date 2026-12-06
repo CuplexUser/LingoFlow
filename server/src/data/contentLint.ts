@@ -10,6 +10,7 @@ const path: typeof import("path") = require("path");
 const { CATEGORIES } = require("./constants.ts");
 const { CONTENT_DIR } = require("../paths.ts");
 const { loadSkillCatalog, sourceKey } = require("./skills.ts");
+const { glossKey, glossSentence, glossWords } = require("./glossText.ts");
 
 type Severity = "error" | "warning";
 
@@ -59,6 +60,11 @@ const RULES: Record<string, { severity: Severity; description: string }> = {
     severity: "error",
     description:
       "Authored `clozeOptions` do not contain `correctAnswer`, so nothing on screen is correct."
+  },
+  "glossary-word-missing": {
+    severity: "warning",
+    description:
+      "A `wordGlossary` key isn't a word of the item's sentence, so tapping a word never shows it."
   },
   "cloze-missing-translation": {
     severity: "error",
@@ -674,6 +680,16 @@ function lintItem(
     }
   }
   if (hints.some((hint) => !hint.trim())) report("placeholder-text", "a hint is empty");
+
+  // Word meanings belong to the words of the sentence they're shown on.
+  const glossary = item.wordGlossary;
+  if (glossary && typeof glossary === "object" && !Array.isArray(glossary)) {
+    const words = new Set(glossWords(glossSentence(item)));
+    for (const [word, gloss] of Object.entries(glossary as Record<string, unknown>)) {
+      if (!String(gloss ?? "").trim()) report("placeholder-text", `wordGlossary["${word}"] is empty`);
+      if (!words.has(glossKey(word))) report("glossary-word-missing", `"${word}" isn't in "${glossSentence(item)}"`);
+    }
+  }
 
   // Skill tags name a skill of this course's catalog, from the item's own unit and level.
   const skills = skillsFor(language);

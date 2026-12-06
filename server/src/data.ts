@@ -244,6 +244,38 @@ function injectCommunityItem(item: {
 const VOCAB_FLASHCARD_RE = /^vocabulary:\s*(.+)$/i;
 const HINT_WORD_RE = /'([^']+)'\s*=\s*([^;.']+)/g;
 
+// One meaning per word from the exercises' glossaries. A glossary gives a word's meaning in
+// its sentence ("por" in "por favor" is "please"), so the word cache, which serves every
+// other sentence too, takes the meaning most exercises give it; a tie goes to the first.
+function glossaryMeanings(course: Record<string, Record<string, any[]>>) {
+  const counts = new Map<string, { language: string; word: string; byGloss: Map<string, number> }>();
+  for (const [language, categories] of Object.entries(course)) {
+    for (const items of Object.values(categories)) {
+      for (const item of items) {
+        const glossary = item?.wordGlossary;
+        if (!glossary || typeof glossary !== "object" || Array.isArray(glossary)) continue;
+        for (const [rawWord, rawGloss] of Object.entries(glossary as Record<string, unknown>)) {
+          const word = rawWord.toLowerCase().trim();
+          const gloss = String(rawGloss ?? "").trim();
+          if (!word || !gloss) continue;
+          const key = `${language}::${word}`;
+          const entry = counts.get(key) || { language, word, byGloss: new Map<string, number>() };
+          entry.byGloss.set(gloss, (entry.byGloss.get(gloss) || 0) + 1);
+          counts.set(key, entry);
+        }
+      }
+    }
+  }
+  return [...counts.values()].map(({ language, word, byGloss }) => {
+    let translation = "";
+    let most = 0;
+    for (const [gloss, n] of byGloss) {
+      if (n > most) [translation, most] = [gloss, n];
+    }
+    return { language, word, translation, source: "content" };
+  });
+}
+
 async function seedContentWordTranslations(database: any): Promise<number> {
   // Collected and written in batches at the end rather than one upsert per word:
   // against a hosted Postgres, per-word round-trips made startup take about a minute.
@@ -262,17 +294,14 @@ async function seedContentWordTranslations(database: any): Promise<number> {
       }
     }
   }
+  // Exercise glossaries go in after the stories and before flashcards and hints, which name
+  // a word's meaning on purpose and win.
+  const glossEntries = glossaryMeanings(COURSE);
+  entries.push(...glossEntries);
+  count += glossEntries.length;
   for (const [lang, categories] of Object.entries(COURSE as Record<string, Record<string, any[]>>)) {
     for (const items of Object.values(categories as Record<string, any[]>)) {
       for (const item of items) {
-        if (item.wordGlossary && typeof item.wordGlossary === "object" && !Array.isArray(item.wordGlossary)) {
-          for (const [word, translation] of Object.entries(item.wordGlossary as Record<string, string>)) {
-            if (word.trim() && String(translation).trim()) {
-              entries.push({ language: lang, word: word.toLowerCase().trim(), translation: String(translation).trim(), source: "content" });
-              count++;
-            }
-          }
-        }
         if (item.exerciseType === "flashcard" && item.correctAnswer) {
           const m = VOCAB_FLASHCARD_RE.exec(String(item.prompt || ""));
           if (m) {
@@ -388,5 +417,6 @@ module.exports = {
   rebuildContentWordTranslations,
   rebuildAllWordTranslations,
   collectCourseWords,
+  glossaryMeanings,
   isCourseScriptWord
 };

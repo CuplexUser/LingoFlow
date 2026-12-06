@@ -405,8 +405,17 @@ function buildQuestion(item, questionType: string, context: QuestionContext, rev
 // back-of-card note next to the options. Flashcards and spoken items keep their hints.
 const HINTS_HIDE_ANSWER = new Set(["mc_sentence", "dialogue_turn", "roleplay", "cloze_sentence", "build_sentence"]);
 
+// The English translation of the item's sentence, on every question that shows that
+// sentence in the course language, so the app can show what it means once it's answered. A
+// reverse question asks for that English, so it never carries it.
+function withTranslation(question, item) {
+  const translation = String(item?.translation || "").trim();
+  if (!translation || question.translation || question.direction === "reverse") return question;
+  return { ...question, translation };
+}
+
 function createQuestion(item, questionType: string, context: QuestionContext, reversed = false) {
-  const question = buildQuestion(item, questionType, context, reversed);
+  const question = withTranslation(buildQuestion(item, questionType, context, reversed), item);
   if (!HINTS_HIDE_ANSWER.has(question.type) || !Array.isArray(question.hints)) return question;
   const answers = [question.answer, question.clozeAnswer, resolveAnswer(item)].filter(Boolean).join(" / ");
   const hints = hintsNotNaming(question.hints, answers);

@@ -22,6 +22,7 @@
     "lint": "npm run version && eslint .",
     "lint:fix": "eslint . --fix",
     "lint:content": "node --experimental-strip-types scripts/lint-content.ts",
+    "gloss:content": "node --experimental-strip-types scripts/gloss-content.ts",
     "format": "prettier . --write",
     "format:check": "prettier . --check",
     "verify": "npm run lint && npm run test:client",
