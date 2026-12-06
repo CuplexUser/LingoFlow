@@ -80,7 +80,7 @@ function instructions(language: string): string {
     '2. A verb form gets its person and tense as used here ("comimos": "we ate", "вызовите": "call (please)").',
     '3. A pronoun or noun gets its role here ("её" as an object is "her"; "мне нравится": "мне" is "I (like)").',
     '4. An article, particle or preposition gets its job here ("the", "to", "since").',
-    "Keep names as they are.",
+    "Write US English (theater, color). Keep names as they are.",
     "Use exactly the ids and words given."
   ].join("\n");
 }

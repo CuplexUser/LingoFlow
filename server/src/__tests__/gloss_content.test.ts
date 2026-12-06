@@ -7,8 +7,14 @@ const { insertFields, cleanGloss } = require("../../../scripts/gloss-content.ts"
 const { glossKey, glossSentence, glossWords } = require("../data/glossText.ts");
 
 test("the glossed sentence is a cloze with its gap filled, or the answer", () => {
-  assert.equal(glossSentence({ prompt: "Ahorro ___ en el tren.", correctAnswer: "tiempo" }), "Ahorro tiempo en el tren.");
-  assert.equal(glossSentence({ prompt: "Cloze: Врач сказал мне ___ больше воды.", correctAnswer: "пить" }), "Врач сказал мне пить больше воды.");
+  const cloze = { exerciseType: "cloze_sentence" };
+  assert.equal(glossSentence({ ...cloze, prompt: "Ahorro ___ en el tren.", correctAnswer: "tiempo" }), "Ahorro tiempo en el tren.");
+  assert.equal(glossSentence({ ...cloze, prompt: "Cloze: Врач сказал мне ___ больше воды.", correctAnswer: "пить" }), "Врач сказал мне пить больше воды.");
+  assert.equal(
+    glossSentence({ ...cloze, prompt: "Fill in the blank: Мне нужно ___ к экзамену. (I need to prepare for the exam.)", correctAnswer: "подготовиться" }),
+    "Мне нужно подготовиться к экзамену."
+  );
+  assert.equal(glossSentence({ exerciseType: "mc_sentence", prompt: "Choose the correct form: I see ___ (the cat).", correctAnswer: "Я вижу кошку." }), "Я вижу кошку.");
   assert.equal(glossSentence({ prompt: "Say: Good morning.", correctAnswer: "¡Buenos días!" }), "¡Buenos días!");
   assert.equal(glossSentence({ exerciseType: "multiple_choice", correctAnswer: "time" }), "");
   assert.deepEqual(glossWords("¡Buenos días! Buenos amigos."), ["buenos", "días", "amigos"]);

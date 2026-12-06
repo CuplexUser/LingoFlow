@@ -10,7 +10,15 @@
     ],
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "I need to go to the bank.",
+    "wordGlossary": {
+      "мне": "I need",
+      "нужно": "need",
+      "пойти": "to go",
+      "в": "to",
+      "банк": "bank"
+    }
   },
   {
     "id": "ru-mf-a1-2",
@@ -43,7 +51,13 @@
     ],
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "Can I pay by card?",
+    "wordGlossary": {
+      "можно": "is it possible",
+      "оплатить": "to pay",
+      "картой": "by card"
+    }
   },
   {
     "id": "ru-mf-a2-1",
@@ -56,7 +70,17 @@
     ],
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "I am saving money to buy a new laptop.",
+    "wordGlossary": {
+      "я": "I",
+      "откладываю": "am saving",
+      "деньги": "money",
+      "чтобы": "to",
+      "купить": "buy",
+      "новый": "new",
+      "ноутбук": "laptop"
+    }
   },
   {
     "id": "ru-mf-a2-2",
@@ -89,7 +113,19 @@
     ],
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "I spend too much money on coffee every week.",
+    "wordGlossary": {
+      "я": "I",
+      "трачу": "spend",
+      "слишком": "too",
+      "много": "much",
+      "денег": "money",
+      "на": "on",
+      "кофе": "coffee",
+      "каждую": "every",
+      "неделю": "week"
+    }
   },
   {
     "id": "ru-mf-b1-1",
@@ -105,7 +141,17 @@
     ],
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "I made a monthly budget to track expenses.",
+    "wordGlossary": {
+      "я": "I",
+      "составил": "made",
+      "ежемесячный": "monthly",
+      "бюджет": "budget",
+      "чтобы": "to",
+      "отслеживать": "track",
+      "расходы": "expenses"
+    }
   },
   {
     "id": "ru-mf-b1-2",
@@ -141,7 +187,23 @@
     ],
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "If I had saved more last year, I could have afforded this vacation.",
+    "wordGlossary": {
+      "если": "if",
+      "бы": "would",
+      "я": "I",
+      "больше": "more",
+      "откладывал": "saved",
+      "в": "in",
+      "прошлом": "past",
+      "году": "year",
+      "мог": "could",
+      "позволить": "afford",
+      "себе": "self",
+      "этот": "this",
+      "отпуск": "vacation"
+    }
   },
   {
     "id": "ru-mf-b2-1",
@@ -154,7 +216,21 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "translation": "Inflation undermines purchasing power if wages do not keep up with it.",
+    "wordGlossary": {
+      "инфляция": "inflation",
+      "подрывает": "undermines",
+      "покупательную": "purchasing",
+      "способность": "power",
+      "если": "if",
+      "заработные": "wage",
+      "платы": "salaries",
+      "не": "not",
+      "успевают": "keep up",
+      "за": "with",
+      "ней": "it"
+    }
   },
   {
     "id": "ru-mf-b2-2",
@@ -167,7 +243,20 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "translation": "The central bank is expected to raise interest rates next quarter.",
+    "wordGlossary": {
+      "ожидается": "it is expected",
+      "что": "that",
+      "центральный": "central",
+      "банк": "bank",
+      "повысит": "will raise",
+      "процентные": "interest",
+      "ставки": "rates",
+      "в": "in",
+      "следующем": "next",
+      "квартале": "quarter"
+    }
   },
   {
     "id": "ru-mf-b2-3",
@@ -180,7 +269,16 @@
     ],
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "Portfolio diversification reduces exposure to market volatility.",
+    "wordGlossary": {
+      "диверсификация": "diversification",
+      "портфеля": "portfolio",
+      "снижает": "reduces",
+      "подверженность": "exposure",
+      "рыночной": "market",
+      "волатильности": "volatility"
+    }
   },
   {
     "id": "ru-mo-a1-1",
@@ -194,7 +292,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "coin",
+    "wordGlossary": {
+      "монета": "coin"
+    }
   },
   {
     "id": "ru-mo-a1-2",
@@ -208,7 +310,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "price",
+    "wordGlossary": {
+      "цена": "price"
+    }
   },
   {
     "id": "ru-mo-a1-3",
@@ -222,7 +328,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "cash",
+    "wordGlossary": {
+      "наличные": "cash"
+    }
   },
   {
     "id": "ru-mo-a1-4",
@@ -236,7 +346,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "wallet",
+    "wordGlossary": {
+      "кошелёк": "wallet"
+    }
   },
   {
     "id": "ru-mo-a1-5",
@@ -250,7 +364,13 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "How much does this cost?",
+    "wordGlossary": {
+      "сколько": "how much",
+      "это": "this",
+      "стоит": "costs"
+    }
   },
   {
     "id": "ru-mo-a1-6",
@@ -264,7 +384,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "I do not have enough money.",
+    "wordGlossary": {
+      "у": "I have",
+      "меня": "I have",
+      "недостаточно": "not enough",
+      "денег": "money"
+    }
   },
   {
     "id": "ru-mo-a1-7",
@@ -298,7 +425,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "receipt",
+    "wordGlossary": {
+      "чек": "receipt"
+    }
   },
   {
     "id": "ru-mo-a1-9",
@@ -312,7 +443,14 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "Do you accept credit cards?",
+    "wordGlossary": {
+      "вы": "you",
+      "принимаете": "accept",
+      "кредитные": "credit",
+      "карты": "cards"
+    }
   },
   {
     "id": "ru-mo-a1-10",
@@ -326,7 +464,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "change",
+    "wordGlossary": {
+      "сдача": "change"
+    }
   },
   {
     "id": "ru-mo-a1-11",
@@ -340,7 +482,13 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "The price is too high.",
+    "wordGlossary": {
+      "цена": "price",
+      "слишком": "too",
+      "высокая": "high"
+    }
   },
   {
     "id": "ru-mo-a1-12",
@@ -354,7 +502,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.paying"
-    ]
+    ],
+    "translation": "discount",
+    "wordGlossary": {
+      "скидка": "discount"
+    }
   },
   {
     "id": "ru-mo-a1-13",
@@ -368,7 +520,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "budget",
+    "wordGlossary": {
+      "бюджет": "budget"
+    }
   },
   {
     "id": "ru-mo-a1-14",
@@ -382,7 +538,14 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "I want to exchange money.",
+    "wordGlossary": {
+      "я": "I",
+      "хочу": "want",
+      "обменять": "to exchange",
+      "деньги": "money"
+    }
   },
   {
     "id": "ru-mo-a1-15",
@@ -416,7 +579,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "salary",
+    "wordGlossary": {
+      "зарплата": "salary"
+    }
   },
   {
     "id": "ru-mo-a1-17",
@@ -430,7 +597,15 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.your-money"
-    ]
+    ],
+    "translation": "I want to open a bank account.",
+    "wordGlossary": {
+      "я": "I",
+      "хочу": "want",
+      "открыть": "to open",
+      "банковский": "bank",
+      "счёт": "account"
+    }
   },
   {
     "id": "ru-mo-a2-1",
@@ -444,7 +619,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "I withdrew one hundred euros at the ATM.",
+    "wordGlossary": {
+      "я": "I",
+      "снял": "withdrew",
+      "сто": "hundred",
+      "евро": "euros",
+      "в": "at",
+      "банкомате": "ATM"
+    }
   },
   {
     "id": "ru-mo-a2-2",
@@ -458,7 +642,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "transfer money",
+    "wordGlossary": {
+      "перевести": "to transfer",
+      "деньги": "money"
+    }
   },
   {
     "id": "ru-mo-a2-3",
@@ -479,7 +668,19 @@
     ],
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "плачу": "pay",
+      "за": "for",
+      "квартиру": "apartment",
+      "каждый": "every",
+      "месяц": "month",
+      "это": "this is",
+      "мой": "my",
+      "главный": "main",
+      "расход": "expense"
+    }
   },
   {
     "id": "ru-mo-a2-4",
@@ -493,7 +694,15 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "I pay rent by bank transfer.",
+    "wordGlossary": {
+      "я": "I",
+      "плачу": "pay",
+      "аренду": "rent",
+      "банковским": "bank",
+      "переводом": "transfer"
+    }
   },
   {
     "id": "ru-mo-a2-5",
@@ -508,7 +717,16 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "Is there a discount on this product?",
+    "wordGlossary": {
+      "есть": "is there",
+      "ли": "whether",
+      "скидка": "discount",
+      "на": "on",
+      "этот": "this",
+      "товар": "product"
+    }
   },
   {
     "id": "ru-mo-a2-6",
@@ -522,7 +740,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "I don't have enough money to buy a new phone.",
+    "wordGlossary": {
+      "у": "I have",
+      "меня": "I have",
+      "недостаточно": "not enough",
+      "денег": "money",
+      "чтобы": "to",
+      "купить": "buy",
+      "новый": "new",
+      "телефон": "phone"
+    }
   },
   {
     "id": "ru-mo-a2-7",
@@ -536,7 +765,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "loan",
+    "wordGlossary": {
+      "кредит": "loan"
+    }
   },
   {
     "id": "ru-mo-a2-8",
@@ -557,7 +790,17 @@
     ],
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "wordGlossary": {
+      "чтобы": "to",
+      "купить": "buy",
+      "машину": "car",
+      "он": "he",
+      "взял": "took",
+      "кредит": "loan",
+      "в": "at",
+      "банке": "bank"
+    }
   },
   {
     "id": "ru-mo-a2-9",
@@ -571,7 +814,16 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "This morning I checked the account balance.",
+    "wordGlossary": {
+      "сегодня": "today",
+      "утром": "morning",
+      "я": "I",
+      "проверил": "checked",
+      "баланс": "balance",
+      "счёта": "account"
+    }
   },
   {
     "id": "ru-mo-a2-10",
@@ -586,7 +838,15 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "I try to cut unnecessary expenses.",
+    "wordGlossary": {
+      "я": "I",
+      "стараюсь": "try",
+      "сократить": "reduce",
+      "ненужные": "unnecessary",
+      "расходы": "expenses"
+    }
   },
   {
     "id": "ru-mo-a2-11",
@@ -600,7 +860,15 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "Today the exchange rate is very favorable.",
+    "wordGlossary": {
+      "сегодня": "today",
+      "очень": "very",
+      "выгодный": "favorable",
+      "курс": "rate",
+      "обмена": "exchange"
+    }
   },
   {
     "id": "ru-mo-a2-12",
@@ -614,7 +882,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "bill / invoice",
+    "wordGlossary": {
+      "счёт": "bill",
+      "счёт-фактура": "invoice"
+    }
   },
   {
     "id": "ru-mo-a2-13",
@@ -635,7 +908,15 @@
     ],
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "wordGlossary": {
+      "после": "after",
+      "покупки": "purchase",
+      "кассир": "cashier",
+      "выдал": "gave out",
+      "мне": "me",
+      "чек": "receipt"
+    }
   },
   {
     "id": "ru-mo-a2-14",
@@ -649,7 +930,17 @@
     "exerciseType": "pronunciation",
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "My monthly expenses are higher than my income.",
+    "wordGlossary": {
+      "мои": "my",
+      "ежемесячные": "monthly",
+      "расходы": "expenses",
+      "выше": "higher",
+      "чем": "than",
+      "мой": "my",
+      "доход": "income"
+    }
   },
   {
     "id": "ru-mo-a2-15",
@@ -664,7 +955,19 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.banking"
-    ]
+    ],
+    "translation": "Could you help me fill out the transfer form?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "помочь": "help",
+      "мне": "me",
+      "заполнить": "fill out",
+      "бланк": "form",
+      "перевода": "transfer"
+    }
   },
   {
     "id": "ru-mo-a2-16",
@@ -678,7 +981,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.budgeting"
-    ]
+    ],
+    "translation": "Usually I pay for groceries in cash.",
+    "wordGlossary": {
+      "обычно": "usually",
+      "я": "I",
+      "плачу": "pay",
+      "за": "for",
+      "продукты": "groceries",
+      "наличными": "in cash"
+    }
   },
   {
     "id": "ru-mo-a2-17",
@@ -712,7 +1024,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "translation": "I save ten percent of my salary every month.",
+    "wordGlossary": {
+      "я": "I",
+      "каждый": "every",
+      "месяц": "month",
+      "откладываю": "save",
+      "десять": "ten",
+      "процентов": "percent",
+      "от": "from",
+      "зарплаты": "salary"
+    }
   },
   {
     "id": "ru-mo-b1-2",
@@ -726,7 +1049,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "translation": "What is the annual interest rate on this loan?",
+    "wordGlossary": {
+      "какова": "what is",
+      "годовая": "annual",
+      "процентная": "interest",
+      "ставка": "rate",
+      "по": "on",
+      "этому": "this",
+      "кредиту": "loan"
+    }
   },
   {
     "id": "ru-mo-b1-3",
@@ -747,7 +1080,18 @@
     ],
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "wordGlossary": {
+      "чтобы": "to",
+      "не": "not",
+      "платить": "pay",
+      "лишнее": "extra",
+      "важно": "important",
+      "сравнивать": "compare",
+      "цены": "prices",
+      "перед": "before",
+      "покупкой": "buying"
+    }
   },
   {
     "id": "ru-mo-b1-4",
@@ -761,7 +1105,19 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "translation": "The bank offers favorable mortgage terms for young families.",
+    "wordGlossary": {
+      "банк": "bank",
+      "предлагает": "offers",
+      "выгодные": "favorable",
+      "условия": "terms",
+      "по": "on",
+      "ипотеке": "mortgage",
+      "для": "for",
+      "молодых": "young",
+      "семей": "families"
+    }
   },
   {
     "id": "ru-mo-b1-5",
@@ -776,7 +1132,23 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "Could you lower the price a bit? I am ready to buy several pieces right away.",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "немного": "a bit",
+      "снизить": "lower",
+      "цену": "price",
+      "я": "I",
+      "готов": "ready",
+      "купить": "buy",
+      "сразу": "right away",
+      "несколько": "several",
+      "штук": "pieces"
+    }
   },
   {
     "id": "ru-mo-b1-6",
@@ -790,7 +1162,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "If my salary goes up next year, I will start investing.",
+    "wordGlossary": {
+      "если": "if",
+      "моя": "my",
+      "зарплата": "salary",
+      "вырастет": "will grow",
+      "в": "in",
+      "следующем": "next",
+      "году": "year",
+      "я": "I",
+      "начну": "will start",
+      "инвестировать": "to invest"
+    }
   },
   {
     "id": "ru-mo-b1-7",
@@ -831,7 +1216,20 @@
     ],
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "wordGlossary": {
+      "он": "he",
+      "не": "not",
+      "смог": "managed",
+      "оплатить": "to pay",
+      "ипотеку": "mortgage",
+      "и": "and",
+      "теперь": "now",
+      "у": "he has",
+      "него": "he has",
+      "просроченная": "overdue",
+      "задолженность": "debt"
+    }
   },
   {
     "id": "ru-mo-b1-10",
@@ -846,7 +1244,23 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "Paying by card is more convenient: no need to carry cash, and all expenses are visible in the app.",
+    "wordGlossary": {
+      "платить": "to pay",
+      "картой": "by card",
+      "удобнее": "more convenient",
+      "не": "not",
+      "нужно": "necessary",
+      "носить": "to carry",
+      "наличные": "cash",
+      "и": "and",
+      "все": "all",
+      "траты": "expenses",
+      "видно": "visible",
+      "в": "in",
+      "приложении": "app"
+    }
   },
   {
     "id": "ru-mo-b1-11",
@@ -860,7 +1274,19 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "I compared several savings accounts before choosing this one.",
+    "wordGlossary": {
+      "я": "I",
+      "сравнил": "compared",
+      "несколько": "several",
+      "сберегательных": "savings",
+      "счетов": "accounts",
+      "прежде": "before",
+      "чем": "before",
+      "выбрать": "to choose",
+      "этот": "this"
+    }
   },
   {
     "id": "ru-mo-b1-12",
@@ -874,7 +1300,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "translation": "My goal is to pay off the credit card debt in six months.",
+    "wordGlossary": {
+      "моя": "my",
+      "цель": "goal",
+      "погасить": "to pay off",
+      "долг": "debt",
+      "по": "on",
+      "кредитной": "credit",
+      "карте": "card",
+      "за": "in",
+      "шесть": "six",
+      "месяцев": "months"
+    }
   },
   {
     "id": "ru-mo-b1-13",
@@ -895,7 +1334,20 @@
     ],
     "skills": [
       "money_finance.saving-and-debt"
-    ]
+    ],
+    "wordGlossary": {
+      "чем": "the",
+      "раньше": "earlier",
+      "вы": "you",
+      "начнёте": "start",
+      "откладывать": "saving",
+      "тем": "the",
+      "больше": "greater",
+      "будет": "will be",
+      "ваш": "your",
+      "накопленный": "accumulated",
+      "капитал": "capital"
+    }
   },
   {
     "id": "ru-mo-b1-15",
@@ -910,7 +1362,19 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "What fees are charged when transferring funds in a foreign currency?",
+    "wordGlossary": {
+      "какие": "what",
+      "комиссии": "fees",
+      "взимаются": "are charged",
+      "при": "upon",
+      "переводе": "transfer",
+      "средств": "funds",
+      "в": "in",
+      "иностранной": "foreign",
+      "валюте": "currency"
+    }
   },
   {
     "id": "ru-mo-b1-16",
@@ -924,7 +1388,21 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.managing-money"
-    ]
+    ],
+    "translation": "I would invest in real estate if I had more capital.",
+    "wordGlossary": {
+      "я": "I",
+      "бы": "would",
+      "инвестировал": "invested",
+      "в": "in",
+      "недвижимость": "real estate",
+      "если": "if",
+      "у": "I had",
+      "меня": "I had",
+      "было": "had",
+      "больше": "more",
+      "капитала": "capital"
+    }
   },
   {
     "id": "ru-mo-b1-17",
@@ -958,7 +1436,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "translation": "The government introduced a windfall tax on energy companies.",
+    "wordGlossary": {
+      "правительство": "government",
+      "ввело": "introduced",
+      "налог": "tax",
+      "на": "on",
+      "сверхприбыль": "excess profit",
+      "энергетических": "energy",
+      "компаний": "companies"
+    }
   },
   {
     "id": "ru-mo-b2-2",
@@ -979,7 +1467,20 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "wordGlossary": {
+      "падение": "fall",
+      "курса": "rate",
+      "национальной": "national",
+      "валюты": "currency",
+      "привело": "led",
+      "к": "to",
+      "росту": "increase",
+      "цен": "prices",
+      "на": "for",
+      "импортные": "imported",
+      "товары": "goods"
+    }
   },
   {
     "id": "ru-mo-b2-4",
@@ -994,7 +1495,23 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "All investments in a single asset class greatly increase risk, so it is better to diversify your portfolio.",
+    "wordGlossary": {
+      "все": "all",
+      "вложения": "investments",
+      "в": "in",
+      "один": "one",
+      "класс": "class",
+      "активов": "assets",
+      "сильно": "greatly",
+      "повышают": "increase",
+      "риск": "risk",
+      "поэтому": "so",
+      "лучше": "better",
+      "диверсифицировать": "to diversify",
+      "портфель": "portfolio"
+    }
   },
   {
     "id": "ru-mo-b2-5",
@@ -1014,7 +1531,15 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "translation": "Quantitative easing increases the money supply.",
+    "wordGlossary": {
+      "количественное": "quantitative",
+      "смягчение": "easing",
+      "увеличивает": "increases",
+      "денежную": "money",
+      "массу": "supply"
+    }
   },
   {
     "id": "ru-mo-b2-6",
@@ -1028,7 +1553,22 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "Could you explain the main differences between equity and debt financing?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "объяснить": "explain",
+      "основные": "main",
+      "различия": "differences",
+      "между": "between",
+      "долевым": "equity",
+      "и": "and",
+      "долговым": "debt",
+      "финансированием": "financing"
+    }
   },
   {
     "id": "ru-mo-b2-7",
@@ -1049,7 +1589,17 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "wordGlossary": {
+      "высокий": "high",
+      "уровень": "level",
+      "государственного": "government",
+      "долга": "debt",
+      "может": "can",
+      "подорвать": "undermine",
+      "доверие": "confidence",
+      "инвесторов": "investors"
+    }
   },
   {
     "id": "ru-mo-b2-9",
@@ -1064,7 +1614,24 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "Hedging currency risks will fix the exchange rate and protect you from losses during market fluctuations.",
+    "wordGlossary": {
+      "хеджирование": "hedging",
+      "валютных": "currency",
+      "рисков": "risks",
+      "зафиксирует": "will fix",
+      "обменный": "exchange",
+      "курс": "rate",
+      "и": "and",
+      "защитит": "will protect",
+      "вас": "you",
+      "от": "from",
+      "потерь": "losses",
+      "при": "during",
+      "колебаниях": "fluctuations",
+      "рынка": "market"
+    }
   },
   {
     "id": "ru-mo-b2-10",
@@ -1084,7 +1651,19 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "translation": "Austerity measures were introduced with the aim of reducing the deficit.",
+    "wordGlossary": {
+      "меры": "measures",
+      "бюджетной": "budget",
+      "экономии": "austerity",
+      "были": "were",
+      "введены": "introduced",
+      "с": "with",
+      "целью": "the aim",
+      "сокращения": "of reducing",
+      "дефицита": "the deficit"
+    }
   },
   {
     "id": "ru-mo-b2-11",
@@ -1098,7 +1677,19 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "The IPO was oversubscribed, which indicates high investor interest.",
+    "wordGlossary": {
+      "ipo": "IPO",
+      "было": "was",
+      "переподписано": "oversubscribed",
+      "что": "which",
+      "свидетельствует": "indicates",
+      "о": "of",
+      "высоком": "high",
+      "интересе": "interest",
+      "инвесторов": "investor"
+    }
   },
   {
     "id": "ru-mo-b2-12",
@@ -1119,7 +1710,18 @@
     ],
     "skills": [
       "money_finance.economics"
-    ]
+    ],
+    "wordGlossary": {
+      "центральный": "central",
+      "банк": "bank",
+      "принял": "made",
+      "решение": "a decision",
+      "оставить": "to leave",
+      "ключевую": "key",
+      "ставку": "rate",
+      "без": "without",
+      "изменений": "changes"
+    }
   },
   {
     "id": "ru-mo-b2-14",
@@ -1134,7 +1736,25 @@
     "exerciseType": "roleplay",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "Borrowed funds accelerate growth, but increase the risk of default — everything depends on the stability of your cash flows.",
+    "wordGlossary": {
+      "заёмные": "borrowed",
+      "средства": "funds",
+      "ускоряют": "accelerate",
+      "рост": "growth",
+      "однако": "however",
+      "повышают": "increase",
+      "риск": "risk",
+      "дефолта": "of default",
+      "всё": "everything",
+      "зависит": "depends",
+      "от": "on",
+      "стабильности": "stability",
+      "ваших": "your",
+      "денежных": "cash",
+      "потоков": "flows"
+    }
   },
   {
     "id": "ru-mo-b2-15",
@@ -1154,7 +1774,16 @@
     ],
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "A bear market is characterized by a sustained decline in prices.",
+    "wordGlossary": {
+      "медвежий": "bear",
+      "рынок": "market",
+      "характеризуется": "is characterized",
+      "устойчивым": "sustained",
+      "снижением": "decline",
+      "цен": "in prices"
+    }
   },
   {
     "id": "ru-mo-b2-16",
@@ -1168,7 +1797,22 @@
     "exerciseType": "build_sentence",
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "translation": "Companies with high debt burdens are especially vulnerable during periods of rising interest rates.",
+    "wordGlossary": {
+      "компании": "companies",
+      "с": "with",
+      "высокой": "high",
+      "долговой": "debt",
+      "нагрузкой": "burden",
+      "особенно": "especially",
+      "уязвимы": "vulnerable",
+      "в": "in",
+      "периоды": "periods",
+      "роста": "of growth",
+      "процентных": "interest",
+      "ставок": "rates"
+    }
   },
   {
     "id": "ru-mo-b2-17",
@@ -1189,6 +1833,15 @@
     ],
     "skills": [
       "money_finance.investing"
-    ]
+    ],
+    "wordGlossary": {
+      "грамотное": "competent",
+      "управление": "management",
+      "активами": "asset",
+      "позволяет": "allows",
+      "минимизировать": "to minimize",
+      "налоговые": "tax",
+      "обязательства": "liabilities"
+    }
   }
 ]

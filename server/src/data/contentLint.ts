@@ -830,6 +830,14 @@ function lintItem(
     ["answerEnglish", String(item.answerEnglish || "")],
     ["translation", String(item.translation || "")]
   ];
+  // Word meanings are English shown on a tap.
+  const glossaryValues =
+    item.wordGlossary && typeof item.wordGlossary === "object" && !Array.isArray(item.wordGlossary)
+      ? Object.entries(item.wordGlossary as Record<string, unknown>)
+      : [];
+  for (const [word, gloss] of glossaryValues) {
+    englishFields.push([`wordGlossary["${word}"]`, String(gloss ?? "")]);
+  }
   // Prompts are checked for spelling only: many hold target-language text by design
   // ("Say aloud: …", "Complete: … ___ …").
   englishFields.push(["prompt", prompt]);

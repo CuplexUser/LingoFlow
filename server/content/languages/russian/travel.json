@@ -11,7 +11,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "ticket",
+    "wordGlossary": {
+      "билет": "ticket"
+    }
   },
   {
     "id": "ru-tr-a1-f02",
@@ -25,7 +29,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "train station",
+    "wordGlossary": {
+      "вокзал": "station"
+    }
   },
   {
     "id": "ru-tr-a1-f03",
@@ -39,7 +47,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "airport",
+    "wordGlossary": {
+      "аэропорт": "airport"
+    }
   },
   {
     "id": "ru-tr-a1-f04",
@@ -53,7 +65,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "hotel",
+    "wordGlossary": {
+      "отель": "hotel"
+    }
   },
   {
     "id": "ru-tr-a1-f05",
@@ -67,7 +83,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "passport",
+    "wordGlossary": {
+      "паспорт": "passport"
+    }
   },
   {
     "id": "ru-tr-a1-f06",
@@ -81,7 +101,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "map",
+    "wordGlossary": {
+      "карта": "map"
+    }
   },
   {
     "id": "ru-tr-a1-f07",
@@ -95,7 +119,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "route",
+    "wordGlossary": {
+      "маршрут": "route"
+    }
   },
   {
     "id": "ru-tr-a1-f08",
@@ -109,7 +137,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "suitcase",
+    "wordGlossary": {
+      "чемодан": "suitcase"
+    }
   },
   {
     "id": "ru-tr-a1-s01",
@@ -127,7 +159,14 @@
     ],
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "Where is the railway station located?",
+    "wordGlossary": {
+      "где": "where",
+      "находится": "is located",
+      "железнодорожный": "railway",
+      "вокзал": "station"
+    }
   },
   {
     "id": "ru-tr-a1-s02",
@@ -141,7 +180,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "How much does this ticket cost?",
+    "wordGlossary": {
+      "сколько": "how much",
+      "стоит": "costs",
+      "этот": "this",
+      "билет": "ticket"
+    }
   },
   {
     "id": "ru-tr-a1-s03",
@@ -155,7 +201,15 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "Which platform does the train leave from?",
+    "wordGlossary": {
+      "с": "from",
+      "какой": "which",
+      "платформы": "platform",
+      "отправляется": "departs",
+      "поезд": "train"
+    }
   },
   {
     "id": "ru-tr-a1-s04",
@@ -169,7 +223,12 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "Where is the toilet?",
+    "wordGlossary": {
+      "где": "where",
+      "туалет": "toilet"
+    }
   },
   {
     "id": "ru-tr-a1-s05",
@@ -183,7 +242,13 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "I need a taxi.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужно": "need",
+      "такси": "taxi"
+    }
   },
   {
     "id": "ru-tr-a1-s06",
@@ -201,7 +266,14 @@
     ],
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "Is there a metro nearby?",
+    "wordGlossary": {
+      "здесь": "here",
+      "рядом": "nearby",
+      "есть": "there is",
+      "метро": "metro"
+    }
   },
   {
     "id": "ru-tr-a1-s07",
@@ -215,7 +287,13 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "I do not understand.",
+    "wordGlossary": {
+      "я": "I",
+      "не": "not",
+      "понимаю": "understand"
+    }
   },
   {
     "id": "ru-tr-a1-p01",
@@ -229,7 +307,14 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "I am going to Moscow.",
+    "wordGlossary": {
+      "я": "I",
+      "еду": "am going",
+      "в": "to",
+      "москву": "Moscow"
+    }
   },
   {
     "id": "ru-tr-a1-p02",
@@ -243,7 +328,13 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "My bag is heavy.",
+    "wordGlossary": {
+      "моя": "my",
+      "сумка": "bag",
+      "тяжёлая": "heavy"
+    }
   },
   {
     "id": "ru-tr-a1-mc01",
@@ -263,7 +354,12 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.travel-basics"
-    ]
+    ],
+    "translation": "Where is the exit?",
+    "wordGlossary": {
+      "где": "where",
+      "выход": "exit"
+    }
   },
   {
     "id": "ru-tr-a1-mc02",
@@ -283,7 +379,13 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "One ticket, please.",
+    "wordGlossary": {
+      "один": "one",
+      "билет": "ticket",
+      "пожалуйста": "please"
+    }
   },
   {
     "id": "ru-tr-a1-d01",
@@ -297,7 +399,14 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.stations-and-tickets"
-    ]
+    ],
+    "translation": "Where is the nearest stop located?",
+    "wordGlossary": {
+      "где": "where",
+      "находится": "is located",
+      "ближайшая": "nearest",
+      "остановка": "stop"
+    }
   },
   {
     "id": "ru-tr-a2-f01",
@@ -311,7 +420,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "reservation",
+    "wordGlossary": {
+      "бронирование": "reservation"
+    }
   },
   {
     "id": "ru-tr-a2-f02",
@@ -325,7 +438,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "flight",
+    "wordGlossary": {
+      "рейс": "flight"
+    }
   },
   {
     "id": "ru-tr-a2-f03",
@@ -339,7 +456,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "customs",
+    "wordGlossary": {
+      "таможня": "customs"
+    }
   },
   {
     "id": "ru-tr-a2-s01",
@@ -353,7 +474,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "I need a room for two nights.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужен": "need",
+      "номер": "room",
+      "на": "for",
+      "две": "two",
+      "ночи": "nights"
+    }
   },
   {
     "id": "ru-tr-a2-s02",
@@ -371,7 +501,16 @@
     ],
     "skills": [
       "travel.in-the-city"
-    ]
+    ],
+    "translation": "Does this bus go to the city center?",
+    "wordGlossary": {
+      "этот": "this",
+      "автобус": "bus",
+      "едет": "goes",
+      "в": "to",
+      "центр": "center",
+      "города": "city"
+    }
   },
   {
     "id": "ru-tr-a2-s03",
@@ -389,7 +528,17 @@
     ],
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "I would like to check in, I have a reservation.",
+    "wordGlossary": {
+      "я": "I",
+      "хотел": "would",
+      "бы": "like",
+      "заселиться": "to check in",
+      "у": "I have",
+      "меня": "I have",
+      "бронь": "reservation"
+    }
   },
   {
     "id": "ru-tr-a2-s04",
@@ -403,7 +552,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.in-the-city"
-    ]
+    ],
+    "translation": "At what time does the train arrive?",
+    "wordGlossary": {
+      "во": "at",
+      "сколько": "what time",
+      "прибывает": "arrives",
+      "поезд": "train"
+    }
   },
   {
     "id": "ru-tr-a2-s05",
@@ -420,7 +576,14 @@
     ],
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "I have two suitcases.",
+    "wordGlossary": {
+      "у": "I have",
+      "меня": "I have",
+      "два": "two",
+      "чемодана": "suitcases"
+    }
   },
   {
     "id": "ru-tr-a2-s06",
@@ -434,7 +597,12 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "Is breakfast included?",
+    "wordGlossary": {
+      "завтрак": "breakfast",
+      "включён": "included"
+    }
   },
   {
     "id": "ru-tr-a2-p01",
@@ -448,7 +616,16 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "My flight departs at seven in the morning.",
+    "wordGlossary": {
+      "мой": "my",
+      "рейс": "flight",
+      "вылетает": "departs",
+      "в": "at",
+      "семь": "seven",
+      "утра": "morning"
+    }
   },
   {
     "id": "ru-tr-a2-p02",
@@ -462,7 +639,20 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "I need to be at the airport two hours before departure.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужно": "need",
+      "быть": "to be",
+      "в": "at",
+      "аэропорту": "the airport",
+      "за": "before",
+      "два": "two",
+      "часа": "hours",
+      "до": "before",
+      "вылета": "departure"
+    }
   },
   {
     "id": "ru-tr-a2-c01",
@@ -483,7 +673,16 @@
     ],
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "хочу": "want",
+      "забронировать": "to book",
+      "номер": "room",
+      "на": "for",
+      "три": "three",
+      "ночи": "nights"
+    }
   },
   {
     "id": "ru-tr-a2-c02",
@@ -504,7 +703,14 @@
     ],
     "skills": [
       "travel.in-the-city"
-    ]
+    ],
+    "wordGlossary": {
+      "поезд": "the train",
+      "отправляется": "leaves",
+      "через": "in",
+      "десять": "ten",
+      "минут": "minutes"
+    }
   },
   {
     "id": "ru-tr-a2-mc01",
@@ -524,7 +730,16 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.flights"
-    ]
+    ],
+    "translation": "I would like a window seat.",
+    "wordGlossary": {
+      "я": "I",
+      "хотел": "would",
+      "бы": "like",
+      "место": "seat",
+      "у": "by",
+      "окна": "the window"
+    }
   },
   {
     "id": "ru-tr-a2-mc02",
@@ -544,7 +759,14 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.in-the-city"
-    ]
+    ],
+    "translation": "How long will the trip take?",
+    "wordGlossary": {
+      "сколько": "how much",
+      "времени": "time",
+      "займёт": "will take",
+      "поездка": "the trip"
+    }
   },
   {
     "id": "ru-tr-a2-d01",
@@ -558,7 +780,16 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "I need a room for one night.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужен": "need",
+      "номер": "room",
+      "на": "for",
+      "одну": "one",
+      "ночь": "night"
+    }
   },
   {
     "id": "ru-tr-a2-r01",
@@ -573,7 +804,16 @@
     "exerciseType": "roleplay",
     "skills": [
       "travel.hotel"
-    ]
+    ],
+    "translation": "Do you have Wi-Fi in the rooms?",
+    "wordGlossary": {
+      "у": "do",
+      "вас": "you",
+      "есть": "have",
+      "wi-fi": "Wi-Fi",
+      "в": "in",
+      "номерах": "the rooms"
+    }
   },
   {
     "id": "ru-tr-b1-f01",
@@ -587,7 +827,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "delay",
+    "wordGlossary": {
+      "задержка": "delay"
+    }
   },
   {
     "id": "ru-tr-b1-f02",
@@ -601,7 +845,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "to change (transport)",
+    "wordGlossary": {
+      "пересесть": "to change"
+    }
   },
   {
     "id": "ru-tr-b1-f03",
@@ -615,7 +863,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "luggage storage",
+    "wordGlossary": {
+      "камера": "luggage",
+      "хранения": "storage"
+    }
   },
   {
     "id": "ru-tr-b1-s01",
@@ -629,7 +882,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "My flight was delayed due to bad weather.",
+    "wordGlossary": {
+      "мой": "my",
+      "рейс": "flight",
+      "задержали": "delayed",
+      "из-за": "due to",
+      "плохой": "bad",
+      "погоды": "weather"
+    }
   },
   {
     "id": "ru-tr-b1-s02",
@@ -646,7 +908,18 @@
     ],
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "I lost my passport, and I urgently need help.",
+    "wordGlossary": {
+      "я": "I",
+      "потерял": "lost",
+      "паспорт": "passport",
+      "и": "and",
+      "мне": "I",
+      "срочно": "urgently",
+      "нужна": "need",
+      "помощь": "help"
+    }
   },
   {
     "id": "ru-tr-b1-s03",
@@ -660,7 +933,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "The museum is within walking distance from the hotel.",
+    "wordGlossary": {
+      "музей": "the museum",
+      "находится": "is located",
+      "в": "within",
+      "пешей": "walking",
+      "доступности": "distance",
+      "от": "from",
+      "отеля": "the hotel"
+    }
   },
   {
     "id": "ru-tr-b1-s04",
@@ -674,7 +957,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "Where can I leave my luggage until the evening?",
+    "wordGlossary": {
+      "где": "where",
+      "я": "I",
+      "могу": "can",
+      "оставить": "leave",
+      "багаж": "luggage",
+      "до": "until",
+      "вечера": "the evening"
+    }
   },
   {
     "id": "ru-tr-b1-s05",
@@ -688,7 +981,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "I need to change trains at the next station.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужно": "need",
+      "пересесть": "to change",
+      "на": "at",
+      "следующей": "the next",
+      "станции": "station"
+    }
   },
   {
     "id": "ru-tr-b1-s06",
@@ -707,7 +1009,15 @@
     ],
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "I bought tickets online in advance.",
+    "wordGlossary": {
+      "я": "I",
+      "заранее": "in advance",
+      "купил": "bought",
+      "билеты": "tickets",
+      "онлайн": "online"
+    }
   },
   {
     "id": "ru-tr-b1-s07",
@@ -721,7 +1031,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "Is it possible to upgrade to a higher class?",
+    "wordGlossary": {
+      "можно": "it is possible",
+      "ли": "whether",
+      "перейти": "to transfer",
+      "в": "to",
+      "более": "more",
+      "высокий": "higher",
+      "класс": "class"
+    }
   },
   {
     "id": "ru-tr-b1-p01",
@@ -735,7 +1055,20 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "I arrived at the hotel late, and the front desk was closed.",
+    "wordGlossary": {
+      "я": "I",
+      "приехал": "arrived",
+      "в": "at",
+      "отель": "hotel",
+      "поздно": "late",
+      "и": "and",
+      "стойка": "desk",
+      "регистрации": "registration",
+      "была": "was",
+      "закрыта": "closed"
+    }
   },
   {
     "id": "ru-tr-b1-p02",
@@ -749,7 +1082,18 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "Unfortunately, there are no tickets left for the evening train.",
+    "wordGlossary": {
+      "к": "unfortunately",
+      "сожалению": "unfortunately",
+      "на": "for",
+      "вечерний": "evening",
+      "поезд": "train",
+      "билетов": "tickets",
+      "уже": "already",
+      "нет": "there are no"
+    }
   },
   {
     "id": "ru-tr-b1-c01",
@@ -770,7 +1114,16 @@
     ],
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "wordGlossary": {
+      "рейс": "flight",
+      "задержали": "delayed",
+      "на": "by",
+      "два": "two",
+      "часа": "hours",
+      "из-за": "due to",
+      "тумана": "fog"
+    }
   },
   {
     "id": "ru-tr-b1-c02",
@@ -791,7 +1144,20 @@
     ],
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "wordGlossary": {
+      "нам": "we",
+      "пришлось": "had to",
+      "остановиться": "stop",
+      "в": "in",
+      "соседнем": "neighboring",
+      "городе": "town",
+      "потому": "because",
+      "что": "because",
+      "не": "not",
+      "было": "there were",
+      "мест": "places"
+    }
   },
   {
     "id": "ru-tr-b1-c03",
@@ -812,7 +1178,16 @@
     ],
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "взял": "took",
+      "с": "with",
+      "собой": "myself",
+      "только": "only",
+      "ручную": "hand",
+      "кладь": "luggage"
+    }
   },
   {
     "id": "ru-tr-b1-mc01",
@@ -832,7 +1207,18 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "We need to hurry, otherwise we will miss the train.",
+    "wordGlossary": {
+      "нам": "we",
+      "нужно": "need",
+      "торопиться": "to hurry",
+      "иначе": "otherwise",
+      "мы": "we",
+      "опоздаем": "will miss",
+      "на": "for",
+      "поезд": "train"
+    }
   },
   {
     "id": "ru-tr-b1-mc02",
@@ -852,7 +1238,13 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "to check out of the hotel",
+    "wordGlossary": {
+      "выписаться": "to check out",
+      "из": "from",
+      "отеля": "hotel"
+    }
   },
   {
     "id": "ru-tr-b1-d01",
@@ -866,7 +1258,18 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "My train leaves in half an hour from the third platform.",
+    "wordGlossary": {
+      "мой": "my",
+      "поезд": "train",
+      "отправляется": "departs",
+      "через": "in",
+      "полчаса": "half an hour",
+      "с": "from",
+      "третьей": "third",
+      "платформы": "platform"
+    }
   },
   {
     "id": "ru-tr-b1-d02",
@@ -880,7 +1283,17 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.planning"
-    ]
+    ],
+    "translation": "I booked a room in the city center in advance.",
+    "wordGlossary": {
+      "я": "I",
+      "заранее": "in advance",
+      "забронировал": "booked",
+      "номер": "room",
+      "в": "in",
+      "центре": "center",
+      "города": "of the city"
+    }
   },
   {
     "id": "ru-tr-b1-r01",
@@ -895,7 +1308,17 @@
     "exerciseType": "roleplay",
     "skills": [
       "travel.when-plans-change"
-    ]
+    ],
+    "translation": "Excuse me, the key to my room is not working.",
+    "wordGlossary": {
+      "извините": "excuse me",
+      "ключ": "key",
+      "от": "to",
+      "моего": "my",
+      "номера": "room",
+      "не": "not",
+      "работает": "works"
+    }
   },
   {
     "id": "ru-tr-b2-f01",
@@ -909,7 +1332,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "travel itinerary",
+    "wordGlossary": {
+      "маршрут": "route",
+      "поездки": "trip"
+    }
   },
   {
     "id": "ru-tr-b2-f02",
@@ -923,7 +1351,13 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "to get around the city",
+    "wordGlossary": {
+      "передвигаться": "to move around",
+      "по": "around",
+      "городу": "city"
+    }
   },
   {
     "id": "ru-tr-b2-f03",
@@ -937,7 +1371,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "translation": "travel insurance",
+    "wordGlossary": {
+      "туристическая": "travel",
+      "страховка": "insurance"
+    }
   },
   {
     "id": "ru-tr-b2-s01",
@@ -951,7 +1390,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "Could you recommend a safe neighborhood near the center?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "порекомендовать": "to recommend",
+      "безопасный": "safe",
+      "район": "neighborhood",
+      "рядом": "nearby",
+      "с": "near",
+      "центром": "center"
+    }
   },
   {
     "id": "ru-tr-b2-s02",
@@ -968,7 +1420,22 @@
     ],
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "I would prefer a quieter route, even if it takes more time.",
+    "wordGlossary": {
+      "я": "I",
+      "предпочёл": "would prefer",
+      "бы": "would",
+      "более": "more",
+      "спокойный": "quiet",
+      "маршрут": "route",
+      "даже": "even",
+      "если": "if",
+      "он": "it",
+      "займёт": "will take",
+      "больше": "more",
+      "времени": "time"
+    }
   },
   {
     "id": "ru-tr-b2-s03",
@@ -982,7 +1449,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.connections"
-    ]
+    ],
+    "translation": "Is there a faster connection if I transfer once?",
+    "wordGlossary": {
+      "есть": "is there",
+      "ли": "whether",
+      "более": "more",
+      "быстрое": "fast",
+      "сообщение": "connection",
+      "если": "if",
+      "я": "I",
+      "один": "one",
+      "раз": "time",
+      "пересяду": "transfer"
+    }
   },
   {
     "id": "ru-tr-b2-s04",
@@ -996,7 +1476,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "I prefer to travel light and use public transport.",
+    "wordGlossary": {
+      "я": "I",
+      "предпочитаю": "prefer",
+      "путешествовать": "to travel",
+      "налегке": "light",
+      "и": "and",
+      "пользоваться": "to use",
+      "общественным": "public",
+      "транспортом": "transport"
+    }
   },
   {
     "id": "ru-tr-b2-s05",
@@ -1013,7 +1504,19 @@
     ],
     "skills": [
       "travel.connections"
-    ]
+    ],
+    "translation": "If I had checked the schedule, I wouldn't have missed the train.",
+    "wordGlossary": {
+      "если": "if",
+      "бы": "would",
+      "я": "I",
+      "проверил": "had checked",
+      "расписание": "schedule",
+      "не": "not",
+      "опоздал": "would have missed",
+      "на": "the",
+      "поезд": "train"
+    }
   },
   {
     "id": "ru-tr-b2-s06",
@@ -1027,7 +1530,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "translation": "Could you print my boarding pass?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "распечатать": "to print",
+      "мой": "my",
+      "посадочный": "boarding",
+      "талон": "pass"
+    }
   },
   {
     "id": "ru-tr-b2-s07",
@@ -1041,7 +1555,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "The best way to get around the city is the metro.",
+    "wordGlossary": {
+      "лучший": "best",
+      "способ": "way",
+      "передвигаться": "to get around",
+      "по": "around",
+      "городу": "city",
+      "это": "is",
+      "метро": "metro"
+    }
   },
   {
     "id": "ru-tr-b2-p01",
@@ -1055,7 +1579,18 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "translation": "I always get travel insurance before a long trip.",
+    "wordGlossary": {
+      "я": "I",
+      "всегда": "always",
+      "оформляю": "get",
+      "туристическую": "travel",
+      "страховку": "insurance",
+      "перед": "before",
+      "долгой": "long",
+      "поездкой": "trip"
+    }
   },
   {
     "id": "ru-tr-b2-p02",
@@ -1069,7 +1604,19 @@
     "exerciseType": "pronunciation",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "We planned the whole travel route before we arrived.",
+    "wordGlossary": {
+      "мы": "we",
+      "составили": "planned",
+      "весь": "whole",
+      "маршрут": "route",
+      "поездки": "trip",
+      "до": "before",
+      "того": "that",
+      "как": "as",
+      "приехали": "arrived"
+    }
   },
   {
     "id": "ru-tr-b2-c01",
@@ -1090,7 +1637,16 @@
     ],
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "предпочитаю": "prefer",
+      "путешествовать": "to travel",
+      "налегке": "light",
+      "без": "without",
+      "лишнего": "extra",
+      "багажа": "luggage"
+    }
   },
   {
     "id": "ru-tr-b2-c02",
@@ -1111,7 +1667,17 @@
     ],
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "wordGlossary": {
+      "чем": "the",
+      "раньше": "earlier",
+      "покупаешь": "you buy",
+      "билеты": "tickets",
+      "тем": "the",
+      "дешевле": "cheaper",
+      "они": "they",
+      "стоят": "cost"
+    }
   },
   {
     "id": "ru-tr-b2-c03",
@@ -1132,7 +1698,17 @@
     ],
     "skills": [
       "travel.connections"
-    ]
+    ],
+    "wordGlossary": {
+      "несмотря": "despite",
+      "на": "despite / onto",
+      "задержку": "delay",
+      "мы": "we",
+      "успели": "managed",
+      "сесть": "to catch",
+      "стыковочный": "connecting",
+      "рейс": "flight"
+    }
   },
   {
     "id": "ru-tr-b2-mc01",
@@ -1152,7 +1728,16 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "translation": "The earlier you book, the cheaper the tickets.",
+    "wordGlossary": {
+      "чем": "the",
+      "раньше": "earlier",
+      "бронируешь": "you book",
+      "тем": "the",
+      "дешевле": "cheaper",
+      "билеты": "tickets"
+    }
   },
   {
     "id": "ru-tr-b2-mc02",
@@ -1172,7 +1757,14 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "travel.connections"
-    ]
+    ],
+    "translation": "I am running late for my flight.",
+    "wordGlossary": {
+      "я": "I",
+      "опаздываю": "am running late",
+      "на": "for",
+      "рейс": "flight"
+    }
   },
   {
     "id": "ru-tr-b2-d01",
@@ -1186,7 +1778,18 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.connections"
-    ]
+    ],
+    "translation": "Despite the delay, we managed to transfer to the right train.",
+    "wordGlossary": {
+      "несмотря": "despite",
+      "на": "despite / onto",
+      "задержку": "delay",
+      "мы": "we",
+      "успели": "managed",
+      "пересесть": "to transfer",
+      "нужный": "right",
+      "поезд": "train"
+    }
   },
   {
     "id": "ru-tr-b2-d02",
@@ -1200,7 +1803,18 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "I prefer to stay in small hotels in the city center.",
+    "wordGlossary": {
+      "я": "I",
+      "предпочитаю": "I prefer",
+      "останавливаться": "to stay",
+      "в": "in",
+      "небольших": "small",
+      "гостиницах": "hotels",
+      "центре": "center",
+      "города": "of the city"
+    }
   },
   {
     "id": "ru-tr-b2-r01",
@@ -1215,7 +1829,19 @@
     "exerciseType": "roleplay",
     "skills": [
       "travel.fares-and-disputes"
-    ]
+    ],
+    "translation": "My last name on the ticket is spelled a bit differently. Is this a problem?",
+    "wordGlossary": {
+      "моя": "my",
+      "фамилия": "last name",
+      "на": "on",
+      "билете": "ticket",
+      "написана": "written",
+      "немного": "a bit",
+      "иначе": "differently",
+      "это": "this",
+      "проблема": "a problem"
+    }
   },
   {
     "id": "ru-tr-b2-r02",
@@ -1230,6 +1856,18 @@
     "exerciseType": "roleplay",
     "skills": [
       "travel.travel-preferences"
-    ]
+    ],
+    "translation": "Could you please tell me how to get to the old town most quickly?",
+    "wordGlossary": {
+      "подскажите": "tell",
+      "пожалуйста": "please",
+      "как": "how",
+      "быстрее": "quicker",
+      "всего": "most",
+      "добраться": "to get",
+      "до": "to",
+      "старого": "old",
+      "города": "town"
+    }
   }
 ]

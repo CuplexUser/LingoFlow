@@ -11,7 +11,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "word",
+    "wordGlossary": {
+      "слово": "word"
+    }
   },
   {
     "id": "ru-gr-a1-f02",
@@ -25,7 +29,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "sentence",
+    "wordGlossary": {
+      "предложение": "sentence"
+    }
   },
   {
     "id": "ru-gr-a1-f03",
@@ -39,7 +47,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "question",
+    "wordGlossary": {
+      "вопрос": "question"
+    }
   },
   {
     "id": "ru-gr-a1-f04",
@@ -53,7 +65,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "answer",
+    "wordGlossary": {
+      "ответ": "answer"
+    }
   },
   {
     "id": "ru-gr-a1-f05",
@@ -67,7 +83,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "plural",
+    "wordGlossary": {
+      "множественное": "plural",
+      "число": "plural"
+    }
   },
   {
     "id": "ru-gr-a1-f06",
@@ -81,7 +102,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "verb",
+    "wordGlossary": {
+      "глагол": "verb"
+    }
   },
   {
     "id": "ru-gr-a1-f07",
@@ -95,7 +120,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.grammar-words"
-    ]
+    ],
+    "translation": "noun",
+    "wordGlossary": {
+      "существительное": "noun"
+    }
   },
   {
     "id": "ru-gr-a1-s01",
@@ -174,7 +203,12 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.ty-vy-and-negation"
-    ]
+    ],
+    "translation": "Where are you from?",
+    "wordGlossary": {
+      "откуда": "where from",
+      "ты": "you"
+    }
   },
   {
     "id": "ru-gr-a1-s05",
@@ -188,7 +222,12 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.ty-vy-and-negation"
-    ]
+    ],
+    "translation": "Where are you from?",
+    "wordGlossary": {
+      "откуда": "where from",
+      "вы": "you"
+    }
   },
   {
     "id": "ru-gr-a1-s06",
@@ -260,7 +299,16 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.present-and-past"
-    ]
+    ],
+    "translation": "I study the Russian language every day.",
+    "wordGlossary": {
+      "я": "I",
+      "каждый": "every",
+      "день": "day",
+      "изучаю": "study",
+      "русский": "Russian",
+      "язык": "language"
+    }
   },
   {
     "id": "ru-gr-a1-p02",
@@ -274,7 +322,13 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.ty-vy-and-negation"
-    ]
+    ],
+    "translation": "He is not here.",
+    "wordGlossary": {
+      "его": "he",
+      "здесь": "here",
+      "нет": "is not"
+    }
   },
   {
     "id": "ru-gr-a1-p03",
@@ -288,7 +342,16 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.present-and-past"
-    ]
+    ],
+    "translation": "I need more time for practice.",
+    "wordGlossary": {
+      "мне": "I",
+      "нужно": "need",
+      "больше": "more",
+      "времени": "time",
+      "для": "for",
+      "практики": "practice"
+    }
   },
   {
     "id": "ru-gr-a1-mc01",
@@ -308,7 +371,12 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.ty-vy-and-negation"
-    ]
+    ],
+    "translation": "book -> books",
+    "wordGlossary": {
+      "книга": "book",
+      "книги": "books"
+    }
   },
   {
     "id": "ru-gr-a1-mc02",
@@ -328,7 +396,13 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.ty-vy-and-negation"
-    ]
+    ],
+    "translation": "This lesson is useful.",
+    "wordGlossary": {
+      "этот": "this",
+      "урок": "lesson",
+      "полезный": "useful"
+    }
   },
   {
     "id": "ru-gr-a1-d01",
@@ -342,7 +416,16 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.present-and-past"
-    ]
+    ],
+    "translation": "I learn new words every day.",
+    "wordGlossary": {
+      "я": "I",
+      "учу": "learn",
+      "новые": "new",
+      "слова": "words",
+      "каждый": "every",
+      "день": "day"
+    }
   },
   {
     "id": "ru-gr-a2-f01",
@@ -356,7 +439,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.rules-and-mistakes"
-    ]
+    ],
+    "translation": "to repeat",
+    "wordGlossary": {
+      "повторять": "to repeat"
+    }
   },
   {
     "id": "ru-gr-a2-f02",
@@ -370,7 +457,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.rules-and-mistakes"
-    ]
+    ],
+    "translation": "mistake",
+    "wordGlossary": {
+      "ошибка": "mistake"
+    }
   },
   {
     "id": "ru-gr-a2-f03",
@@ -384,7 +475,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.rules-and-mistakes"
-    ]
+    ],
+    "translation": "rule",
+    "wordGlossary": {
+      "правило": "rule"
+    }
   },
   {
     "id": "ru-gr-a2-s01",
@@ -398,7 +493,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "translation": "Tomorrow I will practice with a friend.",
+    "wordGlossary": {
+      "завтра": "tomorrow",
+      "я": "I",
+      "буду": "will",
+      "практиковаться": "practice",
+      "с": "with",
+      "другом": "friend"
+    }
   },
   {
     "id": "ru-gr-a2-s02",
@@ -412,7 +516,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.polite-forms-and-if"
-    ]
+    ],
+    "translation": "If I have time, I will review the lesson.",
+    "wordGlossary": {
+      "если": "if",
+      "у": "I have",
+      "меня": "I have",
+      "будет": "will be",
+      "время": "time",
+      "я": "I",
+      "повторю": "will review",
+      "урок": "lesson"
+    }
   },
   {
     "id": "ru-gr-a2-s03",
@@ -426,7 +541,15 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "translation": "We were cooking when the guests arrived.",
+    "wordGlossary": {
+      "мы": "we",
+      "готовили": "were cooking",
+      "когда": "when",
+      "пришли": "arrived",
+      "гости": "guests"
+    }
   },
   {
     "id": "ru-gr-a2-s04",
@@ -440,7 +563,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.polite-forms-and-if"
-    ]
+    ],
+    "translation": "Could you repeat this?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "повторить": "repeat",
+      "это": "this"
+    }
   },
   {
     "id": "ru-gr-a2-s05",
@@ -454,7 +586,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.polite-forms-and-if"
-    ]
+    ],
+    "translation": "Can you repeat this?",
+    "wordGlossary": {
+      "ты": "you",
+      "можешь": "can",
+      "повторить": "repeat",
+      "это": "this"
+    }
   },
   {
     "id": "ru-gr-a2-s06",
@@ -468,7 +607,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.rules-and-mistakes"
-    ]
+    ],
+    "translation": "Now I understand this rule better.",
+    "wordGlossary": {
+      "теперь": "now",
+      "я": "I",
+      "лучше": "better",
+      "понимаю": "understand",
+      "это": "this",
+      "правило": "rule"
+    }
   },
   {
     "id": "ru-gr-a2-s07",
@@ -482,7 +630,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.first-cases"
-    ]
+    ],
+    "translation": "I have no questions.",
+    "wordGlossary": {
+      "у": "I have no",
+      "меня": "I have no",
+      "нет": "no",
+      "вопросов": "questions"
+    }
   },
   {
     "id": "ru-gr-a2-p01",
@@ -496,7 +651,14 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "translation": "Yesterday I studied for an hour.",
+    "wordGlossary": {
+      "вчера": "yesterday",
+      "я": "I",
+      "занимался": "studied",
+      "час": "hour"
+    }
   },
   {
     "id": "ru-gr-a2-p02",
@@ -510,7 +672,17 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.rules-and-mistakes"
-    ]
+    ],
+    "translation": "This exercise turned out to be harder than I expected.",
+    "wordGlossary": {
+      "это": "this",
+      "упражнение": "exercise",
+      "оказалось": "turned out",
+      "труднее": "harder",
+      "чем": "than",
+      "я": "I",
+      "ожидал": "expected"
+    }
   },
   {
     "id": "ru-gr-a2-c01",
@@ -531,7 +703,14 @@
     ],
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "регулярно": "regularly",
+      "повторяю": "review",
+      "новые": "new",
+      "правила": "rules"
+    }
   },
   {
     "id": "ru-gr-a2-c02",
@@ -552,7 +731,13 @@
     ],
     "skills": [
       "russian.grammar.first-cases"
-    ]
+    ],
+    "wordGlossary": {
+      "у": "I have",
+      "меня": "I have",
+      "есть": "have",
+      "вопрос": "question"
+    }
   },
   {
     "id": "ru-gr-a2-mc01",
@@ -572,7 +757,13 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.first-cases"
-    ]
+    ],
+    "translation": "I see a cat.",
+    "wordGlossary": {
+      "я": "I",
+      "вижу": "see",
+      "кошку": "cat"
+    }
   },
   {
     "id": "ru-gr-a2-mc02",
@@ -592,7 +783,14 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.first-cases"
-    ]
+    ],
+    "translation": "She has no time.",
+    "wordGlossary": {
+      "у": "she has",
+      "неё": "she has",
+      "нет": "no",
+      "времени": "time"
+    }
   },
   {
     "id": "ru-gr-a2-mc03",
@@ -612,7 +810,13 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "translation": "I will read the book.",
+    "wordGlossary": {
+      "я": "I",
+      "прочитаю": "will read",
+      "книгу": "book"
+    }
   },
   {
     "id": "ru-gr-a2-d01",
@@ -626,7 +830,15 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.past-and-future"
-    ]
+    ],
+    "translation": "Yesterday I reviewed new words.",
+    "wordGlossary": {
+      "вчера": "yesterday",
+      "я": "I",
+      "повторял": "reviewed",
+      "новые": "new",
+      "слова": "words"
+    }
   },
   {
     "id": "ru-gr-a2-r01",
@@ -641,7 +853,16 @@
     "exerciseType": "roleplay",
     "skills": [
       "russian.grammar.polite-forms-and-if"
-    ]
+    ],
+    "translation": "Can you explain this rule again?",
+    "wordGlossary": {
+      "можете": "can you",
+      "объяснить": "explain",
+      "это": "this",
+      "правило": "rule",
+      "ещё": "more",
+      "раз": "time"
+    }
   },
   {
     "id": "ru-gr-b1-f01",
@@ -655,7 +876,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "perfective aspect",
+    "wordGlossary": {
+      "совершенный": "perfective",
+      "вид": "aspect"
+    }
   },
   {
     "id": "ru-gr-b1-f02",
@@ -669,7 +895,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "imperfective aspect",
+    "wordGlossary": {
+      "несовершенный": "imperfective",
+      "вид": "aspect"
+    }
   },
   {
     "id": "ru-gr-b1-f03",
@@ -683,7 +914,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "ending",
+    "wordGlossary": {
+      "окончание": "ending"
+    }
   },
   {
     "id": "ru-gr-b1-s01",
@@ -697,7 +932,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.practice-talk"
-    ]
+    ],
+    "translation": "I have been studying the Russian language for six months already.",
+    "wordGlossary": {
+      "я": "I",
+      "изучаю": "study",
+      "русский": "Russian",
+      "язык": "language",
+      "уже": "already",
+      "шесть": "six",
+      "месяцев": "months"
+    }
   },
   {
     "id": "ru-gr-b1-s02",
@@ -711,7 +956,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.conditionals-and-participles"
-    ]
+    ],
+    "translation": "I would travel more if tickets were cheaper.",
+    "wordGlossary": {
+      "я": "I",
+      "бы": "would",
+      "больше": "more",
+      "путешествовал": "would travel",
+      "если": "if",
+      "билеты": "tickets",
+      "были": "were",
+      "дешевле": "cheaper"
+    }
   },
   {
     "id": "ru-gr-b1-s03",
@@ -725,7 +981,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "I had already left when the message arrived.",
+    "wordGlossary": {
+      "я": "I",
+      "уже": "already",
+      "ушёл": "left",
+      "когда": "when",
+      "пришло": "arrived",
+      "сообщение": "message"
+    }
   },
   {
     "id": "ru-gr-b1-s04",
@@ -739,7 +1004,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "Regular practice helps me make fewer mistakes.",
+    "wordGlossary": {
+      "регулярная": "regular",
+      "практика": "practice",
+      "помогает": "helps",
+      "мне": "me",
+      "делать": "to make",
+      "меньше": "fewer",
+      "ошибок": "mistakes"
+    }
   },
   {
     "id": "ru-gr-b1-s05",
@@ -753,7 +1028,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "I make fewer mistakes when I carefully check endings.",
+    "wordGlossary": {
+      "я": "I",
+      "делаю": "make",
+      "меньше": "fewer",
+      "ошибок": "mistakes",
+      "когда": "when",
+      "внимательно": "carefully",
+      "проверяю": "check",
+      "окончания": "endings"
+    }
   },
   {
     "id": "ru-gr-b1-s06",
@@ -767,7 +1053,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "I want to sound more natural when I speak.",
+    "wordGlossary": {
+      "я": "I",
+      "хочу": "want",
+      "звучать": "to sound",
+      "более": "more",
+      "естественно": "naturally",
+      "когда": "when",
+      "говорю": "I speak"
+    }
   },
   {
     "id": "ru-gr-b1-s07",
@@ -781,7 +1077,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "I read the whole book.",
+    "wordGlossary": {
+      "я": "I",
+      "прочитал": "read",
+      "всю": "whole",
+      "книгу": "book"
+    }
   },
   {
     "id": "ru-gr-b1-s08",
@@ -795,7 +1098,14 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "I read all evening.",
+    "wordGlossary": {
+      "я": "I",
+      "читал": "read",
+      "весь": "all",
+      "вечер": "evening"
+    }
   },
   {
     "id": "ru-gr-b1-p01",
@@ -809,7 +1119,15 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.practice-talk"
-    ]
+    ],
+    "translation": "I am gradually developing a sense for the language.",
+    "wordGlossary": {
+      "я": "I",
+      "постепенно": "gradually",
+      "развиваю": "develop",
+      "чувство": "sense",
+      "языка": "of language"
+    }
   },
   {
     "id": "ru-gr-b1-p02",
@@ -823,7 +1141,18 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.practice-talk"
-    ]
+    ],
+    "translation": "I try to spend weekends reviewing what I have learned.",
+    "wordGlossary": {
+      "я": "I",
+      "стараюсь": "try",
+      "проводить": "to spend",
+      "выходные": "weekends",
+      "повторяя": "reviewing",
+      "то": "that",
+      "что": "what",
+      "изучил": "studied"
+    }
   },
   {
     "id": "ru-gr-b1-c01",
@@ -844,7 +1173,19 @@
     ],
     "skills": [
       "russian.grammar.conditionals-and-participles"
-    ]
+    ],
+    "wordGlossary": {
+      "если": "if",
+      "бы": "would",
+      "он": "he",
+      "больше": "more",
+      "читал": "read",
+      "его": "his",
+      "словарный": "vocabulary",
+      "запас": "stock",
+      "был": "would be",
+      "лучше": "better"
+    }
   },
   {
     "id": "ru-gr-b1-c02",
@@ -868,7 +1209,19 @@
     ],
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "уже": "already",
+      "видел": "saw",
+      "этот": "this",
+      "фильм": "movie",
+      "поэтому": "therefore",
+      "не": "not",
+      "хочу": "want",
+      "смотреть": "to watch",
+      "снова": "again"
+    }
   },
   {
     "id": "ru-gr-b1-c03",
@@ -889,7 +1242,14 @@
     ],
     "skills": [
       "russian.grammar.conditionals-and-participles"
-    ]
+    ],
+    "wordGlossary": {
+      "она": "she",
+      "писала": "was writing",
+      "письмо": "letter",
+      "слушая": "listening",
+      "музыку": "to music"
+    }
   },
   {
     "id": "ru-gr-b1-d01",
@@ -903,7 +1263,16 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "I try to regularly review case endings.",
+    "wordGlossary": {
+      "я": "I",
+      "стараюсь": "try",
+      "регулярно": "regularly",
+      "повторять": "to review",
+      "падежные": "case",
+      "окончания": "endings"
+    }
   },
   {
     "id": "ru-gr-b1-d02",
@@ -917,7 +1286,17 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.practice-talk"
-    ]
+    ],
+    "translation": "I always find time to review the rules.",
+    "wordGlossary": {
+      "я": "I",
+      "всегда": "always",
+      "нахожу": "find",
+      "время": "time",
+      "для": "for",
+      "повторения": "reviewing",
+      "правил": "rules"
+    }
   },
   {
     "id": "ru-gr-b1-mc01",
@@ -937,7 +1316,15 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.aspect"
-    ]
+    ],
+    "translation": "Yesterday I read the whole book.",
+    "wordGlossary": {
+      "вчера": "yesterday",
+      "я": "I",
+      "прочитал": "read",
+      "всю": "whole",
+      "книгу": "book"
+    }
   },
   {
     "id": "ru-gr-b1-mc02",
@@ -957,7 +1344,16 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.conditionals-and-participles"
-    ]
+    ],
+    "translation": "Yesterday evening I met an old friend.",
+    "wordGlossary": {
+      "вчера": "yesterday",
+      "вечером": "in the evening",
+      "я": "I",
+      "встретил": "met",
+      "старого": "old",
+      "друга": "friend"
+    }
   },
   {
     "id": "ru-gr-b1-r01",
@@ -972,7 +1368,19 @@
     "exerciseType": "roleplay",
     "skills": [
       "russian.grammar.endings"
-    ]
+    ],
+    "translation": "I mixed up these two forms. Which one of them is correct?",
+    "wordGlossary": {
+      "я": "I",
+      "перепутал": "confused",
+      "эти": "these",
+      "две": "two",
+      "формы": "forms",
+      "какая": "which",
+      "из": "of",
+      "них": "them",
+      "правильная": "correct"
+    }
   },
   {
     "id": "ru-gr-b2-f01",
@@ -986,7 +1394,12 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "word order",
+    "wordGlossary": {
+      "порядок": "order",
+      "слов": "of words"
+    }
   },
   {
     "id": "ru-gr-b2-f02",
@@ -1000,7 +1413,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "stress",
+    "wordGlossary": {
+      "ударение": "stress"
+    }
   },
   {
     "id": "ru-gr-b2-f03",
@@ -1014,7 +1431,11 @@
     "exerciseType": "flashcard",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "exception",
+    "wordGlossary": {
+      "исключение": "exception"
+    }
   },
   {
     "id": "ru-gr-b2-s01",
@@ -1028,7 +1449,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "translation": "By the time we arrive, they will already have finished dinner.",
+    "wordGlossary": {
+      "к": "by",
+      "тому": "that",
+      "времени": "time",
+      "как": "as",
+      "мы": "we",
+      "приедем": "arrive",
+      "они": "they",
+      "уже": "already",
+      "закончат": "will finish",
+      "ужин": "dinner"
+    }
   },
   {
     "id": "ru-gr-b2-s02",
@@ -1042,7 +1476,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "translation": "If I had known earlier, I would have changed the plan.",
+    "wordGlossary": {
+      "если": "if",
+      "бы": "would",
+      "я": "I",
+      "знал": "had known",
+      "раньше": "earlier",
+      "изменил": "would have changed",
+      "план": "plan"
+    }
   },
   {
     "id": "ru-gr-b2-s03",
@@ -1056,7 +1500,18 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "translation": "If I practiced more, I would be more confident now.",
+    "wordGlossary": {
+      "если": "if",
+      "бы": "would",
+      "я": "I",
+      "больше": "more",
+      "практиковался": "practiced",
+      "сейчас": "now",
+      "был": "would be",
+      "увереннее": "more confident"
+    }
   },
   {
     "id": "ru-gr-b2-s04",
@@ -1070,7 +1525,17 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "translation": "The more I read, the better I understand.",
+    "wordGlossary": {
+      "чем": "the",
+      "больше": "more",
+      "я": "I",
+      "читаю": "read",
+      "тем": "the",
+      "лучше": "better",
+      "понимаю": "understand"
+    }
   },
   {
     "id": "ru-gr-b2-s05",
@@ -1084,7 +1549,19 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "I appreciate detailed feedback on my written work.",
+    "wordGlossary": {
+      "я": "I",
+      "ценю": "appreciate",
+      "подробную": "detailed",
+      "обратную": "feedback",
+      "связь": "feedback",
+      "по": "on",
+      "моим": "my",
+      "письменным": "written",
+      "работам": "work"
+    }
   },
   {
     "id": "ru-gr-b2-s06",
@@ -1098,7 +1575,16 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "When learning a language, consistency is more important than intensity.",
+    "wordGlossary": {
+      "при": "in",
+      "изучении": "learning",
+      "языка": "language",
+      "регулярность": "consistency",
+      "важнее": "more important",
+      "интенсивности": "than intensity"
+    }
   },
   {
     "id": "ru-gr-b2-s07",
@@ -1112,7 +1598,20 @@
     "exerciseType": "build_sentence",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "Could you please clarify the difference between these two forms?",
+    "wordGlossary": {
+      "не": "not",
+      "могли": "could",
+      "бы": "would",
+      "вы": "you",
+      "уточнить": "clarify",
+      "разницу": "difference",
+      "между": "between",
+      "этими": "these",
+      "двумя": "two",
+      "формами": "forms"
+    }
   },
   {
     "id": "ru-gr-b2-p01",
@@ -1126,7 +1625,16 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "I am systematically deepening my knowledge of the Russian language.",
+    "wordGlossary": {
+      "я": "I",
+      "системно": "systematically",
+      "углубляю": "deepen",
+      "знания": "knowledge",
+      "русского": "Russian",
+      "языка": "language"
+    }
   },
   {
     "id": "ru-gr-b2-p02",
@@ -1140,7 +1648,18 @@
     "exerciseType": "pronunciation",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "Systematic practice has increased my confidence in spoken language.",
+    "wordGlossary": {
+      "системная": "systematic",
+      "практика": "practice",
+      "повысила": "increased",
+      "мою": "my",
+      "уверенность": "confidence",
+      "в": "in",
+      "разговорной": "spoken",
+      "речи": "speech"
+    }
   },
   {
     "id": "ru-gr-b2-c01",
@@ -1161,7 +1680,18 @@
     ],
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "wordGlossary": {
+      "чем": "the",
+      "больше": "more",
+      "я": "I",
+      "читаю": "read",
+      "тем": "the",
+      "легче": "easier",
+      "мне": "I",
+      "даётся": "comes easily",
+      "произношение": "pronunciation"
+    }
   },
   {
     "id": "ru-gr-b2-c02",
@@ -1182,7 +1712,17 @@
     ],
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "wordGlossary": {
+      "я": "I",
+      "системно": "systematically",
+      "углубляю": "deepen",
+      "знания": "knowledge",
+      "о": "about",
+      "временны́х": "tense",
+      "формах": "forms",
+      "глагола": "of the verb"
+    }
   },
   {
     "id": "ru-gr-b2-c03",
@@ -1203,7 +1743,16 @@
     ],
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "wordGlossary": {
+      "не": "not",
+      "обращая": "paying",
+      "внимания": "attention",
+      "на": "to",
+      "ошибки": "mistakes",
+      "трудно": "difficult",
+      "прогрессировать": "to progress"
+    }
   },
   {
     "id": "ru-gr-b2-d01",
@@ -1217,7 +1766,17 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.complex-tenses"
-    ]
+    ],
+    "translation": "The more you practice, the fewer mistakes you make.",
+    "wordGlossary": {
+      "чем": "the",
+      "больше": "more",
+      "практикуешься": "you practice",
+      "тем": "the",
+      "меньше": "fewer",
+      "ошибок": "mistakes",
+      "делаешь": "you make"
+    }
   },
   {
     "id": "ru-gr-b2-d02",
@@ -1231,7 +1790,19 @@
     "exerciseType": "dictation_sentence",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "I appreciate detailed feedback on my written work.",
+    "wordGlossary": {
+      "я": "I",
+      "ценю": "appreciate",
+      "подробную": "detailed",
+      "обратную": "feedback",
+      "связь": "feedback",
+      "по": "on",
+      "моим": "my",
+      "письменным": "written",
+      "работам": "work"
+    }
   },
   {
     "id": "ru-gr-b2-mc01",
@@ -1251,7 +1822,16 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "Yesterday I met her in a cafe.",
+    "wordGlossary": {
+      "вчера": "yesterday",
+      "я": "I",
+      "встретил": "met",
+      "её": "her",
+      "в": "in",
+      "кафе": "cafe"
+    }
   },
   {
     "id": "ru-gr-b2-mc02",
@@ -1271,7 +1851,16 @@
     "exerciseType": "mc_sentence",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "I have never been to Paris.",
+    "wordGlossary": {
+      "я": "I",
+      "никогда": "never",
+      "не": "not",
+      "был": "been",
+      "в": "in",
+      "париже": "Paris"
+    }
   },
   {
     "id": "ru-gr-b2-r01",
@@ -1286,7 +1875,22 @@
     "exerciseType": "roleplay",
     "skills": [
       "russian.grammar.precise-expression"
-    ]
+    ],
+    "translation": "Verb aspect is difficult for me to master because a single action can be expressed in different ways.",
+    "wordGlossary": {
+      "вид": "aspect",
+      "глагола": "of the verb",
+      "мне": "I",
+      "даётся": "comes easily",
+      "трудно": "difficult",
+      "потому": "because",
+      "что": "because",
+      "одно": "single",
+      "действие": "action",
+      "может": "can",
+      "выражаться": "be expressed",
+      "по-разному": "differently"
+    }
   },
   {
     "id": "ru-gr-b2-r02",
@@ -1301,6 +1905,18 @@
     "exerciseType": "roleplay",
     "skills": [
       "russian.grammar.word-order-and-stress"
-    ]
+    ],
+    "translation": "Tell me, please, which of these two sentences sounds more natural?",
+    "wordGlossary": {
+      "скажите": "tell",
+      "пожалуйста": "please",
+      "какое": "which",
+      "из": "of",
+      "этих": "these",
+      "двух": "two",
+      "предложений": "sentences",
+      "звучит": "sounds",
+      "естественнее": "more natural"
+    }
   }
 ]
