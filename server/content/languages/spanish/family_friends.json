@@ -7,7 +7,16 @@
     "correctAnswer": "Tengo dos hermanos y una hermana.",
     "hints": [
       "'Tener' for family members; 'hermanos' (plural) can also mean siblings."
-    ]
+    ],
+    "translation": "I have two brothers and a sister.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "dos": "two",
+      "hermanos": "brothers",
+      "y": "and",
+      "una": "a",
+      "hermana": "sister"
+    }
   },
   {
     "id": "es-fa-2",
@@ -21,7 +30,12 @@
     "acceptedAnswers": [
       "¿Tiene hijos?",
       "¿Tiene usted hijos?"
-    ]
+    ],
+    "translation": "Do you have children?",
+    "wordGlossary": {
+      "tienes": "you have",
+      "hijos": "children"
+    }
   },
   {
     "id": "es-fa-3",
@@ -31,7 +45,16 @@
     "correctAnswer": "Mis padres viven en el campo.",
     "hints": [
       "'El campo' = the countryside."
-    ]
+    ],
+    "translation": "My parents live in the countryside.",
+    "wordGlossary": {
+      "mis": "my",
+      "padres": "parents",
+      "viven": "live",
+      "en": "in",
+      "el": "the",
+      "campo": "countryside"
+    }
   },
   {
     "id": "es-fa-13",
@@ -41,7 +64,15 @@
     "correctAnswer": "Mi abuela tiene setenta años.",
     "hints": [
       "Spanish uses 'tener' + años: she 'has' seventy years."
-    ]
+    ],
+    "translation": "My grandmother is seventy years old.",
+    "wordGlossary": {
+      "mi": "my",
+      "abuela": "grandmother",
+      "tiene": "has",
+      "setenta": "seventy",
+      "años": "years"
+    }
   },
   {
     "id": "es-fa-14",
@@ -52,7 +83,13 @@
     "hints": [
       "Simple yes/no question."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "Is she your sister?",
+    "wordGlossary": {
+      "es": "is",
+      "tu": "your",
+      "hermana": "sister"
+    }
   },
   {
     "id": "es-fa-15",
@@ -62,7 +99,14 @@
     "correctAnswer": "Vivo con mi familia.",
     "hints": [
       "A short, common phrase."
-    ]
+    ],
+    "translation": "I live with my family.",
+    "wordGlossary": {
+      "vivo": "I live",
+      "con": "with",
+      "mi": "my",
+      "familia": "family"
+    }
   },
   {
     "id": "es-fa-16",
@@ -73,7 +117,11 @@
     "hints": [
       "Think of the female relative two generations above you."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "grandmother",
+    "wordGlossary": {
+      "abuela": "grandmother"
+    }
   },
   {
     "id": "es-fa-17",
@@ -86,7 +134,16 @@
     ],
     "acceptedAnswers": [
       "Mi mejor amiga se llama Sam."
-    ]
+    ],
+    "translation": "My best friend is named Sam.",
+    "wordGlossary": {
+      "mi": "my",
+      "mejor": "best",
+      "amigo": "friend",
+      "se": "is",
+      "llama": "named",
+      "sam": "Sam"
+    }
   },
   {
     "id": "es-fa-18",
@@ -96,7 +153,15 @@
     "correctAnswer": "¿Cuántos años tiene tu hermano?",
     "hints": [
       "Use 'how old is' to ask about age."
-    ]
+    ],
+    "translation": "How old is your brother?",
+    "wordGlossary": {
+      "cuántos": "how many",
+      "años": "years",
+      "tiene": "has",
+      "tu": "your",
+      "hermano": "brother"
+    }
   },
   {
     "id": "es-fa-19",
@@ -106,7 +171,17 @@
     "correctAnswer": "Tengo un perro y un gato en casa.",
     "hints": [
       "List two things joined with 'and'."
-    ]
+    ],
+    "translation": "I have a dog and a cat at home.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "un": "a",
+      "perro": "dog",
+      "y": "and",
+      "gato": "cat",
+      "en": "at",
+      "casa": "home"
+    }
   },
   {
     "level": "a1",
@@ -116,7 +191,16 @@
     "hints": [
       "Family routine phrase."
     ],
-    "id": "es-fa-a1-39"
+    "id": "es-fa-a1-39",
+    "translation": "I visit my grandparents on Sundays.",
+    "wordGlossary": {
+      "visito": "I visit",
+      "a": "to",
+      "mis": "my",
+      "abuelos": "grandparents",
+      "los": "on",
+      "domingos": "Sundays"
+    }
   },
   {
     "level": "a1",
@@ -127,7 +211,14 @@
       "Basic family question."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-fa-a1-40"
+    "id": "es-fa-a1-40",
+    "translation": "Do you have brothers or sisters?",
+    "wordGlossary": {
+      "tienes": "you have",
+      "hermanos": "brothers",
+      "o": "or",
+      "hermanas": "sisters"
+    }
   },
   {
     "level": "a1",
@@ -138,7 +229,15 @@
       "Simple description."
     ],
     "exerciseType": "flashcard",
-    "id": "es-fa-a1-41"
+    "id": "es-fa-a1-41",
+    "translation": "My friend is very kind.",
+    "wordGlossary": {
+      "mi": "my",
+      "amigo": "friend",
+      "es": "is",
+      "muy": "very",
+      "amable": "kind"
+    }
   },
   {
     "id": "es-fa-4",
@@ -153,7 +252,17 @@
       "Mi primo se casa la próxima primavera.",
       "Mi prima se casa la próxima primavera.",
       "Mi prima se casará la próxima primavera."
-    ]
+    ],
+    "translation": "My cousin will get married next spring.",
+    "wordGlossary": {
+      "mi": "my",
+      "primo": "cousin",
+      "se": "reflexive marker",
+      "casará": "will marry",
+      "la": "the",
+      "próxima": "next",
+      "primavera": "spring"
+    }
   },
   {
     "id": "es-fa-5",
@@ -163,7 +272,17 @@
     "correctAnswer": "Normalmente nos vemos los fines de semana.",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Normally we see each other on weekends.",
+    "wordGlossary": {
+      "normalmente": "normally",
+      "nos": "each other",
+      "vemos": "we see",
+      "los": "on",
+      "fines": "ends",
+      "de": "of",
+      "semana": "week"
+    }
   },
   {
     "id": "es-fa-6",
@@ -177,7 +296,16 @@
     "acceptedAnswers": [
       "¿Cuánto tiempo hace que os conocéis?",
       "¿Desde cuándo se conocen?"
-    ]
+    ],
+    "translation": "How long have you known each other?",
+    "wordGlossary": {
+      "cuánto": "how much",
+      "tiempo": "time",
+      "hace": "ago",
+      "que": "that",
+      "se": "each other",
+      "conocen": "they know"
+    }
   },
   {
     "id": "es-fa-20",
@@ -187,7 +315,18 @@
     "correctAnswer": "Mis padres se divorciaron cuando tenía diez años.",
     "hints": [
       "'Got divorced' is the past tense phrase."
-    ]
+    ],
+    "translation": "My parents got divorced when I was ten years old.",
+    "wordGlossary": {
+      "mis": "my",
+      "padres": "parents",
+      "se": "reflexive marker",
+      "divorciaron": "they divorced",
+      "cuando": "when",
+      "tenía": "I was",
+      "diez": "ten",
+      "años": "years"
+    }
   },
   {
     "id": "es-fa-21",
@@ -201,7 +340,16 @@
     "acceptedAnswers": [
       "¿Tienes una relación cercana con tus hermanos?",
       "¿Estás muy unida a tus hermanos?"
-    ]
+    ],
+    "translation": "Are you very close to your siblings?",
+    "wordGlossary": {
+      "estás": "you are",
+      "muy": "very",
+      "unido": "close",
+      "a": "to",
+      "tus": "your",
+      "hermanos": "siblings"
+    }
   },
   {
     "id": "es-fa-22",
@@ -214,7 +362,15 @@
     ],
     "acceptedAnswers": [
       "Somos una familia grande: somos siete."
-    ]
+    ],
+    "translation": "We are a large family: there are seven of us.",
+    "wordGlossary": {
+      "somos": "we are",
+      "una": "a",
+      "familia": "family",
+      "numerosa": "large",
+      "siete": "seven"
+    }
   },
   {
     "id": "es-fa-23",
@@ -224,7 +380,21 @@
     "correctAnswer": "Mi amigo se mudó al extranjero para trabajar el año pasado.",
     "hints": [
       "'Moved abroad' means relocated to another country."
-    ]
+    ],
+    "translation": "My friend moved abroad to work last year.",
+    "wordGlossary": {
+      "mi": "my",
+      "amigo": "friend",
+      "se": "reflexive marker",
+      "mudó": "moved",
+      "al": "to the",
+      "extranjero": "abroad",
+      "para": "to",
+      "trabajar": "work",
+      "el": "the",
+      "año": "year",
+      "pasado": "last"
+    }
   },
   {
     "id": "es-fa-24",
@@ -234,7 +404,16 @@
     "correctAnswer": "¿Te llevas bien con tus vecinos?",
     "hints": [
       "'Get on well with' means have a good relationship with."
-    ]
+    ],
+    "translation": "Do you get along well with your neighbors?",
+    "wordGlossary": {
+      "te": "yourself",
+      "llevas": "you carry",
+      "bien": "well",
+      "con": "with",
+      "tus": "your",
+      "vecinos": "neighbors"
+    }
   },
   {
     "id": "es-fa-25",
@@ -247,7 +426,21 @@
     ],
     "acceptedAnswers": [
       "El fin de semana pasado celebramos el ochenta cumpleaños de mi abuelo."
-    ]
+    ],
+    "translation": "We celebrated my grandfather's eightieth birthday last weekend.",
+    "wordGlossary": {
+      "celebramos": "we celebrated",
+      "los": "the",
+      "ochenta": "eighty",
+      "años": "years",
+      "de": "of",
+      "mi": "my",
+      "abuelo": "grandfather",
+      "el": "the",
+      "fin": "end",
+      "semana": "week",
+      "pasado": "last"
+    }
   },
   {
     "id": "es-fa-26",
@@ -257,7 +450,21 @@
     "correctAnswer": "Ella es mi amiga más antigua, nos conocemos desde la escuela.",
     "hints": [
       "'Oldest friend' means the longest friendship, not oldest in age."
-    ]
+    ],
+    "translation": "She is my oldest friend, we have known each other since school.",
+    "wordGlossary": {
+      "ella": "she",
+      "es": "is",
+      "mi": "my",
+      "amiga": "friend",
+      "más": "most",
+      "antigua": "old",
+      "nos": "each other",
+      "conocemos": "we know",
+      "desde": "since",
+      "la": "the",
+      "escuela": "school"
+    }
   },
   {
     "level": "a2",
@@ -267,7 +474,17 @@
     "hints": [
       "Past event sentence."
     ],
-    "id": "es-fa-a2-49"
+    "id": "es-fa-a2-49",
+    "translation": "We celebrated my sister's birthday yesterday.",
+    "wordGlossary": {
+      "celebramos": "we celebrated",
+      "el": "the",
+      "cumpleaños": "birthday",
+      "de": "of",
+      "mi": "my",
+      "hermana": "sister",
+      "ayer": "yesterday"
+    }
   },
   {
     "level": "a2",
@@ -278,7 +495,16 @@
       "Conversation starter."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-fa-a2-50"
+    "id": "es-fa-a2-50",
+    "translation": "How did you meet your best friend?",
+    "wordGlossary": {
+      "cómo": "how",
+      "conociste": "you met",
+      "a": "to",
+      "tu": "your",
+      "mejor": "best",
+      "amigo": "friend"
+    }
   },
   {
     "level": "a2",
@@ -296,7 +522,16 @@
       "Llama",
       "Llamamos",
       "Llamé"
-    ]
+    ],
+    "wordGlossary": {
+      "llamo": "I call",
+      "a": "to",
+      "mis": "my",
+      "padres": "parents",
+      "todas": "all",
+      "las": "the",
+      "noches": "nights"
+    }
   },
   {
     "id": "es-fa-7",
@@ -306,7 +541,22 @@
     "correctAnswer": "Mi hermana y yo no siempre estamos de acuerdo, pero nos apoyamos.",
     "hints": [
       "'See eye to eye' means agree."
-    ]
+    ],
+    "translation": "My sister and I don't always agree, but we support each other.",
+    "wordGlossary": {
+      "mi": "my",
+      "hermana": "sister",
+      "y": "and",
+      "yo": "I",
+      "no": "not",
+      "siempre": "always",
+      "estamos": "we are",
+      "de": "of",
+      "acuerdo": "agreement",
+      "pero": "but",
+      "nos": "each other",
+      "apoyamos": "we support"
+    }
   },
   {
     "id": "es-fa-8",
@@ -316,7 +566,21 @@
     "correctAnswer": "Tenemos una tradición familiar de pasar la Navidad juntos cada año.",
     "hints": [
       "Notice the tense or modal used."
-    ]
+    ],
+    "translation": "We have a family tradition of spending Christmas together every year.",
+    "wordGlossary": {
+      "tenemos": "we have",
+      "una": "a",
+      "tradición": "tradition",
+      "familiar": "family",
+      "de": "of",
+      "pasar": "spending",
+      "la": "the",
+      "navidad": "Christmas",
+      "juntos": "together",
+      "cada": "each",
+      "año": "year"
+    }
   },
   {
     "id": "es-fa-9",
@@ -326,7 +590,17 @@
     "correctAnswer": "¿Cómo era crecer en una familia grande?",
     "hints": [
       "'What was it like' asks about the experience."
-    ]
+    ],
+    "translation": "What was it like growing up in a large family?",
+    "wordGlossary": {
+      "cómo": "how",
+      "era": "was",
+      "crecer": "growing up",
+      "en": "in",
+      "una": "a",
+      "familia": "family",
+      "grande": "large"
+    }
   },
   {
     "id": "es-fa-27",
@@ -336,7 +610,21 @@
     "correctAnswer": "Mi relación con mis padres ha mejorado desde que me mudé.",
     "hints": [
       "Present perfect with 'since' for a change that started at a past point."
-    ]
+    ],
+    "translation": "My relationship with my parents has improved since I moved.",
+    "wordGlossary": {
+      "mi": "my",
+      "relación": "relationship",
+      "con": "with",
+      "mis": "my",
+      "padres": "parents",
+      "ha": "has",
+      "mejorado": "improved",
+      "desde": "since",
+      "que": "that",
+      "me": "myself",
+      "mudé": "moved"
+    }
   },
   {
     "id": "es-fa-28",
@@ -349,7 +637,23 @@
     ],
     "acceptedAnswers": [
       "Trato de mantener el contacto con viejos amigos, incluso cuando estoy muy ocupada."
-    ]
+    ],
+    "translation": "I try to keep in touch with old friends, even when I am very busy.",
+    "wordGlossary": {
+      "trato": "I try",
+      "de": "to",
+      "mantener": "keep",
+      "el": "the",
+      "contacto": "contact",
+      "con": "with",
+      "viejos": "old",
+      "amigos": "friends",
+      "incluso": "even",
+      "cuando": "when",
+      "estoy": "I am",
+      "muy": "very",
+      "ocupado": "busy"
+    }
   },
   {
     "id": "es-fa-29",
@@ -359,7 +663,24 @@
     "correctAnswer": "Mi hermano y yo tenemos personalidades muy diferentes, pero tenemos el mismo sentido del humor.",
     "hints": [
       "Contrast with 'pero'; 'sentido del humor' = sense of humor."
-    ]
+    ],
+    "translation": "My brother and I have very different personalities, but we have the same sense of humor.",
+    "wordGlossary": {
+      "mi": "my",
+      "hermano": "brother",
+      "y": "and",
+      "yo": "I",
+      "tenemos": "we have",
+      "personalidades": "personalities",
+      "muy": "very",
+      "diferentes": "different",
+      "pero": "but",
+      "el": "the",
+      "mismo": "same",
+      "sentido": "sense",
+      "del": "of the",
+      "humor": "humor"
+    }
   },
   {
     "id": "es-fa-30",
@@ -370,7 +691,21 @@
     "hints": [
       "Give a reason that combines distance and schedule."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "We live very far away and it is hard for me to find time with work.",
+    "wordGlossary": {
+      "vivimos": "we live",
+      "muy": "very",
+      "lejos": "far away",
+      "y": "and",
+      "me": "to me",
+      "cuesta": "is hard",
+      "encontrar": "to find",
+      "tiempo": "time",
+      "con": "with",
+      "el": "the",
+      "trabajo": "work"
+    }
   },
   {
     "id": "es-fa-31",
@@ -380,7 +715,23 @@
     "correctAnswer": "Como crecí en un pueblo pequeño, valoro lo unida que es la comunidad.",
     "hints": [
       "'Close-knit' means a tight, supportive community."
-    ]
+    ],
+    "translation": "Since I grew up in a small town, I value how close-knit the community is.",
+    "wordGlossary": {
+      "como": "since",
+      "crecí": "I grew up",
+      "en": "in",
+      "un": "a",
+      "pueblo": "town",
+      "pequeño": "small",
+      "valoro": "I value",
+      "lo": "how",
+      "unida": "close-knit",
+      "que": "that",
+      "es": "is",
+      "la": "the",
+      "comunidad": "community"
+    }
   },
   {
     "id": "es-fa-32",
@@ -390,7 +741,21 @@
     "correctAnswer": "¿Cómo equilibras el tiempo entre tu familia y la vida social?",
     "hints": [
       "'Balance' here means manage both fairly."
-    ]
+    ],
+    "translation": "How do you balance time between your family and social life?",
+    "wordGlossary": {
+      "cómo": "how",
+      "equilibras": "you balance",
+      "el": "the",
+      "tiempo": "time",
+      "entre": "between",
+      "tu": "your",
+      "familia": "family",
+      "y": "and",
+      "la": "the",
+      "vida": "life",
+      "social": "social"
+    }
   },
   {
     "id": "es-fa-33",
@@ -403,7 +768,22 @@
     ],
     "acceptedAnswers": [
       "Nos distanciamos después de la universidad, pero recientemente hemos vuelto a conectar."
-    ]
+    ],
+    "translation": "We drifted apart after college, but recently we reconnected.",
+    "wordGlossary": {
+      "nos": "ourselves",
+      "distanciamos": "we drifted apart",
+      "después": "after",
+      "de": "after",
+      "la": "the",
+      "universidad": "college",
+      "pero": "but",
+      "hace": "ago",
+      "poco": "little",
+      "volvimos": "we returned",
+      "a": "to",
+      "conectar": "connect"
+    }
   },
   {
     "level": "b1",
@@ -413,7 +793,18 @@
     "hints": [
       "B1 relationship statement."
     ],
-    "id": "es-fa-b1-59"
+    "id": "es-fa-b1-59",
+    "translation": "Good friendships require trust and honest communication.",
+    "wordGlossary": {
+      "las": "the",
+      "buenas": "good",
+      "amistades": "friendships",
+      "requieren": "require",
+      "confianza": "trust",
+      "y": "and",
+      "comunicación": "communication",
+      "honesta": "honest"
+    }
   },
   {
     "level": "b1",
@@ -424,7 +815,17 @@
       "Support-oriented question."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-fa-b1-60"
+    "id": "es-fa-b1-60",
+    "translation": "What do you do when a friend needs support?",
+    "wordGlossary": {
+      "qué": "what",
+      "haces": "you do",
+      "cuando": "when",
+      "un": "a",
+      "amigo": "friend",
+      "necesita": "needs",
+      "apoyo": "support"
+    }
   },
   {
     "level": "b1",
@@ -445,7 +846,17 @@
     ],
     "acceptedAnswers": [
       "unidas"
-    ]
+    ],
+    "wordGlossary": {
+      "las": "the",
+      "tradiciones": "traditions",
+      "familiares": "family",
+      "nos": "us",
+      "ayudan": "help",
+      "a": "to",
+      "mantenernos": "keep ourselves",
+      "unidos": "united"
+    }
   },
   {
     "id": "es-fa-10",
@@ -458,7 +869,23 @@
     ],
     "acceptedAnswers": [
       "Las dinámicas dentro de una familia ensamblada pueden ser complejas, pero muy gratificantes."
-    ]
+    ],
+    "translation": "The dynamics within a blended family can be complex, but very rewarding.",
+    "wordGlossary": {
+      "las": "the",
+      "dinámicas": "dynamics",
+      "dentro": "within",
+      "de": "of",
+      "una": "a",
+      "familia": "family",
+      "reconstituida": "blended",
+      "pueden": "can",
+      "ser": "be",
+      "complejas": "complex",
+      "pero": "but",
+      "muy": "very",
+      "gratificantes": "rewarding"
+    }
   },
   {
     "id": "es-fa-11",
@@ -468,7 +895,22 @@
     "correctAnswer": "Me criaron para valorar la lealtad y la honestidad por encima de todo.",
     "hints": [
       "Passive 'was raised' refers to how your parents brought you up."
-    ]
+    ],
+    "translation": "I was raised to value loyalty and honesty above all.",
+    "wordGlossary": {
+      "me": "me",
+      "criaron": "they raised",
+      "para": "to",
+      "valorar": "value",
+      "la": "the",
+      "lealtad": "loyalty",
+      "y": "and",
+      "honestidad": "honesty",
+      "por": "by",
+      "encima": "above",
+      "de": "of",
+      "todo": "everything"
+    }
   },
   {
     "id": "es-fa-12",
@@ -478,7 +920,23 @@
     "correctAnswer": "Las relaciones intergeneracionales dentro de una familia pueden reflejar cambios sociales más amplios.",
     "hints": [
       "'Intergenerational' refers to connections across different generations."
-    ]
+    ],
+    "translation": "Intergenerational relationships within a family can reflect broader social changes.",
+    "wordGlossary": {
+      "las": "the",
+      "relaciones": "relationships",
+      "intergeneracionales": "intergenerational",
+      "dentro": "within",
+      "de": "of",
+      "una": "a",
+      "familia": "family",
+      "pueden": "can",
+      "reflejar": "reflect",
+      "cambios": "changes",
+      "sociales": "social",
+      "más": "more",
+      "amplios": "broad"
+    }
   },
   {
     "id": "es-fa-34",
@@ -489,7 +947,25 @@
     "hints": [
       "'Varies considerably' means differs a lot; 'across cultures' means between different societies."
     ],
-    "culturalNote": "In many Asian and southern European cultures, multi-generational households are the norm, while nuclear families are more common in northern Europe and North America."
+    "culturalNote": "In many Asian and southern European cultures, multi-generational households are the norm, while nuclear families are more common in northern Europe and North America.",
+    "translation": "The expectation that adult children take care of their elderly parents varies considerably among cultures.",
+    "wordGlossary": {
+      "la": "the",
+      "expectativa": "expectation",
+      "de": "that",
+      "que": "that",
+      "los": "the",
+      "hijos": "children",
+      "adultos": "adult",
+      "cuiden": "take care",
+      "sus": "their",
+      "padres": "parents",
+      "mayores": "elderly",
+      "varía": "varies",
+      "considerablemente": "considerably",
+      "entre": "among",
+      "culturas": "cultures"
+    }
   },
   {
     "id": "es-fa-35",
@@ -499,7 +975,22 @@
     "correctAnswer": "Mantener amistades de larga distancia requiere un esfuerzo constante y un compromiso mutuo.",
     "hints": [
       "'Mutual commitment' means both people must put in effort."
-    ]
+    ],
+    "translation": "Maintaining long-distance friendships requires constant effort and mutual commitment.",
+    "wordGlossary": {
+      "mantener": "maintaining",
+      "amistades": "friendships",
+      "de": "of",
+      "larga": "long",
+      "distancia": "distance",
+      "requiere": "requires",
+      "un": "an",
+      "esfuerzo": "effort",
+      "constante": "constant",
+      "y": "and",
+      "compromiso": "commitment",
+      "mutuo": "mutual"
+    }
   },
   {
     "id": "es-fa-36",
@@ -509,7 +1000,22 @@
     "correctAnswer": "La influencia de la crianza en el comportamiento adulto está bien documentada en la psicología.",
     "hints": [
       "'One's upbringing' = how you were raised; 'well-documented' = supported by evidence."
-    ]
+    ],
+    "translation": "The influence of upbringing on adult behavior is well documented in psychology.",
+    "wordGlossary": {
+      "la": "the",
+      "influencia": "influence",
+      "de": "of",
+      "crianza": "upbringing",
+      "en": "on",
+      "el": "the",
+      "comportamiento": "behavior",
+      "adulto": "adult",
+      "está": "is",
+      "bien": "well",
+      "documentada": "documented",
+      "psicología": "in psychology"
+    }
   },
   {
     "id": "es-fa-37",
@@ -519,7 +1025,20 @@
     "correctAnswer": "¿En qué medida crees que la familia forma la identidad individual?",
     "hints": [
       "'To what extent' asks how much or how strongly."
-    ]
+    ],
+    "translation": "To what extent do you think family shapes individual identity?",
+    "wordGlossary": {
+      "en": "in",
+      "qué": "what",
+      "medida": "extent",
+      "crees": "do you think",
+      "que": "that",
+      "la": "the",
+      "familia": "family",
+      "forma": "shapes",
+      "identidad": "identity",
+      "individual": "individual"
+    }
   },
   {
     "id": "es-fa-38",
@@ -529,7 +1048,28 @@
     "correctAnswer": "La familia elegida —la red de amigos que se vuelven como familia— es cada vez más valorada en la vida moderna.",
     "hints": [
       "'Chosen family' refers to close friends who fill a family-like role."
-    ]
+    ],
+    "translation": "Chosen family — the network of friends who become like family — is increasingly valued in modern life.",
+    "wordGlossary": {
+      "la": "the",
+      "familia": "family",
+      "elegida": "chosen",
+      "red": "network",
+      "de": "of",
+      "amigos": "friends",
+      "que": "who",
+      "se": "themselves",
+      "vuelven": "become",
+      "como": "like",
+      "es": "is",
+      "cada": "more and more",
+      "vez": "more and more",
+      "más": "more and more",
+      "valorada": "valued",
+      "en": "in",
+      "vida": "life",
+      "moderna": "modern"
+    }
   },
   {
     "level": "b2",
@@ -539,7 +1079,20 @@
     "hints": [
       "Advanced relationship concept."
     ],
-    "id": "es-fa-b2-69"
+    "id": "es-fa-b2-69",
+    "translation": "Healthy boundaries can strengthen relationships in the long run.",
+    "wordGlossary": {
+      "los": "the",
+      "límites": "boundaries",
+      "saludables": "healthy",
+      "pueden": "can",
+      "fortalecer": "strengthen",
+      "las": "the",
+      "relaciones": "relationships",
+      "a": "to",
+      "largo": "long",
+      "plazo": "term"
+    }
   },
   {
     "level": "b2",
@@ -557,7 +1110,17 @@
       "influye",
       "influyan",
       "influir"
-    ]
+    ],
+    "wordGlossary": {
+      "cómo": "how",
+      "influyen": "influence",
+      "las": "the",
+      "expectativas": "expectations",
+      "familiares": "family",
+      "en": "in",
+      "decisiones": "decisions",
+      "personales": "personal"
+    }
   },
   {
     "level": "b2",
@@ -568,6 +1131,19 @@
       "Nuanced change-over-time sentence."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-fa-b2-71"
+    "id": "es-fa-b2-71",
+    "translation": "Friendships evolve as people's priorities change.",
+    "wordGlossary": {
+      "las": "the",
+      "amistades": "friendships",
+      "evolucionan": "evolve",
+      "a": "to",
+      "medida": "extent",
+      "que": "as",
+      "cambian": "change",
+      "prioridades": "priorities",
+      "de": "of",
+      "personas": "people"
+    }
   }
 ]

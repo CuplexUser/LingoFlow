@@ -395,6 +395,7 @@ so a run that stops can be started again. Try a few first:
 ```bash
 npm run gloss:content -- --lang=spanish --category=food_cooking --dry-run --limit=10
 npm run gloss:content -- --lang=spanish      # one course, then check the diff
+npm run gloss:content -- --lang=spanish --fill   # ask again for words a glossary missed
 npm run lint:content -- --rule=glossary-word-missing
 ```
 

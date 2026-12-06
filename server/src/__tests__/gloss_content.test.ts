@@ -98,3 +98,24 @@ test("new fields use the file's own line endings", () => {
   assert.equal(out.replace(/\r\n/g, "").includes("\n"), false);
   assert.deepEqual(JSON.parse(out)[0].wordGlossary, { hola: "hello" });
 });
+
+test("a word written without its accents still counts, unless two words of the sentence match it", () => {
+  const gloss = cleanGloss(["cuánto", "tiempo", "qué", "que"], {
+    translation: "How long?",
+    words: [
+      { word: "cuanto", gloss: "how much" },
+      { word: "tiempo", gloss: "time" },
+      { word: "que", gloss: "that" }
+    ]
+  });
+  assert.deepEqual(gloss.glossary, { cuánto: "how much", tiempo: "time", que: "that" });
+});
+
+test("a filled glossary replaces the item's old one in place", () => {
+  const raw = '[\n  {\n    "id": "es-1",\n    "wordGlossary": {\n      "tiempo": "time"\n    },\n    "level": "a1"\n  }\n]\n';
+  const out = insertFields(raw, [{ index: 0, glossary: { cuánto: "how much", tiempo: "time" }, replace: true }]);
+  assert.equal(
+    out,
+    '[\n  {\n    "id": "es-1",\n    "wordGlossary": {\n      "cuánto": "how much",\n      "tiempo": "time"\n    },\n    "level": "a1"\n  }\n]\n'
+  );
+});

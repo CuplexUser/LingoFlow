@@ -7,7 +7,13 @@
     "correctAnswer": "¿Cuánto cuesta esto?",
     "hints": [
       "'Cuánto cuesta' = how much does it cost; 'esto' = this (thing)."
-    ]
+    ],
+    "translation": "How much does this cost?",
+    "wordGlossary": {
+      "cuánto": "how much",
+      "cuesta": "costs",
+      "esto": "this"
+    }
   },
   {
     "id": "es-mf-a1-2",
@@ -17,7 +23,14 @@
     "correctAnswer": "No tengo suficiente dinero.",
     "hints": [
       "'Suficiente' goes before the noun; 'no' before the verb."
-    ]
+    ],
+    "translation": "I don't have enough money.",
+    "wordGlossary": {
+      "no": "not",
+      "tengo": "I have",
+      "suficiente": "enough",
+      "dinero": "money"
+    }
   },
   {
     "id": "es-mf-a1-3",
@@ -27,7 +40,14 @@
     "correctAnswer": "¿Puedo pagar con tarjeta?",
     "hints": [
       "Pay 'con tarjeta' or 'en efectivo'."
-    ]
+    ],
+    "translation": "Can I pay with a card?",
+    "wordGlossary": {
+      "puedo": "can I",
+      "pagar": "pay",
+      "con": "with",
+      "tarjeta": "card"
+    }
   },
   {
     "id": "es-mf-a1-4",
@@ -37,7 +57,15 @@
     "correctAnswer": "El precio es demasiado alto.",
     "hints": [
       "Use 'too + adjective' for something excessive."
-    ]
+    ],
+    "translation": "The price is too high.",
+    "wordGlossary": {
+      "el": "the",
+      "precio": "price",
+      "es": "is",
+      "demasiado": "too",
+      "alto": "high"
+    }
   },
   {
     "id": "es-mf-a1-5",
@@ -51,7 +79,12 @@
     "acceptedAnswers": [
       "¿Acepta efectivo?",
       "¿Se puede pagar en efectivo?"
-    ]
+    ],
+    "translation": "Do you accept cash?",
+    "wordGlossary": {
+      "aceptan": "do you accept",
+      "efectivo": "cash"
+    }
   },
   {
     "id": "es-mf-a1-6",
@@ -62,7 +95,13 @@
     "hints": [
       "Different from a credit card."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "debit card",
+    "wordGlossary": {
+      "tarjeta": "card",
+      "de": "of",
+      "débito": "debit"
+    }
   },
   {
     "id": "es-mf-a1-7",
@@ -72,7 +111,15 @@
     "correctAnswer": "Necesito ir al cajero automático.",
     "hints": [
       "An ATM is an automatic cash machine."
-    ]
+    ],
+    "translation": "I need to go to the ATM.",
+    "wordGlossary": {
+      "necesito": "I need",
+      "ir": "to go",
+      "al": "to the",
+      "cajero": "ATM",
+      "automático": "automatic"
+    }
   },
   {
     "id": "es-mf-a1-8",
@@ -86,7 +133,16 @@
     "acceptedAnswers": [
       "Cobro mi sueldo cada mes.",
       "Mi salario se paga cada mes."
-    ]
+    ],
+    "translation": "They pay me my salary every month.",
+    "wordGlossary": {
+      "me": "me",
+      "pagan": "they pay",
+      "el": "the",
+      "sueldo": "salary",
+      "cada": "every",
+      "mes": "month"
+    }
   },
   {
     "id": "es-mf-a1-9",
@@ -100,7 +156,16 @@
     "acceptedAnswers": [
       "¿Me puede dar un recibo, por favor?",
       "¿Me da el tique, por favor?"
-    ]
+    ],
+    "translation": "Can I have the receipt, please?",
+    "wordGlossary": {
+      "me": "to me",
+      "da": "you give",
+      "el": "the",
+      "recibo": "receipt",
+      "por": "please",
+      "favor": "please"
+    }
   },
   {
     "id": "es-mf-a1-10",
@@ -113,7 +178,17 @@
     ],
     "acceptedAnswers": [
       "Ahorro un poco de dinero cada mes."
-    ]
+    ],
+    "translation": "I save a little money every month.",
+    "wordGlossary": {
+      "guardo": "I save",
+      "un": "a",
+      "poco": "little",
+      "de": "of",
+      "dinero": "money",
+      "cada": "every",
+      "mes": "month"
+    }
   },
   {
     "level": "a1",
@@ -123,7 +198,15 @@
     "hints": [
       "Basic finance phrase."
     ],
-    "id": "es-mo-a1-39"
+    "id": "es-mo-a1-39",
+    "translation": "I need to save money this month.",
+    "wordGlossary": {
+      "necesito": "I need",
+      "ahorrar": "to save",
+      "dinero": "money",
+      "este": "this",
+      "mes": "month"
+    }
   },
   {
     "level": "a1",
@@ -134,7 +217,15 @@
       "Price sentence."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-mo-a1-40"
+    "id": "es-mo-a1-40",
+    "translation": "The coffee costs three dollars.",
+    "wordGlossary": {
+      "el": "the",
+      "café": "coffee",
+      "cuesta": "costs",
+      "tres": "three",
+      "dólares": "dollars"
+    }
   },
   {
     "id": "es-mf-a2-1",
@@ -144,7 +235,18 @@
     "correctAnswer": "Tengo una cuenta de ahorros en el banco.",
     "hints": [
       "A savings account earns interest on deposits."
-    ]
+    ],
+    "translation": "I have a savings account at the bank.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "una": "a",
+      "cuenta": "account",
+      "de": "of",
+      "ahorros": "savings",
+      "en": "at",
+      "el": "the",
+      "banco": "bank"
+    }
   },
   {
     "id": "es-mf-a2-2",
@@ -154,7 +256,17 @@
     "correctAnswer": "¿Hay un cargo por usar este servicio?",
     "hints": [
       "'A charge' means a fee or cost."
-    ]
+    ],
+    "translation": "Is there a fee for using this service?",
+    "wordGlossary": {
+      "hay": "is there",
+      "un": "a",
+      "cargo": "fee",
+      "por": "for",
+      "usar": "using",
+      "este": "this",
+      "servicio": "service"
+    }
   },
   {
     "id": "es-mf-a2-3",
@@ -164,7 +276,16 @@
     "correctAnswer": "Gasto demasiado dinero en comer fuera.",
     "hints": [
       "'Spend money on' + noun/gerund."
-    ]
+    ],
+    "translation": "I spend too much money on eating out.",
+    "wordGlossary": {
+      "gasto": "I spend",
+      "demasiado": "too much",
+      "dinero": "money",
+      "en": "on",
+      "comer": "eating",
+      "fuera": "out"
+    }
   },
   {
     "id": "es-mf-a2-4",
@@ -177,7 +298,19 @@
     ],
     "acceptedAnswers": [
       "¿A cuánto está el euro hoy?"
-    ]
+    ],
+    "translation": "What is the current exchange rate for the euro?",
+    "wordGlossary": {
+      "cuál": "what",
+      "es": "is",
+      "el": "the",
+      "tipo": "rate",
+      "de": "of",
+      "cambio": "exchange",
+      "actual": "current",
+      "del": "of the",
+      "euro": "euro"
+    }
   },
   {
     "id": "es-mf-a2-5",
@@ -191,7 +324,18 @@
     "acceptedAnswers": [
       "Transferí el dinero por internet esta mañana.",
       "Esta mañana he hecho la transferencia por internet."
-    ]
+    ],
+    "translation": "I transferred the money online this morning.",
+    "wordGlossary": {
+      "he": "I have",
+      "transferido": "transferred",
+      "el": "the",
+      "dinero": "money",
+      "en": "online",
+      "línea": "online",
+      "esta": "this",
+      "mañana": "morning"
+    }
   },
   {
     "id": "es-mf-a2-6",
@@ -204,7 +348,23 @@
     ],
     "acceptedAnswers": [
       "Mi alquiler sale de mi cuenta el día uno de cada mes."
-    ]
+    ],
+    "translation": "My rent is charged to my account on the first of every month.",
+    "wordGlossary": {
+      "el": "the",
+      "alquiler": "rent",
+      "se": "is",
+      "me": "to me",
+      "carga": "charged",
+      "en": "to",
+      "la": "the",
+      "cuenta": "account",
+      "día": "day",
+      "uno": "one",
+      "de": "of",
+      "cada": "every",
+      "mes": "month"
+    }
   },
   {
     "id": "es-mf-a2-7",
@@ -217,7 +377,14 @@
     ],
     "acceptedAnswers": [
       "¿Puedo poner este pago como débito automático?"
-    ]
+    ],
+    "translation": "Can I set up a direct debit for this payment?",
+    "wordGlossary": {
+      "puedo": "can I",
+      "domiciliar": "set up direct debit for",
+      "este": "this",
+      "pago": "payment"
+    }
   },
   {
     "id": "es-mf-a2-8",
@@ -227,7 +394,17 @@
     "correctAnswer": "Estoy tratando de reducir el gasto innecesario.",
     "hints": [
       "'Cut back on' means reduce."
-    ]
+    ],
+    "translation": "I am trying to reduce unnecessary spending.",
+    "wordGlossary": {
+      "estoy": "I am",
+      "tratando": "trying",
+      "de": "to",
+      "reducir": "reduce",
+      "el": "the",
+      "gasto": "spending",
+      "innecesario": "unnecessary"
+    }
   },
   {
     "id": "es-mf-a2-9",
@@ -240,7 +417,18 @@
     ],
     "acceptedAnswers": [
       "Pedí un préstamo para comprar mi primer auto."
-    ]
+    ],
+    "translation": "I took out a loan to buy my first car.",
+    "wordGlossary": {
+      "pedí": "I requested",
+      "un": "a",
+      "préstamo": "loan",
+      "para": "to",
+      "comprar": "buy",
+      "mi": "my",
+      "primer": "first",
+      "coche": "car"
+    }
   },
   {
     "id": "es-mf-a2-10",
@@ -250,7 +438,17 @@
     "correctAnswer": "¿Necesito pagar algún impuesto sobre este ingreso?",
     "hints": [
       "Income tax is paid on money you earn."
-    ]
+    ],
+    "translation": "Do I need to pay any tax on this income?",
+    "wordGlossary": {
+      "necesito": "do I need",
+      "pagar": "to pay",
+      "algún": "any",
+      "impuesto": "tax",
+      "sobre": "on",
+      "este": "this",
+      "ingreso": "income"
+    }
   },
   {
     "level": "a2",
@@ -263,7 +461,19 @@
     "id": "es-mo-a2-49",
     "acceptedAnswers": [
       "Cada semana fijo un presupuesto para la compra."
-    ]
+    ],
+    "translation": "Every week I set a budget for groceries.",
+    "wordGlossary": {
+      "cada": "every",
+      "semana": "week",
+      "me": "myself",
+      "pongo": "I set",
+      "un": "a",
+      "presupuesto": "budget",
+      "para": "for",
+      "la": "the",
+      "compra": "groceries"
+    }
   },
   {
     "level": "a2",
@@ -274,7 +484,16 @@
       "Past simple for changes."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-mo-a2-50"
+    "id": "es-mo-a2-50",
+    "translation": "My rent increased last year.",
+    "wordGlossary": {
+      "mi": "my",
+      "alquiler": "rent",
+      "aumentó": "increased",
+      "el": "the",
+      "año": "year",
+      "pasado": "last"
+    }
   },
   {
     "level": "a2",
@@ -292,7 +511,14 @@
       "ahorro",
       "gastar",
       "ahorré"
-    ]
+    ],
+    "wordGlossary": {
+      "cuánto": "how much",
+      "debo": "should I",
+      "ahorrar": "save",
+      "cada": "each",
+      "mes": "month"
+    }
   },
   {
     "id": "es-mf-b1-1",
@@ -302,7 +528,22 @@
     "correctAnswer": "Estoy intentando crear un fondo de emergencia que cubra tres meses de gastos.",
     "hints": [
       "'Build up' = accumulate gradually; an emergency fund is money set aside for unexpected costs."
-    ]
+    ],
+    "translation": "I am trying to create an emergency fund that covers three months of expenses.",
+    "wordGlossary": {
+      "estoy": "I am",
+      "intentando": "trying",
+      "crear": "to create",
+      "un": "an",
+      "fondo": "fund",
+      "de": "of",
+      "emergencia": "emergency",
+      "que": "that",
+      "cubra": "covers",
+      "tres": "three",
+      "meses": "months",
+      "gastos": "expenses"
+    }
   },
   {
     "id": "es-mf-b1-2",
@@ -312,7 +553,23 @@
     "correctAnswer": "¿Merece la pena amortizar parte de la hipoteca por adelantado para reducir el plazo?",
     "hints": [
       "'Overpaying' = paying more than the minimum; 'term' = the length of the mortgage."
-    ]
+    ],
+    "translation": "Is it worth paying off part of the mortgage in advance to reduce the term?",
+    "wordGlossary": {
+      "merece": "is worth",
+      "la": "the",
+      "pena": "worth",
+      "amortizar": "paying off",
+      "parte": "part",
+      "de": "of",
+      "hipoteca": "mortgage",
+      "por": "in",
+      "adelantado": "advance",
+      "para": "to",
+      "reducir": "reduce",
+      "el": "the",
+      "plazo": "term"
+    }
   },
   {
     "id": "es-mf-b1-3",
@@ -322,7 +579,23 @@
     "correctAnswer": "Estoy intentando diversificar mis fuentes de ingresos en lugar de depender solo de mi sueldo.",
     "hints": [
       "'Diversify' = spread; 'income streams' = different sources of money."
-    ]
+    ],
+    "translation": "I am trying to diversify my sources of income instead of depending solely on my salary.",
+    "wordGlossary": {
+      "estoy": "I am",
+      "intentando": "trying",
+      "diversificar": "to diversify",
+      "mis": "my",
+      "fuentes": "sources",
+      "de": "of",
+      "ingresos": "income",
+      "en": "instead of",
+      "lugar": "instead of",
+      "depender": "depending",
+      "solo": "solely",
+      "mi": "my",
+      "sueldo": "salary"
+    }
   },
   {
     "id": "es-mf-b1-4",
@@ -332,7 +605,25 @@
     "correctAnswer": "El interés compuesto significa que tus ahorros crecen más rápido cuanto más tiempo los mantienes invertidos.",
     "hints": [
       "'Compound interest' = interest earned on both the original amount and previous interest."
-    ]
+    ],
+    "translation": "Compound interest means your savings grow faster the longer you keep them invested.",
+    "wordGlossary": {
+      "el": "the",
+      "interés": "interest",
+      "compuesto": "compound",
+      "significa": "means",
+      "que": "that",
+      "tus": "your",
+      "ahorros": "savings",
+      "crecen": "grow",
+      "más": "more",
+      "rápido": "fast",
+      "cuanto": "the",
+      "tiempo": "time",
+      "los": "them",
+      "mantienes": "you keep",
+      "invertidos": "invested"
+    }
   },
   {
     "id": "es-mf-b1-5",
@@ -345,7 +636,19 @@
     ],
     "acceptedAnswers": [
       "¿Cuál es la comisión por pago anticipado de este préstamo?"
-    ]
+    ],
+    "translation": "What is the penalty for paying off this loan early?",
+    "wordGlossary": {
+      "cuál": "what",
+      "es": "is",
+      "la": "the",
+      "penalización": "penalty",
+      "por": "for",
+      "amortizar": "paying off",
+      "anticipadamente": "early",
+      "este": "this",
+      "préstamo": "loan"
+    }
   },
   {
     "id": "es-mf-b1-6",
@@ -355,7 +658,23 @@
     "correctAnswer": "Llevo un presupuesto mensual para controlar en qué se me va el dinero.",
     "hints": [
       "'Keep a budget' = maintain a record; 'track' = monitor."
-    ]
+    ],
+    "translation": "I keep a monthly budget to control where my money goes.",
+    "wordGlossary": {
+      "llevo": "I keep",
+      "un": "a",
+      "presupuesto": "budget",
+      "mensual": "monthly",
+      "para": "to",
+      "controlar": "control",
+      "en": "where",
+      "qué": "what",
+      "se": "(reflexive particle)",
+      "me": "my",
+      "va": "goes",
+      "el": "the",
+      "dinero": "money"
+    }
   },
   {
     "id": "es-mf-b1-7",
@@ -365,7 +684,22 @@
     "correctAnswer": "Mis aportaciones al plan de pensiones se descuentan de mi sueldo antes de impuestos.",
     "hints": [
       "'Deducted' = removed; 'before tax' = pre-tax; passive voice here."
-    ]
+    ],
+    "translation": "My contributions to the pension plan are deducted from my salary before taxes.",
+    "wordGlossary": {
+      "mis": "my",
+      "aportaciones": "contributions",
+      "al": "to the",
+      "plan": "plan",
+      "de": "of",
+      "pensiones": "pensions",
+      "se": "are",
+      "descuentan": "deducted",
+      "mi": "my",
+      "sueldo": "salary",
+      "antes": "before",
+      "impuestos": "taxes"
+    }
   },
   {
     "id": "es-mf-b1-8",
@@ -376,7 +710,26 @@
     "hints": [
       "Give a practical, specific strategy."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I prioritized paying off the debt with the highest interest first, while maintaining a small emergency fund.",
+    "wordGlossary": {
+      "prioricé": "I prioritized",
+      "pagar": "paying",
+      "primero": "first",
+      "la": "the",
+      "deuda": "debt",
+      "con": "with",
+      "el": "the",
+      "interés": "interest",
+      "más": "most",
+      "alto": "high",
+      "manteniendo": "maintaining",
+      "un": "a",
+      "pequeño": "small",
+      "fondo": "fund",
+      "de": "of",
+      "emergencia": "emergency"
+    }
   },
   {
     "id": "es-mf-b1-9",
@@ -386,7 +739,20 @@
     "correctAnswer": "Revisé mis suscripciones y cancelé las que no estaba usando.",
     "hints": [
       "'Reviewed' = went through carefully; 'subscriptions' = regular paid services."
-    ]
+    ],
+    "translation": "I reviewed my subscriptions and canceled the ones I wasn't using.",
+    "wordGlossary": {
+      "revisé": "I reviewed",
+      "mis": "my",
+      "suscripciones": "subscriptions",
+      "y": "and",
+      "cancelé": "I canceled",
+      "las": "the ones",
+      "que": "that",
+      "no": "not",
+      "estaba": "was",
+      "usando": "using"
+    }
   },
   {
     "id": "es-mf-b1-10",
@@ -396,7 +762,23 @@
     "correctAnswer": "¿Cuál es la diferencia entre una cuenta de ahorro y un fondo de inversión?",
     "hints": [
       "'Fondo de inversión' = investment fund."
-    ]
+    ],
+    "translation": "What is the difference between a savings account and an investment fund?",
+    "wordGlossary": {
+      "cuál": "what",
+      "es": "is",
+      "la": "the",
+      "diferencia": "difference",
+      "entre": "between",
+      "una": "a",
+      "cuenta": "account",
+      "de": "of",
+      "ahorro": "savings",
+      "y": "and",
+      "un": "an",
+      "fondo": "fund",
+      "inversión": "investment"
+    }
   },
   {
     "level": "b1",
@@ -406,7 +788,17 @@
     "hints": [
       "Purpose clause at B1."
     ],
-    "id": "es-mo-b1-59"
+    "id": "es-mo-b1-59",
+    "translation": "I keep track of my expenses to avoid unnecessary ones.",
+    "wordGlossary": {
+      "controlo": "I control",
+      "mis": "my",
+      "gastos": "expenses",
+      "para": "to",
+      "evitar": "avoid",
+      "los": "the",
+      "innecesarios": "unnecessary ones"
+    }
   },
   {
     "level": "b1",
@@ -420,7 +812,22 @@
     "id": "es-mo-b1-60",
     "acceptedAnswers": [
       "Las tasas de interés afectan a cuánto dinero pide prestado la gente."
-    ]
+    ],
+    "translation": "Interest rates influence how much money people borrow.",
+    "wordGlossary": {
+      "los": "the",
+      "tipos": "types",
+      "de": "of",
+      "interés": "interest",
+      "influyen": "influence",
+      "en": "in",
+      "cuánto": "how much",
+      "dinero": "money",
+      "pide": "asks",
+      "prestado": "borrowed",
+      "la": "the",
+      "gente": "people"
+    }
   },
   {
     "level": "b1",
@@ -441,7 +848,20 @@
     ],
     "acceptedAnswers": [
       "emergencias"
-    ]
+    ],
+    "wordGlossary": {
+      "cuál": "what",
+      "es": "is",
+      "la": "the",
+      "forma": "way",
+      "más": "most",
+      "segura": "safe",
+      "de": "to",
+      "crear": "create",
+      "un": "an",
+      "fondo": "fund",
+      "emergencia": "emergency"
+    }
   },
   {
     "id": "es-mf-b2-1",
@@ -451,7 +871,25 @@
     "correctAnswer": "La correlación entre la alfabetización financiera y la acumulación de riqueza a largo plazo está bien documentada.",
     "hints": [
       "'Correlation' = a relationship between two things; 'wealth accumulation' = building up assets."
-    ]
+    ],
+    "translation": "The correlation between financial literacy and long-term wealth accumulation is well documented.",
+    "wordGlossary": {
+      "la": "the",
+      "correlación": "correlation",
+      "entre": "between",
+      "alfabetización": "literacy",
+      "financiera": "financial",
+      "y": "and",
+      "acumulación": "accumulation",
+      "de": "of",
+      "riqueza": "wealth",
+      "a": "at",
+      "largo": "long",
+      "plazo": "term",
+      "está": "is",
+      "bien": "well",
+      "documentada": "documented"
+    }
   },
   {
     "id": "es-mf-b2-2",
@@ -461,7 +899,24 @@
     "correctAnswer": "¿En qué medida crees que la economía conductual explica la adopción de decisiones financieras irracionales?",
     "hints": [
       "'Economía conductual' (behavioral economics) studies how psychology affects economic choices."
-    ]
+    ],
+    "translation": "To what extent do you think behavioral economics explains the making of irrational financial decisions?",
+    "wordGlossary": {
+      "en": "in",
+      "qué": "what",
+      "medida": "measure",
+      "crees": "you think",
+      "que": "that",
+      "la": "the",
+      "economía": "economics",
+      "conductual": "behavioral",
+      "explica": "explains",
+      "adopción": "adoption",
+      "de": "of",
+      "decisiones": "decisions",
+      "financieras": "financial",
+      "irracionales": "irrational"
+    }
   },
   {
     "id": "es-mf-b2-3",
@@ -471,7 +926,26 @@
     "correctAnswer": "La flexibilización cuantitativa consiste en que los bancos centrales aumentan la oferta monetaria para estimular la actividad económica.",
     "hints": [
       "'Quantitative easing' = QE; a monetary policy tool used in financial crises."
-    ]
+    ],
+    "translation": "Quantitative easing consists of central banks increasing the money supply to stimulate economic activity.",
+    "wordGlossary": {
+      "la": "the",
+      "flexibilización": "easing",
+      "cuantitativa": "quantitative",
+      "consiste": "consists",
+      "en": "in",
+      "que": "that",
+      "los": "the",
+      "bancos": "banks",
+      "centrales": "central",
+      "aumentan": "increase",
+      "oferta": "supply",
+      "monetaria": "monetary",
+      "para": "to",
+      "estimular": "stimulate",
+      "actividad": "activity",
+      "económica": "economic"
+    }
   },
   {
     "id": "es-mf-b2-4",
@@ -481,7 +955,25 @@
     "correctAnswer": "El marco regulatorio que rige la innovación fintech lucha por mantener el ritmo del cambio tecnológico.",
     "hints": [
       "'Fintech' = financial technology; 'regulatory framework' = the rules and laws that govern an area."
-    ]
+    ],
+    "translation": "The regulatory framework governing fintech innovation struggles to keep pace with technological change.",
+    "wordGlossary": {
+      "el": "the",
+      "marco": "framework",
+      "regulatorio": "regulatory",
+      "que": "that",
+      "rige": "governs",
+      "la": "the",
+      "innovación": "innovation",
+      "fintech": "fintech",
+      "lucha": "struggles",
+      "por": "to",
+      "mantener": "maintain",
+      "ritmo": "pace",
+      "del": "of the",
+      "cambio": "change",
+      "tecnológico": "technological"
+    }
   },
   {
     "id": "es-mf-b2-5",
@@ -491,7 +983,26 @@
     "correctAnswer": "Las crisis de la deuda soberana pueden desestabilizar economías regionales enteras si los acreedores pierden confianza.",
     "hints": [
       "'Sovereign debt' = money owed by a government; 'creditors' = those who lend money."
-    ]
+    ],
+    "translation": "Sovereign debt crises can destabilize entire regional economies if creditors lose confidence.",
+    "wordGlossary": {
+      "las": "the",
+      "crisis": "crises",
+      "de": "of",
+      "la": "the",
+      "deuda": "debt",
+      "soberana": "sovereign",
+      "pueden": "can",
+      "desestabilizar": "destabilize",
+      "economías": "economies",
+      "regionales": "regional",
+      "enteras": "entire",
+      "si": "if",
+      "los": "the",
+      "acreedores": "creditors",
+      "pierden": "lose",
+      "confianza": "confidence"
+    }
   },
   {
     "id": "es-mf-b2-6",
@@ -501,7 +1012,21 @@
     "correctAnswer": "¿Qué distingue la inversión en valor de la inversión en crecimiento como estrategias de cartera?",
     "hints": [
       "'Value investing' = buying undervalued assets; 'growth investing' = buying high-growth-potential companies."
-    ]
+    ],
+    "translation": "What distinguishes value investing from growth investing as portfolio strategies?",
+    "wordGlossary": {
+      "qué": "what",
+      "distingue": "distinguishes",
+      "la": "the",
+      "inversión": "investing",
+      "en": "in",
+      "valor": "value",
+      "de": "from",
+      "crecimiento": "growth",
+      "como": "as",
+      "estrategias": "strategies",
+      "cartera": "portfolio"
+    }
   },
   {
     "id": "es-mf-b2-7",
@@ -511,7 +1036,27 @@
     "correctAnswer": "Las presiones inflacionarias han erosionado el poder adquisitivo real, afectando desproporcionadamente a los hogares de bajos ingresos.",
     "hints": [
       "'Real purchasing power' = what money can actually buy; 'disproportionately' = more than one would expect."
-    ]
+    ],
+    "translation": "Inflationary pressures have eroded real purchasing power, disproportionately affecting low-income households.",
+    "wordGlossary": {
+      "las": "the",
+      "presiones": "pressures",
+      "inflacionarias": "inflationary",
+      "han": "have",
+      "erosionado": "eroded",
+      "el": "the",
+      "poder": "power",
+      "adquisitivo": "purchasing",
+      "real": "real",
+      "afectando": "affecting",
+      "desproporcionadamente": "disproportionately",
+      "a": "to",
+      "los": "the",
+      "hogares": "households",
+      "de": "of",
+      "bajos": "low",
+      "ingresos": "income"
+    }
   },
   {
     "id": "es-mf-b2-8",
@@ -522,7 +1067,26 @@
     "hints": [
       "ESG = Environmental, Social, Governance — factors for ethical investing."
     ],
-    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates."
+    "culturalNote": "ESG investing has grown dramatically as large pension funds and sovereign wealth funds incorporate sustainability into their mandates.",
+    "translation": "ESG criteria are increasingly influencing institutional investment decisions across all asset classes.",
+    "wordGlossary": {
+      "los": "the",
+      "criterios": "criteria",
+      "esg": "ESG",
+      "influyen": "influence",
+      "cada": "more and more",
+      "vez": "more and more",
+      "más": "more and more",
+      "en": "in",
+      "las": "the",
+      "decisiones": "decisions",
+      "de": "of",
+      "inversión": "investment",
+      "institucional": "institutional",
+      "todas": "all",
+      "clases": "classes",
+      "activos": "assets"
+    }
   },
   {
     "level": "b2",
@@ -532,7 +1096,24 @@
     "hints": [
       "Formal financial wording."
     ],
-    "id": "es-mo-b2-69"
+    "id": "es-mo-b2-69",
+    "translation": "Long-term financial stability depends on disciplined savings and diversified investments.",
+    "wordGlossary": {
+      "la": "the",
+      "estabilidad": "stability",
+      "financiera": "financial",
+      "a": "at",
+      "largo": "long",
+      "plazo": "term",
+      "depende": "depends",
+      "del": "on the",
+      "ahorro": "savings",
+      "disciplinado": "disciplined",
+      "y": "and",
+      "las": "the",
+      "inversiones": "investments",
+      "diversificadas": "diversified"
+    }
   },
   {
     "level": "b2",
@@ -550,7 +1131,21 @@
       "adquisitiva",
       "adquirir",
       "político"
-    ]
+    ],
+    "wordGlossary": {
+      "la": "the",
+      "inflación": "inflation",
+      "erosiona": "erodes",
+      "el": "the",
+      "poder": "power",
+      "adquisitivo": "purchasing",
+      "cuando": "when",
+      "los": "the",
+      "salarios": "wages",
+      "no": "not",
+      "siguen": "keep",
+      "ritmo": "pace"
+    }
   },
   {
     "level": "b2",
@@ -561,6 +1156,21 @@
       "Policy-level question."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-mo-b2-71"
+    "id": "es-mo-b2-71",
+    "translation": "What policies are most effective to reduce family debt risk?",
+    "wordGlossary": {
+      "qué": "what",
+      "políticas": "policies",
+      "son": "are",
+      "más": "most",
+      "eficaces": "effective",
+      "para": "to",
+      "reducir": "reduce",
+      "el": "the",
+      "riesgo": "risk",
+      "de": "of",
+      "deuda": "debt",
+      "familiar": "family"
+    }
   }
 ]

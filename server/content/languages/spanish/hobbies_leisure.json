@@ -9,7 +9,12 @@
       "Think about a quiet hobby."
     ],
     "exerciseType": "flashcard",
-    "imageUrl": "/images/bookshelf.svg"
+    "imageUrl": "/images/bookshelf.svg",
+    "translation": "to read books",
+    "wordGlossary": {
+      "leer": "to read",
+      "libros": "books"
+    }
   },
   {
     "id": "es-ho-a1-2",
@@ -24,7 +29,12 @@
     "acceptedAnswers": [
       "ir de excursión",
       "ir de caminata"
-    ]
+    ],
+    "translation": "to go hiking",
+    "wordGlossary": {
+      "hacer": "to do",
+      "senderismo": "hiking"
+    }
   },
   {
     "id": "es-ho-a1-3",
@@ -38,7 +48,13 @@
     "exerciseType": "flashcard",
     "acceptedAnswers": [
       "jugar ajedrez"
-    ]
+    ],
+    "translation": "to play chess",
+    "wordGlossary": {
+      "jugar": "to play",
+      "al": "to the",
+      "ajedrez": "chess"
+    }
   },
   {
     "id": "es-ho-a1-4",
@@ -48,7 +64,17 @@
     "correctAnswer": "Me gusta pintar en mi tiempo libre.",
     "hints": [
       "Use 'I like to' to express enjoyment."
-    ]
+    ],
+    "translation": "I like to paint in my free time.",
+    "wordGlossary": {
+      "me": "I like",
+      "gusta": "I like",
+      "pintar": "to paint",
+      "en": "in",
+      "mi": "my",
+      "tiempo": "time",
+      "libre": "free"
+    }
   },
   {
     "id": "es-ho-a1-5",
@@ -62,7 +88,14 @@
     "acceptedAnswers": [
       "Mi pasatiempo es cocinar.",
       "Mi afición es la cocina."
-    ]
+    ],
+    "translation": "My hobby is cooking.",
+    "wordGlossary": {
+      "mi": "my",
+      "hobby": "hobby",
+      "es": "is",
+      "cocinar": "cooking"
+    }
   },
   {
     "id": "es-ho-a1-6",
@@ -77,7 +110,12 @@
       "¿Tienes algún hobby?",
       "¿Tienes algún pasatiempo?",
       "¿Tienes pasatiempos?"
-    ]
+    ],
+    "translation": "Do you have hobbies?",
+    "wordGlossary": {
+      "tienes": "you have",
+      "hobbies": "hobbies"
+    }
   },
   {
     "id": "es-ho-a1-7",
@@ -88,7 +126,11 @@
     "hints": [
       "You move through water with your arms and legs."
     ],
-    "exerciseType": "flashcard"
+    "exerciseType": "flashcard",
+    "translation": "swimming",
+    "wordGlossary": {
+      "natación": "swimming"
+    }
   },
   {
     "id": "es-ho-a1-8",
@@ -98,7 +140,14 @@
     "correctAnswer": "Me encanta escuchar música.",
     "hints": [
       "'Encantar' works like 'gustar' and is followed by an infinitive."
-    ]
+    ],
+    "translation": "I love listening to music.",
+    "wordGlossary": {
+      "me": "I (love)",
+      "encanta": "love",
+      "escuchar": "to listen",
+      "música": "music"
+    }
   },
   {
     "id": "es-ho-a1-9",
@@ -111,7 +160,15 @@
     ],
     "acceptedAnswers": [
       "Juego al fútbol con mis amigos."
-    ]
+    ],
+    "translation": "I play soccer with my friends.",
+    "wordGlossary": {
+      "juego": "I play",
+      "fútbol": "soccer",
+      "con": "with",
+      "mis": "my",
+      "amigos": "friends"
+    }
   },
   {
     "id": "es-ho-a1-10",
@@ -121,7 +178,18 @@
     "correctAnswer": "¿Qué te gusta hacer los fines de semana?",
     "hints": [
       "A friendly question about free time."
-    ]
+    ],
+    "translation": "What do you like to do on the weekends?",
+    "wordGlossary": {
+      "qué": "what",
+      "te": "you (like)",
+      "gusta": "likes",
+      "hacer": "to do",
+      "los": "the",
+      "fines": "ends",
+      "de": "of",
+      "semana": "week"
+    }
   },
   {
     "level": "a1",
@@ -131,7 +199,17 @@
     "hints": [
       "Use 'like' + activity."
     ],
-    "id": "es-ho-a1-39"
+    "id": "es-ho-a1-39",
+    "translation": "I like to paint on the weekends.",
+    "wordGlossary": {
+      "me": "I like",
+      "gusta": "I like",
+      "pintar": "to paint",
+      "los": "the",
+      "fines": "ends",
+      "de": "of",
+      "semana": "week"
+    }
   },
   {
     "level": "a1",
@@ -142,7 +220,16 @@
       "Simple present for habits."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-ho-a1-40"
+    "id": "es-ho-a1-40",
+    "translation": "I play chess with my friend.",
+    "wordGlossary": {
+      "yo": "I",
+      "juego": "play",
+      "ajedrez": "chess",
+      "con": "with",
+      "mi": "my",
+      "amigo": "friend"
+    }
   },
   {
     "level": "a1",
@@ -153,7 +240,14 @@
       "Use 'Do you enjoy...?' for hobbies."
     ],
     "exerciseType": "flashcard",
-    "id": "es-ho-a1-41"
+    "id": "es-ho-a1-41",
+    "translation": "Do you like to read comic books?",
+    "wordGlossary": {
+      "te": "you (like)",
+      "gusta": "likes",
+      "leer": "to read",
+      "cómics": "comic books"
+    }
   },
   {
     "id": "es-ho-a2",
@@ -167,7 +261,18 @@
     "exerciseType": "build_sentence",
     "acceptedAnswers": [
       "Juego tenis los sábados por la mañana."
-    ]
+    ],
+    "translation": "I play tennis on Saturday mornings.",
+    "wordGlossary": {
+      "juego": "I play",
+      "al": "to the",
+      "tenis": "tennis",
+      "los": "the",
+      "sábados": "Saturdays",
+      "por": "in",
+      "la": "the",
+      "mañana": "morning"
+    }
   },
   {
     "id": "es-ho-a2-2",
@@ -178,7 +283,14 @@
     "hints": [
       "A simple leisure routine."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I watch movies at home.",
+    "wordGlossary": {
+      "veo": "I watch",
+      "películas": "movies",
+      "en": "at",
+      "casa": "home"
+    }
   },
   {
     "id": "es-ho-a2-3",
@@ -189,7 +301,14 @@
     "hints": [
       "A short activity sentence."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I swim in the pool.",
+    "wordGlossary": {
+      "nado": "I swim",
+      "en": "in",
+      "la": "the",
+      "piscina": "pool"
+    }
   },
   {
     "id": "es-ho-a2-4",
@@ -202,7 +321,18 @@
     ],
     "acceptedAnswers": [
       "He estado aprendiendo a tocar la guitarra durante seis meses."
-    ]
+    ],
+    "translation": "I have been learning to play the guitar for six months.",
+    "wordGlossary": {
+      "llevo": "I have been",
+      "seis": "six",
+      "meses": "months",
+      "aprendiendo": "learning",
+      "a": "to",
+      "tocar": "play",
+      "la": "the",
+      "guitarra": "guitar"
+    }
   },
   {
     "id": "es-ho-a2-5",
@@ -216,7 +346,15 @@
     "acceptedAnswers": [
       "¿Con qué frecuencia montas en bici?",
       "¿Con qué frecuencia sales en bicicleta?"
-    ]
+    ],
+    "translation": "How often do you go out on a bike?",
+    "wordGlossary": {
+      "cada": "every",
+      "cuánto": "how often",
+      "sales": "you go out",
+      "en": "on",
+      "bici": "bike"
+    }
   },
   {
     "id": "es-ho-a2-6",
@@ -229,7 +367,20 @@
     ],
     "acceptedAnswers": [
       "Me uní a un club de lectura el año pasado."
-    ]
+    ],
+    "translation": "Last year I joined a book club.",
+    "wordGlossary": {
+      "el": "the",
+      "año": "year",
+      "pasado": "last",
+      "me": "myself",
+      "uní": "I joined",
+      "a": "to",
+      "un": "a",
+      "club": "club",
+      "de": "of",
+      "lectura": "reading"
+    }
   },
   {
     "id": "es-ho-a2-7",
@@ -239,7 +390,16 @@
     "correctAnswer": "Mi hobby favorito es la fotografía.",
     "hints": [
       "State your preference with 'my favorite'."
-    ]
+    ],
+    "translation": "My favorite hobby is photography.",
+    "wordGlossary": {
+      "mi": "my",
+      "hobby": "hobby",
+      "favorito": "favorite",
+      "es": "is",
+      "la": "the",
+      "fotografía": "photography"
+    }
   },
   {
     "id": "es-ho-a2-8",
@@ -252,7 +412,16 @@
     ],
     "acceptedAnswers": [
       "¿Has probado alguna vez a escalar?"
-    ]
+    ],
+    "translation": "Have you ever tried rock climbing?",
+    "wordGlossary": {
+      "alguna": "some",
+      "vez": "time",
+      "has": "you have",
+      "probado": "tried",
+      "la": "the",
+      "escalada": "climbing"
+    }
   },
   {
     "id": "es-ho-a2-9",
@@ -262,7 +431,17 @@
     "correctAnswer": "Me gusta hornear los fines de semana.",
     "hints": [
       "'Me gusta' + infinitive; 'hornear' = to bake."
-    ]
+    ],
+    "translation": "I like to bake on the weekends.",
+    "wordGlossary": {
+      "me": "I like",
+      "gusta": "I like",
+      "hornear": "to bake",
+      "los": "the",
+      "fines": "ends",
+      "de": "of",
+      "semana": "week"
+    }
   },
   {
     "id": "es-ho-a2-10",
@@ -272,7 +451,17 @@
     "correctAnswer": "Empecé a correr para mantenerme en forma.",
     "hints": [
       "'To keep fit' expresses purpose."
-    ]
+    ],
+    "translation": "I started running to keep myself in shape.",
+    "wordGlossary": {
+      "empecé": "I started",
+      "a": "to",
+      "correr": "run",
+      "para": "to",
+      "mantenerme": "keep myself",
+      "en": "in",
+      "forma": "shape"
+    }
   },
   {
     "level": "a2",
@@ -282,7 +471,17 @@
     "hints": [
       "Past simple for finished past actions."
     ],
-    "id": "es-ho-a2-49"
+    "id": "es-ho-a2-49",
+    "translation": "I started learning photography last year.",
+    "wordGlossary": {
+      "empecé": "I started",
+      "a": "to",
+      "aprender": "learn",
+      "fotografía": "photography",
+      "el": "the",
+      "año": "year",
+      "pasado": "last"
+    }
   },
   {
     "level": "a2",
@@ -293,7 +492,15 @@
       "Use 'by + -ing' for method."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-ho-a2-50"
+    "id": "es-ho-a2-50",
+    "translation": "Normally I relax by listening to music.",
+    "wordGlossary": {
+      "normalmente": "normally",
+      "me": "myself",
+      "relajo": "I relax",
+      "escuchando": "listening",
+      "música": "music"
+    }
   },
   {
     "level": "a2",
@@ -311,7 +518,17 @@
       "estresado",
       "descanso",
       "estresar"
-    ]
+    ],
+    "wordGlossary": {
+      "qué": "what",
+      "pasatiempo": "hobby",
+      "te": "you",
+      "ayuda": "helps",
+      "a": "to",
+      "reducir": "reduce",
+      "el": "the",
+      "estrés": "stress"
+    }
   },
   {
     "id": "es-ho-b1",
@@ -322,7 +539,16 @@
     "hints": [
       "Mention two leisure activities."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "Normally I paint or go for a run.",
+    "wordGlossary": {
+      "normalmente": "normally",
+      "pinto": "I paint",
+      "o": "or",
+      "voy": "I go",
+      "a": "to",
+      "correr": "run"
+    }
   },
   {
     "id": "es-ho-b1-2",
@@ -333,7 +559,17 @@
     "hints": [
       "A friendly, natural answer."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I meet up with friends and we play something.",
+    "wordGlossary": {
+      "quedo": "I meet",
+      "con": "with",
+      "amigos": "friends",
+      "y": "and",
+      "jugamos": "we play",
+      "a": "at",
+      "algo": "something"
+    }
   },
   {
     "id": "es-ho-b1-3",
@@ -347,7 +583,15 @@
     "exerciseType": "roleplay",
     "acceptedAnswers": [
       "Sí, a veces juego al fútbol."
-    ]
+    ],
+    "translation": "Yes, sometimes I play soccer.",
+    "wordGlossary": {
+      "sí": "yes",
+      "a": "sometimes",
+      "veces": "sometimes",
+      "juego": "I play",
+      "fútbol": "soccer"
+    }
   },
   {
     "id": "es-ho-b1-4",
@@ -357,7 +601,25 @@
     "correctAnswer": "Me parece que la jardinería es una buena forma de desconectar después de un día estresante.",
     "hints": [
       "'I find that' introduces a personal observation; 'unwind' means relax."
-    ]
+    ],
+    "translation": "I feel that gardening is a good way to disconnect after a stressful day.",
+    "wordGlossary": {
+      "me": "to me",
+      "parece": "it seems",
+      "que": "that",
+      "la": "the",
+      "jardinería": "gardening",
+      "es": "is",
+      "una": "a",
+      "buena": "good",
+      "forma": "way",
+      "de": "to",
+      "desconectar": "disconnect",
+      "después": "after",
+      "un": "a",
+      "día": "day",
+      "estresante": "stressful"
+    }
   },
   {
     "id": "es-ho-b1-5",
@@ -367,7 +629,21 @@
     "correctAnswer": "Hace poco empecé con la cerámica y me resulta muy terapéutica.",
     "hints": [
       "'Taken up' means started a new hobby; 'therapeutic' means calming and healing."
-    ]
+    ],
+    "translation": "I recently started ceramics and I find it very therapeutic.",
+    "wordGlossary": {
+      "hace": "ago",
+      "poco": "little",
+      "empecé": "I started",
+      "con": "with",
+      "la": "the",
+      "cerámica": "ceramics",
+      "y": "and",
+      "me": "to me",
+      "resulta": "I find it",
+      "muy": "very",
+      "terapéutica": "therapeutic"
+    }
   },
   {
     "id": "es-ho-b1-6",
@@ -380,7 +656,18 @@
     ],
     "acceptedAnswers": [
       "¿Qué haces para desconectar cuando te sientes abrumada?"
-    ]
+    ],
+    "translation": "What do you do to disconnect when you feel overwhelmed?",
+    "wordGlossary": {
+      "qué": "what",
+      "haces": "you do",
+      "para": "to",
+      "desconectar": "disconnect",
+      "cuando": "when",
+      "te": "you",
+      "sientes": "feel",
+      "abrumado": "overwhelmed"
+    }
   },
   {
     "id": "es-ho-b1-7",
@@ -393,7 +680,23 @@
     ],
     "acceptedAnswers": [
       "Aunque no soy muy competitiva, disfruto del lado social de los deportes de equipo."
-    ]
+    ],
+    "translation": "Although I am not very competitive, I enjoy the social side of team sports.",
+    "wordGlossary": {
+      "aunque": "although",
+      "no": "not",
+      "soy": "I am",
+      "muy": "very",
+      "competitivo": "competitive",
+      "disfruto": "I enjoy",
+      "del": "of the",
+      "lado": "side",
+      "social": "social",
+      "de": "of",
+      "los": "the",
+      "deportes": "sports",
+      "equipo": "team"
+    }
   },
   {
     "id": "es-ho-b1-8",
@@ -403,7 +706,22 @@
     "correctAnswer": "Llevo años queriendo empezar con el yoga, pero nunca lo he conseguido.",
     "hints": [
       "'Been meaning to' = intended to but not done; 'get into' = start doing regularly."
-    ]
+    ],
+    "translation": "I've been wanting to start yoga for years, but I've never managed to do it.",
+    "wordGlossary": {
+      "llevo": "I have been",
+      "años": "years",
+      "queriendo": "wanting",
+      "empezar": "to start",
+      "con": "with",
+      "el": "the",
+      "yoga": "yoga",
+      "pero": "but",
+      "nunca": "never",
+      "lo": "it",
+      "he": "have",
+      "conseguido": "managed"
+    }
   },
   {
     "id": "es-ho-b1-9",
@@ -413,7 +731,24 @@
     "correctAnswer": "Viajar no es solo un pasatiempo para mí: es una manera de ampliar mi perspectiva.",
     "hints": [
       "'Not just... but' contrasts a simple description with a deeper meaning."
-    ]
+    ],
+    "translation": "Traveling is not just a pastime for me: it is a way to broaden my perspective.",
+    "wordGlossary": {
+      "viajar": "traveling",
+      "no": "not",
+      "es": "is",
+      "solo": "just",
+      "un": "a",
+      "pasatiempo": "pastime",
+      "para": "for",
+      "mí": "me",
+      "una": "a",
+      "manera": "way",
+      "de": "to",
+      "ampliar": "broaden",
+      "mi": "my",
+      "perspectiva": "perspective"
+    }
   },
   {
     "id": "es-ho-b1-10",
@@ -423,7 +758,26 @@
     "correctAnswer": "Llevo un tiempo entrenando para una media maratón y me resulta exigente y gratificante a la vez.",
     "hints": [
       "'Both... and...' links two contrasting qualities."
-    ]
+    ],
+    "translation": "I've been training for a half marathon for a while and I find it demanding and rewarding at the same time.",
+    "wordGlossary": {
+      "llevo": "I have been",
+      "un": "a",
+      "tiempo": "while",
+      "entrenando": "training",
+      "para": "for",
+      "una": "a",
+      "media": "half",
+      "maratón": "marathon",
+      "y": "and",
+      "me": "to me",
+      "resulta": "I find it",
+      "exigente": "demanding",
+      "gratificante": "rewarding",
+      "a": "at the same time",
+      "la": "at the same time",
+      "vez": "at the same time"
+    }
   },
   {
     "level": "b1",
@@ -436,7 +790,23 @@
     "id": "es-ho-b1-59",
     "acceptedAnswers": [
       "Me uní a un club de lectura local para conocer gente nueva."
-    ]
+    ],
+    "translation": "I joined a neighborhood reading club to meet new people.",
+    "wordGlossary": {
+      "me": "myself",
+      "uní": "I joined",
+      "a": "to",
+      "un": "a",
+      "club": "club",
+      "de": "of",
+      "lectura": "reading",
+      "del": "of the",
+      "barrio": "neighborhood",
+      "para": "to",
+      "conocer": "meet",
+      "gente": "people",
+      "nueva": "new"
+    }
   },
   {
     "level": "b1",
@@ -447,7 +817,20 @@
       "Use sequence in storytelling."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-ho-b1-60"
+    "id": "es-ho-b1-60",
+    "translation": "My main hobby changed after I moved to the city.",
+    "wordGlossary": {
+      "mi": "my",
+      "hobby": "hobby",
+      "principal": "main",
+      "cambió": "changed",
+      "después": "after",
+      "de": "after",
+      "mudarme": "moving",
+      "a": "to",
+      "la": "the",
+      "ciudad": "city"
+    }
   },
   {
     "level": "b1",
@@ -468,7 +851,17 @@
     ],
     "acceptedAnswers": [
       "motivada"
-    ]
+    ],
+    "wordGlossary": {
+      "cómo": "how",
+      "te": "yourself",
+      "mantienes": "stay",
+      "motivado": "motivated",
+      "cuando": "when",
+      "practicas": "practice",
+      "tu": "your",
+      "pasatiempo": "hobby"
+    }
   },
   {
     "id": "es-ho-b2",
@@ -479,7 +872,22 @@
     "hints": [
       "'Perderse en' = to lose yourself in."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Nothing helps me disconnect as much as getting lost in a good book.",
+    "wordGlossary": {
+      "nada": "nothing",
+      "me": "me",
+      "ayuda": "helps",
+      "a": "to",
+      "desconectar": "disconnect",
+      "tanto": "as much",
+      "como": "as",
+      "perderme": "getting lost",
+      "en": "in",
+      "un": "a",
+      "buen": "good",
+      "libro": "book"
+    }
   },
   {
     "id": "es-ho-b2-2",
@@ -493,7 +901,22 @@
     "exerciseType": "pronunciation",
     "acceptedAnswers": [
       "Procuro practicar la guitarra todos los días, por muy ocupada que esté."
-    ]
+    ],
+    "translation": "I try to practice the guitar every day, no matter how busy I am.",
+    "wordGlossary": {
+      "procuro": "I try",
+      "practicar": "to practice",
+      "la": "the",
+      "guitarra": "guitar",
+      "todos": "every",
+      "los": "the",
+      "días": "days",
+      "por": "however",
+      "muy": "very",
+      "ocupado": "busy",
+      "que": "that",
+      "esté": "I am"
+    }
   },
   {
     "id": "es-ho-b2-3",
@@ -504,7 +927,20 @@
     "hints": [
       "'Me cuesta' + infinitive = I struggle to."
     ],
-    "exerciseType": "pronunciation"
+    "exerciseType": "pronunciation",
+    "translation": "Painting allows me to express things that I find hard to put into words.",
+    "wordGlossary": {
+      "pintar": "painting",
+      "me": "me",
+      "permite": "allows",
+      "expresar": "to express",
+      "cosas": "things",
+      "que": "that",
+      "cuesta": "is hard",
+      "poner": "to put",
+      "en": "into",
+      "palabras": "words"
+    }
   },
   {
     "id": "es-ho-b2-4",
@@ -514,7 +950,28 @@
     "correctAnswer": "El tiempo de ocio se ha convertido en un concepto cada vez más cuestionado en la era de la conectividad constante.",
     "hints": [
       "'Contested concept' means something whose meaning is debated; 'connectivity' = being always online."
-    ]
+    ],
+    "translation": "Leisure time has become an increasingly questioned concept in the era of constant connectivity.",
+    "wordGlossary": {
+      "el": "the",
+      "tiempo": "time",
+      "de": "of",
+      "ocio": "leisure",
+      "se": "itself",
+      "ha": "has",
+      "convertido": "become",
+      "en": "into",
+      "un": "a",
+      "concepto": "concept",
+      "cada": "more and more",
+      "vez": "more and more",
+      "más": "more and more",
+      "cuestionado": "questioned",
+      "la": "the",
+      "era": "era",
+      "conectividad": "connectivity",
+      "constante": "constant"
+    }
   },
   {
     "id": "es-ho-b2-5",
@@ -524,7 +981,25 @@
     "correctAnswer": "Siempre me han atraído las actividades solitarias; quizá por eso acabé dedicándome a la escritura.",
     "hints": [
       "'Drawn to' means attracted to; 'gravitated towards' means naturally moved towards."
-    ]
+    ],
+    "translation": "I've always been drawn to solitary activities; perhaps that's why I ended up dedicating myself to writing.",
+    "wordGlossary": {
+      "siempre": "always",
+      "me": "me",
+      "han": "have",
+      "atraído": "drawn",
+      "las": "the",
+      "actividades": "activities",
+      "solitarias": "solitary",
+      "quizá": "perhaps",
+      "por": "that's why",
+      "eso": "that's why",
+      "acabé": "I ended up",
+      "dedicándome": "dedicating myself",
+      "a": "to",
+      "la": "the",
+      "escritura": "writing"
+    }
   },
   {
     "id": "es-ho-b2-6",
@@ -534,7 +1009,23 @@
     "correctAnswer": "¿Crees que los hobbies dicen algo fundamental sobre el carácter de una persona?",
     "hints": [
       "'Fundamental' means basic or essential; invite a nuanced discussion."
-    ]
+    ],
+    "translation": "Do you think hobbies say something fundamental about a person's character?",
+    "wordGlossary": {
+      "crees": "you think",
+      "que": "that",
+      "los": "the",
+      "hobbies": "hobbies",
+      "dicen": "say",
+      "algo": "something",
+      "fundamental": "fundamental",
+      "sobre": "about",
+      "el": "the",
+      "carácter": "character",
+      "de": "of",
+      "una": "a",
+      "persona": "person"
+    }
   },
   {
     "id": "es-ho-b2-7",
@@ -545,7 +1036,28 @@
     "hints": [
       "'Yield' here means produce; 'spectacular' means impressive."
     ],
-    "culturalNote": "Amateur astronomers have made significant contributions to science, including the discovery of new comets and variable stars."
+    "culturalNote": "Amateur astronomers have made significant contributions to science, including the discovery of new comets and variable stars.",
+    "translation": "Amateur astronomy requires patience, precision, and a willingness to accept that most nights will not yield anything spectacular.",
+    "wordGlossary": {
+      "la": "the",
+      "astronomía": "astronomy",
+      "amateur": "amateur",
+      "exige": "requires",
+      "paciencia": "patience",
+      "precisión": "precision",
+      "y": "and",
+      "voluntad": "willingness",
+      "de": "to",
+      "aceptar": "accept",
+      "que": "that",
+      "mayoría": "majority",
+      "las": "the",
+      "noches": "nights",
+      "no": "not",
+      "dará": "will yield",
+      "nada": "anything",
+      "espectacular": "spectacular"
+    }
   },
   {
     "id": "es-ho-b2-8",
@@ -555,7 +1067,26 @@
     "correctAnswer": "La diferencia entre un hobby y una pasión está en hasta qué punto define tu identidad.",
     "hints": [
       "'Lies in' means is found in or depends on; 'sense of self' is your identity."
-    ]
+    ],
+    "translation": "The difference between a hobby and a passion lies in the extent to which it defines your identity.",
+    "wordGlossary": {
+      "la": "the",
+      "diferencia": "difference",
+      "entre": "between",
+      "un": "a",
+      "hobby": "hobby",
+      "y": "and",
+      "una": "a",
+      "pasión": "passion",
+      "está": "lies",
+      "en": "in",
+      "hasta": "to",
+      "qué": "what",
+      "punto": "extent",
+      "define": "defines",
+      "tu": "your",
+      "identidad": "identity"
+    }
   },
   {
     "level": "b2",
@@ -565,7 +1096,19 @@
     "hints": [
       "Abstract nouns are common at B2."
     ],
-    "id": "es-ho-b2-69"
+    "id": "es-ho-b2-69",
+    "translation": "Leisure activities improve my focus and creativity.",
+    "wordGlossary": {
+      "las": "the",
+      "actividades": "activities",
+      "de": "of",
+      "ocio": "leisure",
+      "mejoran": "improve",
+      "mi": "my",
+      "enfoque": "focus",
+      "y": "and",
+      "creatividad": "creativity"
+    }
   },
   {
     "level": "b2",
@@ -583,7 +1126,21 @@
       "interactuar",
       "aislamiento",
       "interactivo"
-    ]
+    ],
+    "wordGlossary": {
+      "prefiero": "I prefer",
+      "pasatiempos": "pastimes",
+      "que": "that",
+      "combinen": "combine",
+      "la": "the",
+      "interacción": "interaction",
+      "social": "social",
+      "con": "with",
+      "el": "the",
+      "desarrollo": "development",
+      "de": "of",
+      "habilidades": "skills"
+    }
   },
   {
     "level": "b2",
@@ -594,6 +1151,18 @@
       "Formal discussion prompt."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-ho-b2-71"
+    "id": "es-ho-b2-71",
+    "translation": "To what extent should hobbies be oriented toward goals?",
+    "wordGlossary": {
+      "en": "to",
+      "qué": "what",
+      "medida": "extent",
+      "deben": "should",
+      "orientarse": "be oriented",
+      "los": "the",
+      "hobbies": "hobbies",
+      "hacia": "toward",
+      "objetivos": "goals"
+    }
   }
 ]

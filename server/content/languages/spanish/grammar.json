@@ -12,7 +12,12 @@
       "Ella es maestra.",
       "Es profesora.",
       "Ella es profesora."
-    ]
+    ],
+    "translation": "She is a teacher.",
+    "wordGlossary": {
+      "es": "is",
+      "maestra": "teacher"
+    }
   },
   {
     "id": "es-gr-2",
@@ -26,7 +31,13 @@
     "acceptedAnswers": [
       "Ellos son mis amigos.",
       "Son mis amigas."
-    ]
+    ],
+    "translation": "They are my friends.",
+    "wordGlossary": {
+      "son": "are",
+      "mis": "my",
+      "amigos": "friends"
+    }
   },
   {
     "id": "es-gr-3",
@@ -36,7 +47,15 @@
     "correctAnswer": "No me gusta el café.",
     "hints": [
       "Put 'no' before 'me gusta'."
-    ]
+    ],
+    "translation": "I don't like coffee.",
+    "wordGlossary": {
+      "no": "not",
+      "me": "I like",
+      "gusta": "I like",
+      "el": "the",
+      "café": "coffee"
+    }
   },
   {
     "id": "es-gr-13",
@@ -46,7 +65,12 @@
     "correctAnswer": "Somos estudiantes.",
     "hints": [
       "'Somos' = we are (ser)."
-    ]
+    ],
+    "translation": "We are students.",
+    "wordGlossary": {
+      "somos": "we are",
+      "estudiantes": "students"
+    }
   },
   {
     "id": "es-gr-14",
@@ -64,7 +88,15 @@
       "estudio",
       "estudias",
       "estudian"
-    ]
+    ],
+    "wordGlossary": {
+      "él": "he",
+      "estudia": "studies",
+      "inglés": "English",
+      "todos": "every",
+      "los": "the",
+      "días": "days"
+    }
   },
   {
     "id": "es-gr-15",
@@ -77,7 +109,16 @@
     ],
     "acceptedAnswers": [
       "Hay un libro en la mesa."
-    ]
+    ],
+    "translation": "There is a book on the table.",
+    "wordGlossary": {
+      "hay": "there is",
+      "un": "a",
+      "libro": "book",
+      "sobre": "on",
+      "la": "the",
+      "mesa": "table"
+    }
   },
   {
     "id": "es-gr-16",
@@ -87,7 +128,14 @@
     "correctAnswer": "¿Te gusta el té?",
     "hints": [
       "Spanish has no auxiliary 'do': use 'gustar' with the thing liked as the subject."
-    ]
+    ],
+    "translation": "Do you like tea?",
+    "wordGlossary": {
+      "te": "you (like)",
+      "gusta": "likes",
+      "el": "the",
+      "té": "tea"
+    }
   },
   {
     "id": "es-gr-17",
@@ -105,7 +153,13 @@
       "una",
       "unos",
       "unas"
-    ]
+    ],
+    "wordGlossary": {
+      "ella": "she",
+      "tiene": "has",
+      "un": "an",
+      "paraguas": "umbrella"
+    }
   },
   {
     "id": "es-gr-18",
@@ -116,7 +170,13 @@
     "hints": [
       "'Estar' for temporary states; 'no' before the verb. Female speaker: cansada."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I am not tired.",
+    "wordGlossary": {
+      "no": "not",
+      "estoy": "am",
+      "cansado": "tired"
+    }
   },
   {
     "id": "es-gr-19",
@@ -126,7 +186,14 @@
     "correctAnswer": "Los gatos están durmiendo.",
     "hints": [
       "'Estar' + gerund for an action in progress."
-    ]
+    ],
+    "translation": "The cats are sleeping.",
+    "wordGlossary": {
+      "los": "the",
+      "gatos": "cats",
+      "están": "are",
+      "durmiendo": "sleeping"
+    }
   },
   {
     "level": "a1",
@@ -140,7 +207,17 @@
     "acceptedAnswers": [
       "Ella va a la escuela todos los días.",
       "Va al colegio todos los días."
-    ]
+    ],
+    "translation": "He goes to school every day.",
+    "wordGlossary": {
+      "va": "goes",
+      "a": "to",
+      "la": "the",
+      "escuela": "school",
+      "todos": "every",
+      "los": "the",
+      "días": "days"
+    }
   },
   {
     "level": "a1",
@@ -155,7 +232,12 @@
     "acceptedAnswers": [
       "Están felices.",
       "Están contentos."
-    ]
+    ],
+    "translation": "They are happy.",
+    "wordGlossary": {
+      "son": "are",
+      "felices": "happy"
+    }
   },
   {
     "level": "a1",
@@ -166,7 +248,14 @@
       "Grammar-check question."
     ],
     "exerciseType": "flashcard",
-    "id": "es-gr-a1-41"
+    "id": "es-gr-a1-41",
+    "translation": "Is this sentence correct?",
+    "wordGlossary": {
+      "esta": "this",
+      "frase": "sentence",
+      "es": "is",
+      "correcta": "correct"
+    }
   },
   {
     "id": "es-gr-4",
@@ -179,7 +268,14 @@
     ],
     "acceptedAnswers": [
       "Ayer fui al supermercado."
-    ]
+    ],
+    "translation": "I went to the supermarket yesterday.",
+    "wordGlossary": {
+      "fui": "I went",
+      "al": "to the",
+      "supermercado": "supermarket",
+      "ayer": "yesterday"
+    }
   },
   {
     "id": "es-gr-5",
@@ -193,7 +289,14 @@
     "acceptedAnswers": [
       "Ha estado esperando una hora.",
       "Hace una hora que espera."
-    ]
+    ],
+    "translation": "He has been waiting for an hour.",
+    "wordGlossary": {
+      "lleva": "has been",
+      "una": "an",
+      "hora": "hour",
+      "esperando": "waiting"
+    }
   },
   {
     "id": "es-gr-6",
@@ -203,7 +306,15 @@
     "correctAnswer": "Si llueve, nos quedaremos dentro.",
     "hints": [
       "'Si' + present, then the future in the main clause."
-    ]
+    ],
+    "translation": "If it rains, we will stay inside.",
+    "wordGlossary": {
+      "si": "if",
+      "llueve": "it rains",
+      "nos": "ourselves",
+      "quedaremos": "we will stay",
+      "dentro": "inside"
+    }
   },
   {
     "id": "es-gr-20",
@@ -221,7 +332,15 @@
       "iba",
       "voy",
       "fue"
-    ]
+    ],
+    "wordGlossary": {
+      "el": "the",
+      "sábado": "Saturday",
+      "pasado": "last",
+      "fui": "I went",
+      "al": "to the",
+      "cine": "cinema"
+    }
   },
   {
     "id": "es-gr-21",
@@ -234,7 +353,18 @@
     ],
     "acceptedAnswers": [
       "Trabajaba a las siete de la mañana."
-    ]
+    ],
+    "translation": "I was working at seven in the morning.",
+    "wordGlossary": {
+      "estaba": "I was",
+      "trabajando": "working",
+      "a": "at",
+      "las": "the",
+      "siete": "seven",
+      "de": "of",
+      "la": "the",
+      "mañana": "morning"
+    }
   },
   {
     "id": "es-gr-22",
@@ -248,7 +378,15 @@
     "acceptedAnswers": [
       "Vivimos aquí desde hace cinco años.",
       "Hemos vivido aquí durante cinco años."
-    ]
+    ],
+    "translation": "We have been living here for five years.",
+    "wordGlossary": {
+      "llevamos": "we have been",
+      "cinco": "five",
+      "años": "years",
+      "viviendo": "living",
+      "aquí": "here"
+    }
   },
   {
     "id": "es-gr-23",
@@ -266,7 +404,17 @@
       "menos",
       "tan",
       "muy"
-    ]
+    ],
+    "wordGlossary": {
+      "este": "this",
+      "libro": "book",
+      "es": "is",
+      "más": "more",
+      "interesante": "interesting",
+      "que": "than",
+      "el": "the",
+      "otro": "other"
+    }
   },
   {
     "id": "es-gr-24",
@@ -276,7 +424,14 @@
     "correctAnswer": "¿Has estado en París?",
     "hints": [
       "Present perfect: haber + participle ('estado')."
-    ]
+    ],
+    "translation": "Have you been to Paris?",
+    "wordGlossary": {
+      "has": "you have",
+      "estado": "been",
+      "en": "in",
+      "parís": "Paris"
+    }
   },
   {
     "id": "es-gr-25",
@@ -289,7 +444,17 @@
     ],
     "acceptedAnswers": [
       "Tocaba el piano cuando era joven."
-    ]
+    ],
+    "translation": "I used to play the piano when I was young.",
+    "wordGlossary": {
+      "solía": "used to",
+      "tocar": "play",
+      "el": "the",
+      "piano": "piano",
+      "cuando": "when",
+      "era": "I was",
+      "joven": "young"
+    }
   },
   {
     "id": "es-gr-26",
@@ -303,7 +468,14 @@
     "acceptedAnswers": [
       "Deberías tomar más agua.",
       "Debería beber más agua."
-    ]
+    ],
+    "translation": "You should drink more water.",
+    "wordGlossary": {
+      "deberías": "you should",
+      "beber": "drink",
+      "más": "more",
+      "agua": "water"
+    }
   },
   {
     "level": "a2",
@@ -317,7 +489,15 @@
     "acceptedAnswers": [
       "Vivo aquí desde hace dos años.",
       "He vivido aquí durante dos años."
-    ]
+    ],
+    "translation": "I have been living here for two years.",
+    "wordGlossary": {
+      "llevo": "I have been",
+      "dos": "two",
+      "años": "years",
+      "viviendo": "living",
+      "aquí": "here"
+    }
   },
   {
     "level": "a2",
@@ -328,7 +508,16 @@
       "First conditional pattern."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-gr-a2-50"
+    "id": "es-gr-a2-50",
+    "translation": "If it rains, we will stay at home.",
+    "wordGlossary": {
+      "si": "if",
+      "llueve": "it rains",
+      "nos": "ourselves",
+      "quedaremos": "we will stay",
+      "en": "at",
+      "casa": "home"
+    }
   },
   {
     "level": "a2",
@@ -346,7 +535,14 @@
       "mucho",
       "muchas",
       "mucha"
-    ]
+    ],
+    "wordGlossary": {
+      "tengo": "I have",
+      "muchos": "many",
+      "amigos": "friends",
+      "en": "in",
+      "madrid": "Madrid"
+    }
   },
   {
     "id": "es-gr-7",
@@ -356,7 +552,18 @@
     "correctAnswer": "Si tuviera más tiempo, aprendería un tercer idioma.",
     "hints": [
       "'Si' + imperfect subjunctive, then the conditional."
-    ]
+    ],
+    "translation": "If I had more time, I would learn a third language.",
+    "wordGlossary": {
+      "si": "if",
+      "tuviera": "I had",
+      "más": "more",
+      "tiempo": "time",
+      "aprendería": "I would learn",
+      "un": "a",
+      "tercer": "third",
+      "idioma": "language"
+    }
   },
   {
     "id": "es-gr-8",
@@ -366,7 +573,17 @@
     "correctAnswer": "Para cuando llegue, habremos terminado la cena.",
     "hints": [
       "'Para cuando' + present subjunctive; future perfect in the main clause."
-    ]
+    ],
+    "translation": "By the time he arrives, we will have finished dinner.",
+    "wordGlossary": {
+      "para": "by",
+      "cuando": "when",
+      "llegue": "he arrives",
+      "habremos": "we will have",
+      "terminado": "finished",
+      "la": "the",
+      "cena": "dinner"
+    }
   },
   {
     "id": "es-gr-9",
@@ -376,7 +593,17 @@
     "correctAnswer": "A pesar de sentirse cansada, siguió trabajando.",
     "hints": [
       "'A pesar de' + infinitive."
-    ]
+    ],
+    "translation": "Despite feeling tired, she continued working.",
+    "wordGlossary": {
+      "a": "despite",
+      "pesar": "despite",
+      "de": "despite",
+      "sentirse": "feeling",
+      "cansada": "tired",
+      "siguió": "she continued",
+      "trabajando": "working"
+    }
   },
   {
     "id": "es-gr-27",
@@ -394,7 +621,18 @@
       "era",
       "es",
       "estuvo"
-    ]
+    ],
+    "wordGlossary": {
+      "el": "the",
+      "informe": "report",
+      "fue": "was",
+      "escrito": "written",
+      "por": "by",
+      "equipo": "team",
+      "la": "the",
+      "semana": "week",
+      "pasada": "last"
+    }
   },
   {
     "id": "es-gr-28",
@@ -404,7 +642,19 @@
     "correctAnswer": "Me dijo que ya había enviado el correo electrónico.",
     "hints": [
       "Pluperfect 'había enviado' in reported speech."
-    ]
+    ],
+    "translation": "He told me that he had already sent the email.",
+    "wordGlossary": {
+      "me": "to me",
+      "dijo": "he told",
+      "que": "that",
+      "ya": "already",
+      "había": "had",
+      "enviado": "sent",
+      "el": "the",
+      "correo": "mail",
+      "electrónico": "electronic"
+    }
   },
   {
     "id": "es-gr-29",
@@ -418,7 +668,17 @@
     "acceptedAnswers": [
       "Ojalá tuviera más tiempo para practicar.",
       "Desearía tener más tiempo para practicar."
-    ]
+    ],
+    "translation": "I would like to have more time to practice.",
+    "wordGlossary": {
+      "me": "I would like",
+      "gustaría": "I would like",
+      "tener": "to have",
+      "más": "more",
+      "tiempo": "time",
+      "para": "to",
+      "practicar": "practice"
+    }
   },
   {
     "id": "es-gr-30",
@@ -431,7 +691,21 @@
     ],
     "acceptedAnswers": [
       "No solo ganó la carrera, sino que también rompió el récord."
-    ]
+    ],
+    "translation": "Not only did she win the race, but she also broke the record.",
+    "wordGlossary": {
+      "no": "not",
+      "solo": "only",
+      "ganó": "won",
+      "la": "the",
+      "carrera": "race",
+      "sino": "but",
+      "que": "that",
+      "también": "also",
+      "batió": "broke",
+      "el": "the",
+      "récord": "record"
+    }
   },
   {
     "id": "es-gr-31",
@@ -444,7 +718,15 @@
     ],
     "acceptedAnswers": [
       "Está acostumbrada a despertarse temprano."
-    ]
+    ],
+    "translation": "She is used to getting up early.",
+    "wordGlossary": {
+      "está": "she is",
+      "acostumbrada": "used",
+      "a": "to",
+      "levantarse": "getting up",
+      "temprano": "early"
+    }
   },
   {
     "id": "es-gr-32",
@@ -454,7 +736,20 @@
     "correctAnswer": "La reunión fue cancelada debido a las malas condiciones meteorológicas.",
     "hints": [
       "'Owing to' is a formal way of saying 'because of'."
-    ]
+    ],
+    "translation": "The meeting was canceled due to bad weather conditions.",
+    "wordGlossary": {
+      "la": "the",
+      "reunión": "meeting",
+      "fue": "was",
+      "cancelada": "canceled",
+      "debido": "due",
+      "a": "to",
+      "las": "the",
+      "malas": "bad",
+      "condiciones": "conditions",
+      "meteorológicas": "weather"
+    }
   },
   {
     "id": "es-gr-33",
@@ -472,7 +767,17 @@
       "quien",
       "cual",
       "cuyo"
-    ]
+    ],
+    "wordGlossary": {
+      "la": "the",
+      "persona": "person",
+      "que": "who",
+      "llamó": "called",
+      "no": "not",
+      "dejó": "left",
+      "ningún": "any",
+      "mensaje": "message"
+    }
   },
   {
     "level": "b1",
@@ -482,7 +787,16 @@
     "hints": [
       "Use past form after 'wish' for present unreal situations."
     ],
-    "id": "es-gr-b1-59"
+    "id": "es-gr-b1-59",
+    "translation": "I wish I had more time to practice.",
+    "wordGlossary": {
+      "ojalá": "I wish",
+      "tuviera": "I had",
+      "más": "more",
+      "tiempo": "time",
+      "para": "to",
+      "practicar": "practice"
+    }
   },
   {
     "level": "b1",
@@ -496,7 +810,17 @@
     "id": "es-gr-b1-60",
     "acceptedAnswers": [
       "El informe que me enviaste fue muy útil."
-    ]
+    ],
+    "translation": "The report you sent was very useful.",
+    "wordGlossary": {
+      "el": "the",
+      "informe": "report",
+      "que": "that",
+      "enviaste": "you sent",
+      "fue": "was",
+      "muy": "very",
+      "útil": "useful"
+    }
   },
   {
     "level": "b1",
@@ -514,7 +838,15 @@
       "activa",
       "pasivo",
       "pasar"
-    ]
+    ],
+    "wordGlossary": {
+      "cuándo": "when",
+      "debería": "should I",
+      "usar": "use",
+      "la": "the",
+      "voz": "voice",
+      "pasiva": "passive"
+    }
   },
   {
     "id": "es-gr-10",
@@ -527,7 +859,22 @@
     ],
     "acceptedAnswers": [
       "De haber sabido lo del retraso, habría cogido un tren más temprano."
-    ]
+    ],
+    "translation": "If I had known about the delay, I would have taken an earlier train.",
+    "wordGlossary": {
+      "si": "if",
+      "hubiera": "had",
+      "sabido": "known",
+      "lo": "the",
+      "del": "of the",
+      "retraso": "delay",
+      "habría": "would have",
+      "tomado": "taken",
+      "un": "a",
+      "tren": "train",
+      "más": "more",
+      "temprano": "early"
+    }
   },
   {
     "id": "es-gr-11",
@@ -541,7 +888,18 @@
     "acceptedAnswers": [
       "Raramente he visto tanta atención al detalle.",
       "Rara vez he visto tanta atención al detalle."
-    ]
+    ],
+    "translation": "Rarely have I seen such attention to detail.",
+    "wordGlossary": {
+      "pocas": "few",
+      "veces": "times",
+      "he": "have",
+      "visto": "seen",
+      "tanta": "such",
+      "atención": "attention",
+      "al": "to the",
+      "detalle": "detail"
+    }
   },
   {
     "id": "es-gr-12",
@@ -551,7 +909,22 @@
     "correctAnswer": "La propuesta, que se había redactado durante varios meses, fue finalmente rechazada.",
     "hints": [
       "Non-defining relative clause between commas; past perfect, then the passive with 'ser'."
-    ]
+    ],
+    "translation": "The proposal, which had been drafted for several months, was finally rejected.",
+    "wordGlossary": {
+      "la": "the",
+      "propuesta": "proposal",
+      "que": "which",
+      "se": "was",
+      "había": "had",
+      "redactado": "drafted",
+      "durante": "during",
+      "varios": "several",
+      "meses": "months",
+      "fue": "was",
+      "finalmente": "finally",
+      "rechazada": "rejected"
+    }
   },
   {
     "id": "es-gr-34",
@@ -565,7 +938,16 @@
     "acceptedAnswers": [
       "Nada más llegar ella, empezó la reunión.",
       "Apenas llegó, empezó la reunión."
-    ]
+    ],
+    "translation": "As soon as he arrived, the meeting began.",
+    "wordGlossary": {
+      "en": "as soon as",
+      "cuanto": "as soon as",
+      "llegó": "he arrived",
+      "empezó": "began",
+      "la": "the",
+      "reunión": "meeting"
+    }
   },
   {
     "id": "es-gr-35",
@@ -578,7 +960,20 @@
     ],
     "acceptedAnswers": [
       "Es hora de abordar las cuestiones estructurales subyacentes."
-    ]
+    ],
+    "translation": "It is about time we addressed the underlying structural problems.",
+    "wordGlossary": {
+      "ya": "already",
+      "es": "is",
+      "hora": "time",
+      "de": "of",
+      "que": "that",
+      "abordemos": "we address",
+      "los": "the",
+      "problemas": "problems",
+      "estructurales": "structural",
+      "fondo": "depth"
+    }
   },
   {
     "id": "es-gr-36",
@@ -599,7 +994,17 @@
     ],
     "acceptedAnswers": [
       "ser analizados"
-    ]
+    ],
+    "wordGlossary": {
+      "los": "the",
+      "datos": "data",
+      "deben": "must",
+      "analizarse": "be analyzed",
+      "antes": "before",
+      "de": "before",
+      "sacar": "drawing",
+      "conclusiones": "conclusions"
+    }
   },
   {
     "id": "es-gr-37",
@@ -609,7 +1014,20 @@
     "correctAnswer": "Si se presentara, sería una candidata sólida para el puesto.",
     "hints": [
       "'Si' + imperfect subjunctive; 'presentarse' = to apply (for a job)."
-    ]
+    ],
+    "translation": "If she were to run, she would be a strong candidate for the position.",
+    "wordGlossary": {
+      "si": "if",
+      "se": "herself",
+      "presentara": "were to present",
+      "sería": "would be",
+      "una": "a",
+      "candidata": "candidate",
+      "sólida": "strong",
+      "para": "for",
+      "el": "the",
+      "puesto": "position"
+    }
   },
   {
     "id": "es-gr-38",
@@ -622,7 +1040,15 @@
     ],
     "acceptedAnswers": [
       "Cuanto más practicas, con más fluidez hablas."
-    ]
+    ],
+    "translation": "The more you practice, the more fluency you gain.",
+    "wordGlossary": {
+      "cuanto": "the",
+      "más": "more",
+      "practicas": "you practice",
+      "fluidez": "fluency",
+      "ganas": "you gain"
+    }
   },
   {
     "level": "b2",
@@ -632,7 +1058,21 @@
     "hints": [
       "Pluperfect subjunctive + conditional perfect; 'prepararse' is reflexive."
     ],
-    "id": "es-gr-b2-69"
+    "id": "es-gr-b2-69",
+    "translation": "If I had known earlier, I would have prepared differently.",
+    "wordGlossary": {
+      "si": "if",
+      "lo": "it",
+      "hubiera": "had",
+      "sabido": "known",
+      "antes": "earlier",
+      "me": "myself",
+      "habría": "would have",
+      "preparado": "prepared",
+      "de": "in",
+      "otra": "another",
+      "manera": "way"
+    }
   },
   {
     "level": "b2",
@@ -650,7 +1090,20 @@
       "pero",
       "si no",
       "sin"
-    ]
+    ],
+    "wordGlossary": {
+      "no": "not",
+      "solo": "only",
+      "terminó": "finished",
+      "a": "on",
+      "tiempo": "time",
+      "sino": "but",
+      "que": "that",
+      "también": "also",
+      "mejoró": "improved",
+      "el": "the",
+      "borrador": "draft"
+    }
   },
   {
     "level": "b2",
@@ -661,6 +1114,20 @@
       "Advanced grammar awareness question."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-gr-b2-71"
+    "id": "es-gr-b2-71",
+    "translation": "Yes. How does the emphasis change when we put a phrase at the beginning?",
+    "wordGlossary": {
+      "sí": "yes",
+      "cómo": "how",
+      "cambia": "changes",
+      "el": "the",
+      "énfasis": "emphasis",
+      "cuando": "when",
+      "ponemos": "we put",
+      "una": "a",
+      "frase": "phrase",
+      "al": "at the",
+      "principio": "beginning"
+    }
   }
 ]

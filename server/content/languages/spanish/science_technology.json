@@ -12,7 +12,11 @@
     "acceptedAnswers": [
       "computadora",
       "computador"
-    ]
+    ],
+    "translation": "computer",
+    "wordGlossary": {
+      "ordenador": "computer"
+    }
   },
   {
     "id": "es-st-a1-2",
@@ -22,7 +26,16 @@
     "correctAnswer": "Uso mi teléfono todos los días.",
     "hints": [
       "A very common modern habit."
-    ]
+    ],
+    "translation": "I use my phone every day.",
+    "wordGlossary": {
+      "uso": "I use",
+      "mi": "my",
+      "teléfono": "phone",
+      "todos": "all",
+      "los": "the",
+      "días": "days"
+    }
   },
   {
     "id": "es-st-a1-3",
@@ -32,7 +45,13 @@
     "correctAnswer": "¿Hay Wi-Fi aquí?",
     "hints": [
       "A very useful modern question."
-    ]
+    ],
+    "translation": "Is there Wi-Fi here?",
+    "wordGlossary": {
+      "hay": "there is",
+      "wi-fi": "Wi-Fi",
+      "aquí": "here"
+    }
   },
   {
     "id": "es-st-a1-4",
@@ -46,7 +65,17 @@
     "acceptedAnswers": [
       "Me quedé sin batería en el teléfono.",
       "Mi teléfono se quedó sin batería."
-    ]
+    ],
+    "translation": "My phone has run out of battery.",
+    "wordGlossary": {
+      "mi": "my",
+      "móvil": "phone",
+      "se": "itself",
+      "ha": "has",
+      "quedado": "remained",
+      "sin": "without",
+      "batería": "battery"
+    }
   },
   {
     "id": "es-st-a1-5",
@@ -56,7 +85,15 @@
     "correctAnswer": "¿Puedo cargar mi teléfono aquí?",
     "hints": [
       "A practical everyday request."
-    ]
+    ],
+    "translation": "Can I charge my phone here?",
+    "wordGlossary": {
+      "puedo": "I can",
+      "cargar": "charge",
+      "mi": "my",
+      "teléfono": "phone",
+      "aquí": "here"
+    }
   },
   {
     "id": "es-st-a1-6",
@@ -72,7 +109,11 @@
       "laptop",
       "ordenador portátil",
       "computadora portátil"
-    ]
+    ],
+    "translation": "laptop",
+    "wordGlossary": {
+      "portátil": "laptop"
+    }
   },
   {
     "id": "es-st-a1-7",
@@ -85,7 +126,15 @@
     ],
     "acceptedAnswers": [
       "Mando correos por trabajo."
-    ]
+    ],
+    "translation": "I send emails for work.",
+    "wordGlossary": {
+      "envío": "I send",
+      "correos": "mails",
+      "electrónicos": "electronic",
+      "por": "for",
+      "trabajo": "work"
+    }
   },
   {
     "id": "es-st-a1-8",
@@ -95,7 +144,16 @@
     "correctAnswer": "¿Cuál es la contraseña del wifi?",
     "hints": [
       "A very common modern question."
-    ]
+    ],
+    "translation": "What is the wifi password?",
+    "wordGlossary": {
+      "cuál": "which",
+      "es": "is",
+      "la": "the",
+      "contraseña": "password",
+      "del": "of the",
+      "wifi": "wifi"
+    }
   },
   {
     "id": "es-st-a1-9",
@@ -105,7 +163,14 @@
     "correctAnswer": "Veo videos en línea.",
     "hints": [
       "A simple statement about digital habits."
-    ]
+    ],
+    "translation": "I watch videos online.",
+    "wordGlossary": {
+      "veo": "I watch",
+      "videos": "videos",
+      "en": "in",
+      "línea": "line"
+    }
   },
   {
     "id": "es-st-a1-10",
@@ -115,7 +180,17 @@
     "correctAnswer": "Mi conexión a Internet es muy lenta.",
     "hints": [
       "A common frustration with technology."
-    ]
+    ],
+    "translation": "My internet connection is very slow.",
+    "wordGlossary": {
+      "mi": "my",
+      "conexión": "connection",
+      "a": "to",
+      "internet": "Internet",
+      "es": "is",
+      "muy": "very",
+      "lenta": "slow"
+    }
   },
   {
     "level": "a1",
@@ -125,7 +200,17 @@
     "hints": [
       "Simple technology usage sentence."
     ],
-    "id": "es-sc-a1-39"
+    "id": "es-sc-a1-39",
+    "translation": "I use my phone to learn new words.",
+    "wordGlossary": {
+      "uso": "I use",
+      "mi": "my",
+      "teléfono": "phone",
+      "para": "to",
+      "aprender": "learn",
+      "nuevas": "new",
+      "palabras": "words"
+    }
   },
   {
     "level": "a1",
@@ -136,7 +221,15 @@
       "Basic descriptive statement."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-sc-a1-40"
+    "id": "es-sc-a1-40",
+    "translation": "The computer is very fast.",
+    "wordGlossary": {
+      "el": "the",
+      "ordenador": "computer",
+      "es": "is",
+      "muy": "very",
+      "rápido": "fast"
+    }
   },
   {
     "level": "a1",
@@ -147,7 +240,14 @@
       "Everyday tech question."
     ],
     "exerciseType": "flashcard",
-    "id": "es-sc-a1-41"
+    "id": "es-sc-a1-41",
+    "translation": "How do you charge this device?",
+    "wordGlossary": {
+      "cómo": "how",
+      "cargas": "you charge",
+      "este": "this",
+      "dispositivo": "device"
+    }
   },
   {
     "id": "es-st-a2",
@@ -157,7 +257,17 @@
     "correctAnswer": "Actualicé el software en mi portátil anoche.",
     "hints": [
       "Simple past for a completed action."
-    ]
+    ],
+    "translation": "I updated the software on my laptop last night.",
+    "wordGlossary": {
+      "actualicé": "I updated",
+      "el": "the",
+      "software": "software",
+      "en": "on",
+      "mi": "my",
+      "portátil": "laptop",
+      "anoche": "last night"
+    }
   },
   {
     "id": "es-st-a2-2",
@@ -170,7 +280,14 @@
     ],
     "acceptedAnswers": [
       "¿Cómo cambio mi contraseña?"
-    ]
+    ],
+    "translation": "How do I reset my password?",
+    "wordGlossary": {
+      "cómo": "how",
+      "restablezco": "I reset",
+      "mi": "my",
+      "contraseña": "password"
+    }
   },
   {
     "id": "es-st-a2-3",
@@ -183,7 +300,20 @@
     ],
     "acceptedAnswers": [
       "Respaldé mis archivos en la nube."
-    ]
+    ],
+    "translation": "I made a backup of my files in the cloud.",
+    "wordGlossary": {
+      "hice": "I made",
+      "una": "a",
+      "copia": "copy",
+      "de": "of",
+      "seguridad": "security",
+      "mis": "my",
+      "archivos": "files",
+      "en": "in",
+      "la": "the",
+      "nube": "cloud"
+    }
   },
   {
     "id": "es-st-a2-4",
@@ -193,7 +323,24 @@
     "correctAnswer": "Uso una aplicación de videollamada para estar en contacto con mi familia en el extranjero.",
     "hints": [
       "'Stay in touch' = maintain contact."
-    ]
+    ],
+    "translation": "I use a video call app to stay in touch with my family abroad.",
+    "wordGlossary": {
+      "uso": "I use",
+      "una": "a",
+      "aplicación": "application",
+      "de": "of",
+      "videollamada": "video call",
+      "para": "to",
+      "estar": "to be",
+      "en": "in",
+      "contacto": "contact",
+      "con": "with",
+      "mi": "my",
+      "familia": "family",
+      "el": "the",
+      "extranjero": "abroad"
+    }
   },
   {
     "id": "es-st-a2-5",
@@ -203,7 +350,16 @@
     "correctAnswer": "¿Este teléfono tiene una buena cámara?",
     "hints": [
       "Yes/no question with 'does it have'."
-    ]
+    ],
+    "translation": "Does this phone have a good camera?",
+    "wordGlossary": {
+      "este": "this",
+      "teléfono": "phone",
+      "tiene": "has",
+      "una": "a",
+      "buena": "good",
+      "cámara": "camera"
+    }
   },
   {
     "id": "es-st-a2-6",
@@ -213,7 +369,18 @@
     "correctAnswer": "Borré la aplicación porque estaba usando demasiado almacenamiento.",
     "hints": [
       "'Deleted' = removed; 'storage' = space for files."
-    ]
+    ],
+    "translation": "I deleted the app because it was using too much storage.",
+    "wordGlossary": {
+      "borré": "I deleted",
+      "la": "the",
+      "aplicación": "application",
+      "porque": "because",
+      "estaba": "was",
+      "usando": "using",
+      "demasiado": "too much",
+      "almacenamiento": "storage"
+    }
   },
   {
     "id": "es-st-a2-7",
@@ -223,7 +390,23 @@
     "correctAnswer": "Los científicos han descubierto una nueva especie de insectos en la selva tropical.",
     "hints": [
       "Present perfect for recent scientific news."
-    ]
+    ],
+    "translation": "Scientists have discovered a new species of insects in the tropical rainforest.",
+    "wordGlossary": {
+      "los": "the",
+      "científicos": "scientists",
+      "han": "have",
+      "descubierto": "discovered",
+      "una": "a",
+      "nueva": "new",
+      "especie": "species",
+      "de": "of",
+      "insectos": "insects",
+      "en": "in",
+      "la": "the",
+      "selva": "jungle",
+      "tropical": "tropical"
+    }
   },
   {
     "id": "es-st-a2-8",
@@ -236,7 +419,17 @@
     ],
     "acceptedAnswers": [
       "¿Cómo activo la autenticación de dos factores?"
-    ]
+    ],
+    "translation": "How do I activate two-step authentication?",
+    "wordGlossary": {
+      "cómo": "how",
+      "activo": "I activate",
+      "la": "the",
+      "autenticación": "authentication",
+      "en": "in",
+      "dos": "two",
+      "pasos": "steps"
+    }
   },
   {
     "id": "es-st-a2-9",
@@ -249,7 +442,17 @@
     ],
     "acceptedAnswers": [
       "Configuré un recordatorio automático en mi móvil."
-    ]
+    ],
+    "translation": "I scheduled an automatic reminder on my phone.",
+    "wordGlossary": {
+      "programé": "I scheduled",
+      "un": "an",
+      "recordatorio": "reminder",
+      "automático": "automatic",
+      "en": "on",
+      "mi": "my",
+      "teléfono": "phone"
+    }
   },
   {
     "id": "es-st-a2-10",
@@ -259,7 +462,16 @@
     "correctAnswer": "Prefiero leer libros físicos a libros electrónicos.",
     "hints": [
       "'Prefer X to Y' for comparing two things."
-    ]
+    ],
+    "translation": "I prefer reading physical books to electronic books.",
+    "wordGlossary": {
+      "prefiero": "I prefer",
+      "leer": "to read",
+      "libros": "books",
+      "físicos": "physical",
+      "a": "to",
+      "electrónicos": "electronic"
+    }
   },
   {
     "level": "a2",
@@ -269,7 +481,15 @@
     "hints": [
       "Past simple with tech context."
     ],
-    "id": "es-sc-a2-49"
+    "id": "es-sc-a2-49",
+    "translation": "This morning I updated the app.",
+    "wordGlossary": {
+      "esta": "this",
+      "mañana": "morning",
+      "actualicé": "I updated",
+      "la": "the",
+      "aplicación": "application"
+    }
   },
   {
     "level": "a2",
@@ -280,7 +500,21 @@
       "Comparative structure."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-sc-a2-50"
+    "id": "es-sc-a2-50",
+    "translation": "This website is easier to use than the old one.",
+    "wordGlossary": {
+      "este": "this",
+      "sitio": "site",
+      "web": "web",
+      "es": "is",
+      "más": "more",
+      "fácil": "easy",
+      "de": "to",
+      "usar": "use",
+      "que": "than",
+      "el": "the",
+      "antiguo": "old"
+    }
   },
   {
     "level": "a2",
@@ -298,7 +532,17 @@
       "ropa",
       "idioma",
       "horario"
-    ]
+    ],
+    "wordGlossary": {
+      "qué": "what",
+      "herramienta": "tool",
+      "usas": "you use",
+      "para": "for",
+      "las": "the",
+      "reuniones": "meetings",
+      "en": "in",
+      "línea": "line"
+    }
   },
   {
     "id": "es-st-b1",
@@ -308,7 +552,22 @@
     "correctAnswer": "La inteligencia artificial está transformando la forma en que trabajamos y nos comunicamos.",
     "hints": [
       "Present continuous for ongoing change."
-    ]
+    ],
+    "translation": "Artificial intelligence is transforming the way we work and communicate.",
+    "wordGlossary": {
+      "la": "the",
+      "inteligencia": "intelligence",
+      "artificial": "artificial",
+      "está": "is",
+      "transformando": "transforming",
+      "forma": "way",
+      "en": "in",
+      "que": "that",
+      "trabajamos": "we work",
+      "y": "and",
+      "nos": "ourselves",
+      "comunicamos": "we communicate"
+    }
   },
   {
     "id": "es-st-b1-2",
@@ -318,7 +577,22 @@
     "correctAnswer": "Me preocupa la cantidad de datos personales que recopilan las empresas tecnológicas.",
     "hints": [
       "'I am concerned about' expresses worry."
-    ]
+    ],
+    "translation": "I am concerned about the amount of personal data that tech companies collect.",
+    "wordGlossary": {
+      "me": "me",
+      "preocupa": "worries",
+      "la": "the",
+      "cantidad": "amount",
+      "de": "of",
+      "datos": "data",
+      "personales": "personal",
+      "que": "that",
+      "recopilan": "they collect",
+      "las": "the",
+      "empresas": "companies",
+      "tecnológicas": "technological"
+    }
   },
   {
     "id": "es-st-b1-3",
@@ -328,7 +602,22 @@
     "correctAnswer": "¿Crees que los niños deben tener acceso limitado a las redes sociales?",
     "hints": [
       "'Limited access' = restricted use; invite a discussion."
-    ]
+    ],
+    "translation": "Do you think children should have limited access to social networks?",
+    "wordGlossary": {
+      "crees": "you believe",
+      "que": "that",
+      "los": "the",
+      "niños": "children",
+      "deben": "must",
+      "tener": "to have",
+      "acceso": "access",
+      "limitado": "limited",
+      "a": "to",
+      "las": "the",
+      "redes": "networks",
+      "sociales": "social"
+    }
   },
   {
     "id": "es-st-b1-4",
@@ -341,7 +630,23 @@
     ],
     "acceptedAnswers": [
       "La automatización ha desplazado muchos trabajos de fabricación, al tiempo que ha creado nuevos puestos en tecnología."
-    ]
+    ],
+    "translation": "Automation has eliminated many industrial jobs, but it has created new positions in technology.",
+    "wordGlossary": {
+      "la": "the",
+      "automatización": "automation",
+      "ha": "has",
+      "eliminado": "eliminated",
+      "muchos": "many",
+      "empleos": "jobs",
+      "industriales": "industrial",
+      "pero": "but",
+      "creado": "created",
+      "nuevos": "new",
+      "puestos": "positions",
+      "en": "in",
+      "tecnología": "technology"
+    }
   },
   {
     "id": "es-st-b1-5",
@@ -351,7 +656,21 @@
     "correctAnswer": "El algoritmo recomienda contenido basado en su comportamiento de visualización anterior.",
     "hints": [
       "'Algorithm' = a set of rules a computer follows; 'viewing behavior' = what you watch and when."
-    ]
+    ],
+    "translation": "The algorithm recommends content based on your previous viewing behavior.",
+    "wordGlossary": {
+      "el": "the",
+      "algoritmo": "algorithm",
+      "recomienda": "recommends",
+      "contenido": "content",
+      "basado": "based",
+      "en": "on",
+      "su": "your",
+      "comportamiento": "behavior",
+      "de": "of",
+      "visualización": "viewing",
+      "anterior": "previous"
+    }
   },
   {
     "id": "es-st-b1-6",
@@ -361,7 +680,25 @@
     "correctAnswer": "Las tecnologías de energía renovable han mejorado muchísimo en eficiencia y coste en la última década.",
     "hints": [
       "Present perfect for change over a time period up to now."
-    ]
+    ],
+    "translation": "Renewable energy technologies have improved enormously in efficiency and cost over the last decade.",
+    "wordGlossary": {
+      "las": "the",
+      "tecnologías": "technologies",
+      "de": "of",
+      "energía": "energy",
+      "renovable": "renewable",
+      "han": "have",
+      "mejorado": "improved",
+      "muchísimo": "enormously",
+      "en": "in",
+      "eficiencia": "efficiency",
+      "y": "and",
+      "coste": "cost",
+      "la": "the",
+      "última": "last",
+      "década": "decade"
+    }
   },
   {
     "id": "es-st-b1-7",
@@ -371,7 +708,22 @@
     "correctAnswer": "¿Cómo podría la computación cuántica cambiar el panorama de la seguridad de los datos?",
     "hints": [
       "'Landscape' here means the overall situation; 'quantum computing' uses quantum mechanics for computation."
-    ]
+    ],
+    "translation": "How could quantum computing change the data security landscape?",
+    "wordGlossary": {
+      "cómo": "how",
+      "podría": "could",
+      "la": "the",
+      "computación": "computing",
+      "cuántica": "quantum",
+      "cambiar": "change",
+      "el": "the",
+      "panorama": "landscape",
+      "de": "of",
+      "seguridad": "security",
+      "los": "the",
+      "datos": "data"
+    }
   },
   {
     "id": "es-st-b1-8",
@@ -381,7 +733,23 @@
     "correctAnswer": "Trato de limitar mi tiempo frente a la pantalla para proteger la calidad de mi sueño.",
     "hints": [
       "'Screen time' = time spent looking at devices; 'limit' = set a maximum."
-    ]
+    ],
+    "translation": "I try to limit my screen time to protect the quality of my sleep.",
+    "wordGlossary": {
+      "trato": "I try",
+      "de": "to",
+      "limitar": "limit",
+      "mi": "my",
+      "tiempo": "time",
+      "frente": "in front",
+      "a": "of",
+      "la": "the",
+      "pantalla": "screen",
+      "para": "to",
+      "proteger": "protect",
+      "calidad": "quality",
+      "sueño": "sleep"
+    }
   },
   {
     "id": "es-st-b1-9",
@@ -391,7 +759,22 @@
     "correctAnswer": "El software de código abierto ha democratizado el acceso a poderosas herramientas digitales.",
     "hints": [
       "'Open-source' = freely available code; 'democratised' = made available to everyone."
-    ]
+    ],
+    "translation": "Open source software has democratized access to powerful digital tools.",
+    "wordGlossary": {
+      "el": "the",
+      "software": "software",
+      "de": "of",
+      "código": "code",
+      "abierto": "open",
+      "ha": "has",
+      "democratizado": "democratized",
+      "acceso": "access",
+      "a": "to",
+      "poderosas": "powerful",
+      "herramientas": "tools",
+      "digitales": "digital"
+    }
   },
   {
     "id": "es-st-b1-10",
@@ -402,7 +785,28 @@
     "hints": [
       "Balance optimism with a practical concern."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I think they have real potential, but safety regulations need to catch up with technology first.",
+    "wordGlossary": {
+      "creo": "I think",
+      "que": "that",
+      "tienen": "they have",
+      "potencial": "potential",
+      "real": "real",
+      "pero": "but",
+      "las": "the",
+      "normas": "regulations",
+      "de": "of",
+      "seguridad": "safety",
+      "necesitan": "need",
+      "ponerse": "to get",
+      "al": "up",
+      "día": "to date",
+      "con": "with",
+      "la": "the",
+      "tecnología": "technology",
+      "primero": "first"
+    }
   },
   {
     "level": "b1",
@@ -412,7 +816,19 @@
     "hints": [
       "General-impact sentence."
     ],
-    "id": "es-sc-b1-59"
+    "id": "es-sc-b1-59",
+    "translation": "New technology can improve access to education.",
+    "wordGlossary": {
+      "la": "the",
+      "nueva": "new",
+      "tecnología": "technology",
+      "puede": "can",
+      "mejorar": "improve",
+      "el": "the",
+      "acceso": "access",
+      "a": "to",
+      "educación": "education"
+    }
   },
   {
     "level": "b1",
@@ -423,7 +839,20 @@
       "Risk-prevention phrasing."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-sc-b1-60"
+    "id": "es-sc-b1-60",
+    "translation": "I backed up my files in case my laptop failed.",
+    "wordGlossary": {
+      "respaldé": "I backed up",
+      "mis": "my",
+      "archivos": "files",
+      "en": "in",
+      "caso": "case",
+      "de": "of",
+      "que": "that",
+      "mi": "my",
+      "laptop": "laptop",
+      "fallara": "failed"
+    }
   },
   {
     "level": "b1",
@@ -444,7 +873,18 @@
       "desventajas",
       "ventaja",
       "riesgos"
-    ]
+    ],
+    "wordGlossary": {
+      "cuáles": "what",
+      "son": "are",
+      "las": "the",
+      "ventajas": "advantages",
+      "de": "of",
+      "usar": "using",
+      "software": "software",
+      "código": "code",
+      "abierto": "open"
+    }
   },
   {
     "id": "es-st-b2",
@@ -454,7 +894,24 @@
     "correctAnswer": "La convergencia de la IA, la biotecnología y la ciencia de materiales está impulsando un nuevo paradigma industrial.",
     "hints": [
       "'Convergence' = coming together; 'ushering in' = introducing; 'paradigm' = a model or framework."
-    ]
+    ],
+    "translation": "The convergence of AI, biotechnology, and materials science is driving a new industrial paradigm.",
+    "wordGlossary": {
+      "la": "the",
+      "convergencia": "convergence",
+      "de": "of",
+      "ia": "AI",
+      "biotecnología": "biotechnology",
+      "y": "and",
+      "ciencia": "science",
+      "materiales": "materials",
+      "está": "is",
+      "impulsando": "driving",
+      "un": "a",
+      "nuevo": "new",
+      "paradigma": "paradigm",
+      "industrial": "industrial"
+    }
   },
   {
     "id": "es-st-b2-2",
@@ -464,7 +921,28 @@
     "correctAnswer": "¿Cómo deberían los gobiernos regular los grandes modelos de lenguaje para evitar su mal uso sin frenar la innovación?",
     "hints": [
       "'Large language models' = advanced AI systems; 'misuse' = harmful applications."
-    ]
+    ],
+    "translation": "How should governments regulate large language models to avoid misuse without slowing down innovation?",
+    "wordGlossary": {
+      "cómo": "how",
+      "deberían": "should",
+      "los": "the",
+      "gobiernos": "governments",
+      "regular": "regular",
+      "grandes": "large",
+      "modelos": "models",
+      "de": "of",
+      "lenguaje": "language",
+      "para": "to",
+      "evitar": "avoid",
+      "su": "their",
+      "mal": "bad",
+      "uso": "use",
+      "sin": "without",
+      "frenar": "slowing",
+      "la": "the",
+      "innovación": "innovation"
+    }
   },
   {
     "id": "es-st-b2-3",
@@ -474,7 +952,26 @@
     "correctAnswer": "La edición de genes CRISPR plantea profundas cuestiones éticas sobre los límites de la intervención humana en la biología.",
     "hints": [
       "'CRISPR' = a gene-editing technology; 'profound' = deep and serious."
-    ]
+    ],
+    "translation": "CRISPR gene editing raises profound ethical questions about the limits of human intervention in biology.",
+    "wordGlossary": {
+      "la": "the",
+      "edición": "editing",
+      "de": "of",
+      "genes": "genes",
+      "crispr": "CRISPR",
+      "plantea": "raises",
+      "profundas": "profound",
+      "cuestiones": "questions",
+      "éticas": "ethical",
+      "sobre": "about",
+      "los": "the",
+      "límites": "limits",
+      "intervención": "intervention",
+      "humana": "human",
+      "en": "in",
+      "biología": "biology"
+    }
   },
   {
     "id": "es-st-b2-4",
@@ -484,7 +981,26 @@
     "correctAnswer": "La brecha digital exacerba las desigualdades socioeconómicas existentes limitando el acceso a la educación y las oportunidades económicas.",
     "hints": [
       "'Exacerbates' = makes worse; 'digital divide' = gap between those with and without internet access."
-    ]
+    ],
+    "translation": "The digital divide exacerbates existing socioeconomic inequalities by limiting access to education and economic opportunities.",
+    "wordGlossary": {
+      "la": "the",
+      "brecha": "divide",
+      "digital": "digital",
+      "exacerba": "exacerbates",
+      "las": "the",
+      "desigualdades": "inequalities",
+      "socioeconómicas": "socioeconomic",
+      "existentes": "existing",
+      "limitando": "limiting",
+      "el": "the",
+      "acceso": "access",
+      "a": "to",
+      "educación": "education",
+      "y": "and",
+      "oportunidades": "opportunities",
+      "económicas": "economic"
+    }
   },
   {
     "id": "es-st-b2-5",
@@ -494,7 +1010,26 @@
     "correctAnswer": "Los desafíos epistémicos que plantean los deepfakes y los medios sintéticos exigen nuevos marcos para verificar la información.",
     "hints": [
       "'Epistemic' = relating to knowledge; 'synthetic media' = AI-generated content."
-    ]
+    ],
+    "translation": "The epistemic challenges posed by deepfakes and synthetic media demand new frameworks to verify information.",
+    "wordGlossary": {
+      "los": "the",
+      "desafíos": "challenges",
+      "epistémicos": "epistemic",
+      "que": "that",
+      "plantean": "pose",
+      "deepfakes": "deepfakes",
+      "y": "and",
+      "medios": "media",
+      "sintéticos": "synthetic",
+      "exigen": "demand",
+      "nuevos": "new",
+      "marcos": "frameworks",
+      "para": "to",
+      "verificar": "verify",
+      "la": "the",
+      "información": "information"
+    }
   },
   {
     "id": "es-st-b2-6",
@@ -504,7 +1039,23 @@
     "correctAnswer": "¿La aceleración del cambio tecnológico supera la capacidad de la sociedad para adaptar sus instituciones?",
     "hints": [
       "'Outpace' = go faster than; 'adapt its institutions' = change laws, norms, and organizations."
-    ]
+    ],
+    "translation": "Does the acceleration of technological change outpace society's ability to adapt its institutions?",
+    "wordGlossary": {
+      "la": "the",
+      "aceleración": "acceleration",
+      "del": "of the",
+      "cambio": "change",
+      "tecnológico": "technological",
+      "supera": "outpaces",
+      "capacidad": "ability",
+      "de": "of",
+      "sociedad": "society",
+      "para": "to",
+      "adaptar": "adapt",
+      "sus": "its",
+      "instituciones": "institutions"
+    }
   },
   {
     "id": "es-st-b2-7",
@@ -514,7 +1065,29 @@
     "correctAnswer": "El marco ético que sustenta el desarrollo de la IA sigue siendo impugnado en las esferas académica, empresarial y gubernamental.",
     "hints": [
       "'Underpinning' = supporting from beneath; 'contested' = debated."
-    ]
+    ],
+    "translation": "The ethical framework that supports the development of AI continues to be contested in academic, business, and governmental spheres.",
+    "wordGlossary": {
+      "el": "the",
+      "marco": "framework",
+      "ético": "ethical",
+      "que": "that",
+      "sustenta": "supports",
+      "desarrollo": "development",
+      "de": "of",
+      "la": "the",
+      "ia": "AI",
+      "sigue": "continues",
+      "siendo": "being",
+      "impugnado": "contested",
+      "en": "in",
+      "las": "the",
+      "esferas": "spheres",
+      "académica": "academic",
+      "empresarial": "business",
+      "y": "and",
+      "gubernamental": "governmental"
+    }
   },
   {
     "id": "es-st-b2-8",
@@ -524,7 +1097,29 @@
     "correctAnswer": "La criptografía poscuántica es ahora una prioridad estratégica para los gobiernos preocupados por la seguridad de los datos a largo plazo.",
     "hints": [
       "'Post-quantum cryptography' = encryption designed to resist quantum computer attacks."
-    ]
+    ],
+    "translation": "Post-quantum cryptography is now a strategic priority for governments concerned about long-term data security.",
+    "wordGlossary": {
+      "la": "the",
+      "criptografía": "cryptography",
+      "poscuántica": "post-quantum",
+      "es": "is",
+      "ahora": "now",
+      "una": "a",
+      "prioridad": "priority",
+      "estratégica": "strategic",
+      "para": "for",
+      "los": "the",
+      "gobiernos": "governments",
+      "preocupados": "concerned",
+      "por": "about",
+      "seguridad": "security",
+      "de": "of",
+      "datos": "data",
+      "a": "at",
+      "largo": "long",
+      "plazo": "term"
+    }
   },
   {
     "level": "b2",
@@ -534,7 +1129,26 @@
     "hints": [
       "B2 policy-style sentence."
     ],
-    "id": "es-sc-b2-69"
+    "id": "es-sc-b2-69",
+    "translation": "Ethical guidelines must evolve as artificial intelligence systems become more capable.",
+    "wordGlossary": {
+      "las": "the",
+      "directrices": "guidelines",
+      "éticas": "ethical",
+      "deben": "must",
+      "evolucionar": "evolve",
+      "a": "as",
+      "medida": "measure",
+      "que": "that",
+      "los": "the",
+      "sistemas": "systems",
+      "de": "of",
+      "inteligencia": "intelligence",
+      "artificial": "artificial",
+      "sean": "become",
+      "más": "more",
+      "capaces": "capable"
+    }
   },
   {
     "level": "b2",
@@ -552,7 +1166,21 @@
       "productivo",
       "pobreza",
       "producir"
-    ]
+    ],
+    "wordGlossary": {
+      "la": "the",
+      "automatización": "automation",
+      "puede": "can",
+      "aumentar": "increase",
+      "productividad": "productivity",
+      "al": "while",
+      "tiempo": "time",
+      "que": "that",
+      "transforma": "transforms",
+      "los": "the",
+      "mercados": "markets",
+      "laborales": "labor"
+    }
   },
   {
     "level": "b2",
@@ -563,6 +1191,20 @@
       "High-level question."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-sc-b2-71"
+    "id": "es-sc-b2-71",
+    "translation": "How can regulators foster innovation without compromising public safety?",
+    "wordGlossary": {
+      "cómo": "how",
+      "pueden": "can",
+      "los": "the",
+      "reguladores": "regulators",
+      "fomentar": "foster",
+      "la": "the",
+      "innovación": "innovation",
+      "sin": "without",
+      "comprometer": "compromising",
+      "seguridad": "safety",
+      "pública": "public"
+    }
   }
 ]

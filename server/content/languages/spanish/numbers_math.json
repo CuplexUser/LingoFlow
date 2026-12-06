@@ -6,7 +6,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 0 in Spanish",
     "correctAnswer": "cero",
-    "hints": ["What do you score if you miss every shot? In Spanish it's the same sound as the English 'zero' — almost!"]
+    "hints": ["What do you score if you miss every shot? In Spanish it's the same sound as the English 'zero' — almost!"],
+    "translation": "zero",
+    "wordGlossary": {
+      "cero": "zero"
+    }
   },
   {
     "id": "es-num-a1-2",
@@ -15,7 +19,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 1 in Spanish",
     "correctAnswer": "uno",
-    "hints": ["Also the name of a very popular card game. ¡Uno!"]
+    "hints": ["Also the name of a very popular card game. ¡Uno!"],
+    "translation": "one",
+    "wordGlossary": {
+      "uno": "one"
+    }
   },
   {
     "id": "es-num-a1-3",
@@ -41,7 +49,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 3 in Spanish",
     "correctAnswer": "tres",
-    "hints": ["Sounds like the English word 'trace' without the -ace. Good things come in ___s."]
+    "hints": ["Sounds like the English word 'trace' without the -ace. Good things come in ___s."],
+    "translation": "three",
+    "wordGlossary": {
+      "tres": "three"
+    }
   },
   {
     "id": "es-num-a1-5",
@@ -52,7 +64,11 @@
     "correctAnswer": "cuatro",
     "hints": [
       "The 'cuatro' is a small four-stringed guitar from Venezuela and Puerto Rico. A table has ___ legs."
-    ]
+    ],
+    "translation": "four",
+    "wordGlossary": {
+      "cuatro": "four"
+    }
   },
   {
     "id": "es-num-a1-6",
@@ -71,7 +87,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 6 in Spanish",
     "correctAnswer": "seis",
-    "hints": ["A standard die has ___ sides. In Spanish, this rhymes with 'rays'."]
+    "hints": ["A standard die has ___ sides. In Spanish, this rhymes with 'rays'."],
+    "translation": "six",
+    "wordGlossary": {
+      "seis": "six"
+    }
   },
   {
     "id": "es-num-a1-8",
@@ -80,7 +100,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 7 in Spanish",
     "correctAnswer": "siete",
-    "hints": ["There are ___ days in a week. The 'ie' sounds like the English 'ye' in 'yes'."]
+    "hints": ["There are ___ days in a week. The 'ie' sounds like the English 'ye' in 'yes'."],
+    "translation": "seven",
+    "wordGlossary": {
+      "siete": "seven"
+    }
   },
   {
     "id": "es-num-a1-9",
@@ -99,7 +123,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 9 in Spanish",
     "correctAnswer": "nueve",
-    "hints": ["A cat has ___ lives — at least according to the saying. Rhymes with 'way-veh'."]
+    "hints": ["A cat has ___ lives — at least according to the saying. Rhymes with 'way-veh'."],
+    "translation": "nine",
+    "wordGlossary": {
+      "nueve": "nine"
+    }
   },
   {
     "id": "es-num-a1-11",
@@ -108,7 +136,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 10 in Spanish",
     "correctAnswer": "diez",
-    "hints": ["You have ___ fingers in total. Pronounced 'dee-eth' or 'dee-es' depending on region."]
+    "hints": ["You have ___ fingers in total. Pronounced 'dee-eth' or 'dee-es' depending on region."],
+    "translation": "ten",
+    "wordGlossary": {
+      "diez": "ten"
+    }
   },
   {
     "id": "es-num-a1-12",
@@ -126,7 +158,14 @@
       "seis",
       "ocho",
       "cinco"
-    ]
+    ],
+    "wordGlossary": {
+      "una": "one",
+      "semana": "week",
+      "tiene": "has",
+      "siete": "seven",
+      "días": "days"
+    }
   },
   {
     "id": "es-num-a1-13",
@@ -145,7 +184,11 @@
     "exerciseType": "flashcard",
     "prompt": "Math symbol in Spanish: −",
     "correctAnswer": "menos",
-    "hints": ["Also means 'less'. If you take something away, you have menos."]
+    "hints": ["Also means 'less'. If you take something away, you have menos."],
+    "translation": "minus",
+    "wordGlossary": {
+      "menos": "minus"
+    }
   },
   {
     "id": "es-num-a1-15",
@@ -154,7 +197,11 @@
     "exerciseType": "flashcard",
     "prompt": "Math symbol in Spanish: =",
     "correctAnswer": "igual",
-    "hints": ["Both sides of the equation are ___. Also the root of 'equality'."]
+    "hints": ["Both sides of the equation are ___. Also the root of 'equality'."],
+    "translation": "equals",
+    "wordGlossary": {
+      "igual": "equals"
+    }
   },
   {
     "id": "es-num-a1-16",
@@ -168,7 +215,15 @@
     "acceptedAnswers": [
       "Dos más tres es igual a cinco.",
       "Dos más tres igual a cinco."
-    ]
+    ],
+    "translation": "Two plus three are five.",
+    "wordGlossary": {
+      "dos": "two",
+      "más": "plus",
+      "tres": "three",
+      "son": "are",
+      "cinco": "five"
+    }
   },
   {
     "id": "es-num-a1-17",
@@ -186,7 +241,10 @@
       "cuatro",
       "dos",
       "cinco"
-    ]
+    ],
+    "wordGlossary": {
+      "tres": "three"
+    }
   },
   {
     "id": "es-num-a1-18",
@@ -205,7 +263,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 11 in Spanish",
     "correctAnswer": "once",
-    "hints": ["A football team has ___ players on the pitch. In Spanish this sounds like 'ohn-seh'."]
+    "hints": ["A football team has ___ players on the pitch. In Spanish this sounds like 'ohn-seh'."],
+    "translation": "eleven",
+    "wordGlossary": {
+      "once": "eleven"
+    }
   },
   {
     "id": "es-num-a1-20",
@@ -214,7 +276,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 12 in Spanish",
     "correctAnswer": "doce",
-    "hints": ["A year has ___ months. Rhymes with 'dose-eh'."]
+    "hints": ["A year has ___ months. Rhymes with 'dose-eh'."],
+    "translation": "twelve",
+    "wordGlossary": {
+      "doce": "twelve"
+    }
   },
   {
     "id": "es-num-a1-21",
@@ -242,7 +308,15 @@
       "cuatro",
       "seis",
       "diez"
-    ]
+    ],
+    "wordGlossary": {
+      "tengo": "I have",
+      "cinco": "five",
+      "dedos": "fingers",
+      "en": "on",
+      "cada": "each",
+      "mano": "hand"
+    }
   },
   {
     "id": "es-num-a2-1",
@@ -251,7 +325,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: the number 20 in Spanish",
     "correctAnswer": "veinte",
-    "hints": ["Two groups of ten. Numbers 21–29 are 'veinti-' + digit: veintiuno, veintidós…"]
+    "hints": ["Two groups of ten. Numbers 21–29 are 'veinti-' + digit: veintiuno, veintidós…"],
+    "translation": "twenty",
+    "wordGlossary": {
+      "veinte": "twenty"
+    }
   },
   {
     "id": "es-num-a2-2",
@@ -277,7 +355,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: 100 in Spanish",
     "correctAnswer": "cien",
-    "hints": ["A century is 100 years. By itself it's 'cien'; before a noun it stays 'cien': cien personas."]
+    "hints": ["A century is 100 years. By itself it's 'cien'; before a noun it stays 'cien': cien personas."],
+    "translation": "one hundred",
+    "wordGlossary": {
+      "cien": "one hundred"
+    }
   },
   {
     "id": "es-num-a2-4",
@@ -286,7 +368,11 @@
     "exerciseType": "flashcard",
     "prompt": "Vocabulary: 1,000 in Spanish",
     "correctAnswer": "mil",
-    "hints": ["A millennium is a thousand years. Easy word — just 'mil'!"]
+    "hints": ["A millennium is a thousand years. Easy word — just 'mil'!"],
+    "translation": "thousand",
+    "wordGlossary": {
+      "mil": "thousand"
+    }
   },
   {
     "id": "es-num-a2-5",
@@ -311,7 +397,12 @@
     "acceptedAnswers": [
       "dividido por",
       "entre"
-    ]
+    ],
+    "translation": "divided by",
+    "wordGlossary": {
+      "dividido": "divided",
+      "entre": "by"
+    }
   },
   {
     "id": "es-num-a2-7",
@@ -319,7 +410,15 @@
     "difficulty": "a2",
     "prompt": "Read this calculation in Spanish: 3 × 4 = 12",
     "correctAnswer": "Tres por cuatro son doce.",
-    "hints": ["Use: por (times), son (equals). Don't forget 'son' instead of 'es' for multiplication results!"]
+    "hints": ["Use: por (times), son (equals). Don't forget 'son' instead of 'es' for multiplication results!"],
+    "translation": "Three times four is twelve.",
+    "wordGlossary": {
+      "tres": "three",
+      "por": "times",
+      "cuatro": "four",
+      "son": "are",
+      "doce": "twelve"
+    }
   },
   {
     "id": "es-num-a2-8",
@@ -337,7 +436,10 @@
       "dos",
       "veinte",
       "doce"
-    ]
+    ],
+    "wordGlossary": {
+      "cinco": "five"
+    }
   },
   {
     "id": "es-num-a2-9",
@@ -365,7 +467,15 @@
       "veintitrés",
       "veinticinco",
       "catorce"
-    ]
+    ],
+    "wordGlossary": {
+      "hay": "there are",
+      "veinticuatro": "twenty-four",
+      "horas": "hours",
+      "en": "in",
+      "un": "a",
+      "día": "day"
+    }
   },
   {
     "id": "es-num-a2-11",
@@ -376,7 +486,12 @@
     "correctAnswer": "un millón",
     "hints": [
       "Note the written accent in the singular; plural: millones."
-    ]
+    ],
+    "translation": "one million",
+    "wordGlossary": {
+      "un": "one",
+      "millón": "million"
+    }
   },
   {
     "id": "es-num-a2-12",
@@ -394,7 +509,15 @@
     "difficulty": "a2",
     "prompt": "How do you say the year 1999 in Spanish?",
     "correctAnswer": "mil novecientos noventa y nueve",
-    "hints": ["Spanish says the full number: 1000 + 900 + 90 + 9. No shortcuts like English!"]
+    "hints": ["Spanish says the full number: 1000 + 900 + 90 + 9. No shortcuts like English!"],
+    "translation": "one thousand nine hundred ninety-nine",
+    "wordGlossary": {
+      "mil": "thousand",
+      "novecientos": "nine hundred",
+      "noventa": "ninety",
+      "y": "and",
+      "nueve": "nine"
+    }
   },
   {
     "id": "es-num-a2-14",
@@ -412,7 +535,15 @@
       "decena",
       "doce",
       "quincena"
-    ]
+    ],
+    "wordGlossary": {
+      "una": "a",
+      "docena": "dozen",
+      "de": "of",
+      "huevos": "eggs",
+      "son": "are",
+      "doce": "twelve"
+    }
   },
   {
     "id": "es-num-a2-15",
@@ -438,7 +569,11 @@
     "exerciseType": "flashcard",
     "prompt": "Ordinal number: 1st in Spanish (masculine)",
     "correctAnswer": "primero",
-    "hints": ["The winner of a race finishes in 'primer lugar'. It shortens to 'primer' before a noun."]
+    "hints": ["The winner of a race finishes in 'primer lugar'. It shortens to 'primer' before a noun."],
+    "translation": "first",
+    "wordGlossary": {
+      "primero": "first"
+    }
   },
   {
     "id": "es-num-a2-17",
@@ -447,7 +582,11 @@
     "exerciseType": "flashcard",
     "prompt": "Ordinal number: 2nd in Spanish",
     "correctAnswer": "segundo",
-    "hints": ["The runner-up. Also a unit of time — ¡un segundo! (one second!)"]
+    "hints": ["The runner-up. Also a unit of time — ¡un segundo! (one second!)"],
+    "translation": "second",
+    "wordGlossary": {
+      "segundo": "second"
+    }
   },
   {
     "id": "es-num-a2-18",
@@ -475,7 +614,17 @@
       "cuatro",
       "tercer",
       "quinto"
-    ]
+    ],
+    "wordGlossary": {
+      "quedó": "he placed",
+      "en": "in",
+      "cuarto": "fourth",
+      "lugar": "place",
+      "justo": "just",
+      "fuera": "outside",
+      "del": "of the",
+      "podio": "podium"
+    }
   },
   {
     "id": "es-num-a2-20",
@@ -483,7 +632,14 @@
     "difficulty": "a2",
     "prompt": "How do you read the phone number 555-0199 in Spanish?",
     "correctAnswer": "cinco cinco cinco, cero uno nueve nueve",
-    "hints": ["Phone numbers are said digit by digit in Spanish. 0 is 'cero'."]
+    "hints": ["Phone numbers are said digit by digit in Spanish. 0 is 'cero'."],
+    "translation": "five five five, zero one nine nine",
+    "wordGlossary": {
+      "cinco": "five",
+      "cero": "zero",
+      "uno": "one",
+      "nueve": "nine"
+    }
   },
   {
     "id": "es-num-b1-1",
@@ -498,7 +654,12 @@
     "acceptedAnswers": [
       "un medio",
       "mitad"
-    ]
+    ],
+    "translation": "the half",
+    "wordGlossary": {
+      "la": "the",
+      "mitad": "half"
+    }
   },
   {
     "id": "es-num-b1-2",
@@ -507,7 +668,12 @@
     "exerciseType": "flashcard",
     "prompt": "Fraction vocabulary in Spanish: 1/4",
     "correctAnswer": "un cuarto",
-    "hints": ["Four equal parts. Also a room (cuarto) — same word, different meaning!"]
+    "hints": ["Four equal parts. Also a room (cuarto) — same word, different meaning!"],
+    "translation": "a quarter",
+    "wordGlossary": {
+      "un": "a",
+      "cuarto": "quarter"
+    }
   },
   {
     "id": "es-num-b1-3",
@@ -538,7 +704,21 @@
     ],
     "acceptedAnswers": [
       "Tres cuartos"
-    ]
+    ],
+    "wordGlossary": {
+      "tres": "three",
+      "cuartas": "quarters",
+      "partes": "parts",
+      "de": "of",
+      "la": "the",
+      "clase": "class",
+      "aprobó": "passed",
+      "el": "the",
+      "examen": "exam",
+      "treinta": "thirty",
+      "cuarenta": "forty",
+      "estudiantes": "students"
+    }
   },
   {
     "id": "es-num-b1-5",
@@ -549,7 +729,12 @@
     "correctAnswer": "por ciento",
     "hints": [
       "From Latin 'per centum': out of a hundred."
-    ]
+    ],
+    "translation": "percent",
+    "wordGlossary": {
+      "por": "per",
+      "ciento": "cent"
+    }
   },
   {
     "id": "es-num-b1-6",
@@ -557,7 +742,17 @@
     "difficulty": "b1",
     "prompt": "Say '20% off' as a sentence in Spanish.",
     "correctAnswer": "Hay un veinte por ciento de descuento.",
-    "hints": ["'Descuento' = discount. Don't forget 'de' between 'por ciento' and the noun!"]
+    "hints": ["'Descuento' = discount. Don't forget 'de' between 'por ciento' and the noun!"],
+    "translation": "There is a twenty percent discount.",
+    "wordGlossary": {
+      "hay": "there is",
+      "un": "a",
+      "veinte": "twenty",
+      "por": "per",
+      "ciento": "cent",
+      "de": "of",
+      "descuento": "discount"
+    }
   },
   {
     "id": "es-num-b1-7",
@@ -576,7 +771,11 @@
     "exerciseType": "flashcard",
     "prompt": "Math vocabulary in Spanish: the result of an addition",
     "correctAnswer": "suma",
-    "hints": ["'La suma de 3 y 5 es 8.' Very close to the English word!"]
+    "hints": ["'La suma de 3 y 5 es 8.' Very close to the English word!"],
+    "translation": "sum",
+    "wordGlossary": {
+      "suma": "sum"
+    }
   },
   {
     "id": "es-num-b1-9",
@@ -585,7 +784,11 @@
     "exerciseType": "flashcard",
     "prompt": "Math vocabulary in Spanish: the result of a subtraction",
     "correctAnswer": "diferencia",
-    "hints": ["La ___ entre 10 y 6 es 4. Looks just like the English word!"]
+    "hints": ["La ___ entre 10 y 6 es 4. Looks just like the English word!"],
+    "translation": "difference",
+    "wordGlossary": {
+      "diferencia": "difference"
+    }
   },
   {
     "id": "es-num-b1-10",
@@ -616,7 +819,21 @@
     ],
     "acceptedAnswers": [
       "repartir"
-    ]
+    ],
+    "wordGlossary": {
+      "tenemos": "we have",
+      "que": "to",
+      "dividir": "divide",
+      "la": "the",
+      "cuenta": "bill",
+      "entre": "between",
+      "tres": "three",
+      "unos": "about",
+      "veinte": "twenty",
+      "euros": "euros",
+      "cada": "each",
+      "uno": "one"
+    }
   },
   {
     "id": "es-num-b1-12",
@@ -625,7 +842,11 @@
     "exerciseType": "flashcard",
     "prompt": "A more formal word for 'about / roughly' in Spanish",
     "correctAnswer": "aproximadamente",
-    "hints": ["'El proyecto cuesta ___ diez mil euros.' A mouthful, but very precise-sounding!"]
+    "hints": ["'El proyecto cuesta ___ diez mil euros.' A mouthful, but very precise-sounding!"],
+    "translation": "approximately",
+    "wordGlossary": {
+      "aproximadamente": "approximately"
+    }
   },
   {
     "id": "es-num-b1-13",
@@ -635,7 +856,13 @@
     "correctAnswer": "tres coma cinco",
     "hints": [
       "Spanish writes decimals with a comma (3,5) and reads the comma aloud."
-    ]
+    ],
+    "translation": "three point five",
+    "wordGlossary": {
+      "tres": "three",
+      "coma": "comma",
+      "cinco": "five"
+    }
   },
   {
     "id": "es-num-b1-14",
@@ -663,7 +890,17 @@
       "cuarentena",
       "veintena",
       "treinta"
-    ]
+    ],
+    "wordGlossary": {
+      "está": "she is",
+      "en": "in",
+      "la": "the",
+      "treintena": "thirties",
+      "semana": "week",
+      "pasada": "past",
+      "cumplió": "turned",
+      "años": "years"
+    }
   },
   {
     "id": "es-num-b1-16",
@@ -689,7 +926,11 @@
     "exerciseType": "flashcard",
     "prompt": "Number vocabulary in Spanish: the opposite of 'impar' (odd) numbers",
     "correctAnswer": "par",
-    "hints": ["2, 4, 6, 8 — estos son números ___. They divide exactly by 2."]
+    "hints": ["2, 4, 6, 8 — estos son números ___. They divide exactly by 2."],
+    "translation": "pair",
+    "wordGlossary": {
+      "par": "pair"
+    }
   },
   {
     "id": "es-num-b1-18",
@@ -711,7 +952,15 @@
     "acceptedAnswers": [
       "unos",
       "alrededor de"
-    ]
+    ],
+    "wordGlossary": {
+      "el": "the",
+      "precio": "price",
+      "es": "is",
+      "aproximadamente": "approximately",
+      "veinte": "twenty",
+      "euros": "euros"
+    }
   },
   {
     "id": "es-num-b1-19",
@@ -719,7 +968,14 @@
     "difficulty": "b1",
     "prompt": "How do you say 'double the price' in Spanish?",
     "correctAnswer": "el doble del precio",
-    "hints": ["'El doble' = double. 'El triple' = triple. Very regular pattern!"]
+    "hints": ["'El doble' = double. 'El triple' = triple. Very regular pattern!"],
+    "translation": "twice the price",
+    "wordGlossary": {
+      "el": "the",
+      "doble": "double",
+      "del": "of the",
+      "precio": "price"
+    }
   },
   {
     "id": "es-num-b1-20",
@@ -747,7 +1003,15 @@
     "correctAnswer": "No hay dos sin tres.",
     "hints": [
       "Used when something has happened twice and you expect a third time."
-    ]
+    ],
+    "translation": "Bad things come in threes.",
+    "wordGlossary": {
+      "no": "no",
+      "hay": "there are",
+      "dos": "two",
+      "sin": "without",
+      "tres": "three"
+    }
   },
   {
     "id": "es-num-b2-2",
@@ -775,7 +1039,17 @@
       "cuadro",
       "cuadran",
       "cuadrado"
-    ]
+    ],
+    "wordGlossary": {
+      "ese": "that",
+      "plan": "plan",
+      "no": "not",
+      "me": "me",
+      "cuadra": "suits",
+      "las": "the",
+      "cuentas": "math",
+      "cuadran": "add up"
+    }
   },
   {
     "id": "es-num-b2-4",
@@ -786,7 +1060,13 @@
     "correctAnswer": "ir a medias",
     "hints": [
       "From 'medio' (half). '¿Vamos ___?' = Shall we split it?"
-    ]
+    ],
+    "translation": "go halves",
+    "wordGlossary": {
+      "ir": "to go",
+      "a": "to",
+      "medias": "halves"
+    }
   },
   {
     "id": "es-num-b2-5",
@@ -814,7 +1094,20 @@
       "número dos",
       "uno número",
       "número primero"
-    ]
+    ],
+    "wordGlossary": {
+      "es": "is",
+      "la": "the",
+      "sospechosa": "suspect",
+      "número": "number",
+      "uno": "one",
+      "el": "the",
+      "detective": "detective",
+      "se": "himself",
+      "centra": "focuses",
+      "en": "on",
+      "ella": "her"
+    }
   },
   {
     "id": "es-num-b2-7",
@@ -823,7 +1116,11 @@
     "exerciseType": "flashcard",
     "prompt": "Math vocabulary in Spanish: the result of dividing two numbers",
     "correctAnswer": "cociente",
-    "hints": ["Suma, diferencia, producto, ___. The four basic math results. Not 'quotient' — but close!"]
+    "hints": ["Suma, diferencia, producto, ___. The four basic math results. Not 'quotient' — but close!"],
+    "translation": "quotient",
+    "wordGlossary": {
+      "cociente": "quotient"
+    }
   },
   {
     "id": "es-num-b2-8",
@@ -848,7 +1145,18 @@
     "difficulty": "b2",
     "prompt": "Say this sentence in Spanish: 'Two thirds of the respondents agreed with the proposal.'",
     "correctAnswer": "Dos tercios de los encuestados apoyaron la propuesta.",
-    "hints": ["'Dos tercios de' + plural noun → plural verb: apoyaron (not apoyó)."]
+    "hints": ["'Dos tercios de' + plural noun → plural verb: apoyaron (not apoyó)."],
+    "translation": "Two thirds of the respondents supported the proposal.",
+    "wordGlossary": {
+      "dos": "two",
+      "tercios": "thirds",
+      "de": "of",
+      "los": "the",
+      "encuestados": "respondents",
+      "apoyaron": "supported",
+      "la": "the",
+      "propuesta": "proposal"
+    }
   },
   {
     "id": "es-num-b2-10",
@@ -866,7 +1174,23 @@
       "Todo en el mundo",
       "Nadie en el mundo",
       "Algo en el mundo"
-    ]
+    ],
+    "wordGlossary": {
+      "nada": "nothing",
+      "en": "in",
+      "el": "the",
+      "mundo": "world",
+      "me": "me",
+      "haría": "would make",
+      "volver": "to return",
+      "a": "to",
+      "ese": "that",
+      "lugar": "place",
+      "después": "after",
+      "de": "after",
+      "esa": "that",
+      "experiencia": "experience"
+    }
   },
   {
     "id": "es-num-b2-11",
@@ -887,7 +1211,15 @@
     "correctAnswer": "estar en el séptimo cielo",
     "hints": [
       "The seventh heaven: Spanish picks 7 where 'cloud nine' picks 9. Same happiness, different number!"
-    ]
+    ],
+    "translation": "to be on cloud nine",
+    "wordGlossary": {
+      "estar": "to be",
+      "en": "in",
+      "el": "the",
+      "séptimo": "seventh",
+      "cielo": "sky"
+    }
   },
   {
     "id": "es-num-b2-13",
@@ -909,7 +1241,17 @@
     "acceptedAnswers": [
       "limitado",
       "reducido"
-    ]
+    ],
+    "wordGlossary": {
+      "la": "the",
+      "organización": "organization",
+      "funciona": "operates",
+      "con": "with",
+      "un": "a",
+      "presupuesto": "budget",
+      "muy": "very",
+      "ajustado": "tight"
+    }
   },
   {
     "id": "es-num-b2-14",
@@ -927,6 +1269,16 @@
     "difficulty": "b2",
     "prompt": "Use the word 'innumerables' in a Spanish sentence about travel.",
     "correctAnswer": "He visitado innumerables ciudades en toda Europa.",
-    "hints": ["'Innumerables' = countless / too many to count. More emphatic than 'muchas'."]
+    "hints": ["'Innumerables' = countless / too many to count. More emphatic than 'muchas'."],
+    "translation": "I have visited countless cities throughout Europe.",
+    "wordGlossary": {
+      "he": "have",
+      "visitado": "visited",
+      "innumerables": "countless",
+      "ciudades": "cities",
+      "en": "in",
+      "toda": "all",
+      "europa": "Europe"
+    }
   }
 ]

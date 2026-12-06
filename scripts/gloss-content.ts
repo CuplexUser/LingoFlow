@@ -16,6 +16,8 @@
 //   --dry-run     print what would be added, write nothing
 //   --limit=N     at most N items in this run
 //   --batch=N     items per request (default 15)
+//   --fill        ask again for items whose glossary misses words of their sentence, and add
+//                 only those words (the model sometimes drops a word or its accents)
 //   --models      list the Gemini models the key can use for text, and stop
 //
 // Then check the result with `npm run lint:content -- --rule=glossary-word-missing`.
@@ -37,7 +39,8 @@ const MAX_RETRIES = 5;
 
 type Item = Record<string, any>;
 type Gloss = { translation: string; glossary: Record<string, string> };
-type Edit = { index: number; translation?: string; glossary: Record<string, string> };
+// `replace` swaps an item's existing glossary for `glossary` instead of adding one.
+type Edit = { index: number; translation?: string; glossary: Record<string, string>; replace?: boolean };
 
 function parseArgs(argv: string[]) {
   const value = (name: string) => argv.find((arg) => arg.startsWith(`--${name}=`))?.split("=")[1];
@@ -45,6 +48,7 @@ function parseArgs(argv: string[]) {
     lang: value("lang"),
     category: value("category"),
     dryRun: argv.includes("--dry-run"),
+    fill: argv.includes("--fill"),
     limit: Number(value("limit")) || Infinity,
     batch: Number(value("batch")) || 15
   };
@@ -54,8 +58,20 @@ function languageLabel(language: string): string {
   return language.charAt(0).toUpperCase() + language.slice(1);
 }
 
-function needsGloss(item: Item): boolean {
-  return Boolean(glossSentence(item)) && !item.wordGlossary;
+// The words of an item's sentence that its glossary has no meaning for.
+function missingWords(item: Item): string[] {
+  const glossary = item.wordGlossary || {};
+  return glossWords(glossSentence(item)).filter((word) => !(word in glossary));
+}
+
+function needsGloss(item: Item, fill: boolean): boolean {
+  if (!glossSentence(item)) return false;
+  return fill ? Boolean(item.wordGlossary) && missingWords(item).length > 0 : !item.wordGlossary;
+}
+
+// A word without its accents, for matching one the model wrote without them ("cuanto").
+function withoutAccents(word: string): string {
+  return word.normalize("NFD").replace(/\p{M}/gu, "").normalize("NFC");
 }
 
 function sleep(ms: number) {
@@ -76,7 +92,9 @@ function instructions(language: string): string {
     '   word-by-word rendering: "у" and "меня" in "у меня болит" are both "I have / my", not "at" and "me";',
     '   "потому" and "что" are both "because"; "перед", "тем" and "как" in "перед тем, как" are all "before";',
     '   "por" and "favor" are both "please"; "il" and "y" in "il y a" are both "there is"; "es" and "gibt" in',
-    '   "es gibt" are both "there is".',
+    '   "es gibt" are both "there is". The same goes for prepositions and adverbs of several words: "antes" and',
+    '   "de" in "antes de" are both "before" (not "of"), "a" and "menudo" are both "often", "sin" and "embargo" are',
+    '   both "however", "à" and "cause" and "de" in "à cause de" are all "because of", "trotz" stays "despite".',
     '2. A verb form gets its person and tense as used here ("comimos": "we ate", "вызовите": "call (please)").',
     '3. A pronoun or noun gets its role here ("её" as an object is "her"; "мне нравится": "мне" is "I (like)").',
     '4. An article, particle or preposition gets its job here ("the", "to", "since").',
@@ -142,11 +160,22 @@ async function requestGlosses(language: string, batch: Array<{ id: string; sente
 }
 
 // Keeps only what fits the item: a gloss for each of its words, short and not empty, in the
-// sentence's order.
+// sentence's order. A word written without its accents counts as the sentence's word when only
+// one word of the sentence matches it that way.
 function cleanGloss(words: string[], answer: { translation: string; words: Array<{ word: string; gloss: string }> }): Gloss | null {
+  const sentenceWords = new Set(words);
+  const byBareWord = new Map<string, string[]>();
+  for (const word of words) {
+    const bare = withoutAccents(word);
+    byBareWord.set(bare, [...(byBareWord.get(bare) || []), word]);
+  }
   const byWord = new Map<string, string>();
   for (const entry of answer.words || []) {
-    const word = glossKey(String(entry.word || ""));
+    let word = glossKey(String(entry.word || ""));
+    if (!sentenceWords.has(word)) {
+      const matches = byBareWord.get(withoutAccents(word)) || [];
+      if (matches.length === 1) word = matches[0];
+    }
     const gloss = String(entry.gloss || "").trim();
     if (word && gloss && gloss.length <= MAX_GLOSS_LENGTH && !byWord.has(word)) byWord.set(word, gloss);
   }
@@ -202,6 +231,10 @@ function insertFieldsLf(raw: string, edits: Edit[]): string {
     const indent = multiline ? (/\n([ \t]+)"/.exec(body)?.[1] ?? "  ") : "";
     const closing = multiline ? out.slice(out.lastIndexOf("\n", end) + 1, end) : "";
     const entries = Object.entries(edit.glossary).map(([word, gloss]) => `${JSON.stringify(word)}: ${JSON.stringify(gloss)}`);
+    if (edit.replace) {
+      out = out.slice(0, start) + replaceGlossary(body, entries) + out.slice(end);
+      continue;
+    }
     const fields: string[] = [];
     if (edit.translation) fields.push(`"translation": ${JSON.stringify(edit.translation)}`);
     fields.push(
@@ -215,6 +248,30 @@ function insertFieldsLf(raw: string, edits: Edit[]): string {
     out = out.slice(0, lastField) + added + out.slice(end);
   }
   return out;
+}
+
+// An item's text with its "wordGlossary" object rewritten, indented like the field itself.
+function replaceGlossary(body: string, entries: string[]): string {
+  const at = body.indexOf('"wordGlossary"');
+  const open = body.indexOf("{", at);
+  let inString = false;
+  let escaped = false;
+  let close = -1;
+  for (let i = open + 1; i < body.length && close < 0; i += 1) {
+    const char = body[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === "\\") escaped = true;
+      else if (char === '"') inString = false;
+    } else if (char === '"') inString = true;
+    else if (char === "}") close = i;
+  }
+  const lineStart = body.lastIndexOf("\n", at) + 1;
+  const indent = body.slice(lineStart, at);
+  const block = /^[ \t]*$/.test(indent)
+    ? `{\n${entries.map((entry) => `${indent}  ${entry}`).join(",\n")}\n${indent}}`
+    : `{ ${entries.join(", ")} }`;
+  return body.slice(0, open) + block + body.slice(close + 1);
 }
 
 function sameExceptAdded(before: Item[], after: Item[], edits: Edit[]): boolean {
@@ -234,7 +291,10 @@ async function glossFile(language: string, file: string, options: ReturnType<typ
   const raw = fs.readFileSync(filePath, "utf8");
   const items: Item[] = JSON.parse(raw);
   if (!Array.isArray(items)) return 0;
-  const todo = items.map((item, index) => ({ item, index })).filter(({ item }) => needsGloss(item)).slice(0, budget.left);
+  const todo = items
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => needsGloss(item, options.fill))
+    .slice(0, budget.left);
   if (!todo.length) return 0;
   budget.left -= todo.length;
   console.log(`${language}/${file}: ${todo.length} items`);
@@ -255,6 +315,30 @@ async function glossFile(language: string, file: string, options: ReturnType<typ
         continue;
       }
       const item = items[entry.index];
+      if (options.fill) {
+        // Only the words that were missing; the meanings already there stay as they are.
+        const added = Object.fromEntries(
+          missingWords(item).filter((word) => gloss.glossary[word]).map((word) => [word, gloss.glossary[word]])
+        );
+        if (!Object.keys(added).length) {
+          console.warn(`  ${entry.id}: still no meaning for ${missingWords(item).join(", ")}`);
+          continue;
+        }
+        const glossary: Record<string, string> = {};
+        for (const word of entry.words) {
+          const meaning = item.wordGlossary[word] ?? added[word];
+          if (meaning) glossary[word] = meaning;
+        }
+        for (const [word, meaning] of Object.entries(item.wordGlossary as Record<string, string>)) {
+          if (!(word in glossary)) glossary[word] = meaning;
+        }
+        edits.push({ index: entry.index, glossary, replace: true });
+        if (options.dryRun) {
+          console.log(`  ${entry.id}  ${entry.sentence}`);
+          console.log(`    + ${Object.entries(added).map(([word, meaning]) => `${word}: ${meaning}`).join(" · ")}`);
+        }
+        continue;
+      }
       edits.push({
         index: entry.index,
         translation: String(item.translation || "").trim() ? undefined : gloss.translation,

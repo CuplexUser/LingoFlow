@@ -10,7 +10,14 @@
     ],
     "acceptedAnswers": [
       "No me encuentro bien."
-    ]
+    ],
+    "translation": "I don't feel well.",
+    "wordGlossary": {
+      "no": "not",
+      "me": "myself",
+      "siento": "I feel",
+      "bien": "well"
+    }
   },
   {
     "id": "es-he-2",
@@ -20,7 +27,16 @@
     "correctAnswer": "¿Dónde está el hospital más cercano?",
     "hints": [
       "'Más cercano' = nearest; it agrees with masculine 'hospital'."
-    ]
+    ],
+    "translation": "Where is the nearest hospital?",
+    "wordGlossary": {
+      "dónde": "where",
+      "está": "is",
+      "el": "the",
+      "hospital": "hospital",
+      "más": "most",
+      "cercano": "near"
+    }
   },
   {
     "id": "es-he-3",
@@ -33,7 +49,14 @@
     ],
     "acceptedAnswers": [
       "Me duele la cabeza."
-    ]
+    ],
+    "translation": "I have a headache.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "dolor": "pain",
+      "de": "of",
+      "cabeza": "head"
+    }
   },
   {
     "id": "es-he-13",
@@ -44,7 +67,12 @@
     "hints": [
       "Use 'I have a...' for symptoms."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I have a fever.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "fiebre": "fever"
+    }
   },
   {
     "id": "es-he-14",
@@ -54,7 +82,14 @@
     "correctAnswer": "¿Hay una farmacia cerca?",
     "hints": [
       "'Hay' = there is/are; 'cerca' = nearby."
-    ]
+    ],
+    "translation": "Is there a pharmacy nearby?",
+    "wordGlossary": {
+      "hay": "there is",
+      "una": "a",
+      "farmacia": "pharmacy",
+      "cerca": "nearby"
+    }
   },
   {
     "id": "es-he-15",
@@ -64,7 +99,14 @@
     "correctAnswer": "Me duele el estómago.",
     "hints": [
       "'Hurts' is the verb for pain."
-    ]
+    ],
+    "translation": "My stomach hurts.",
+    "wordGlossary": {
+      "me": "to me",
+      "duele": "hurts",
+      "el": "the",
+      "estómago": "stomach"
+    }
   },
   {
     "id": "es-he-16",
@@ -80,7 +122,11 @@
       "médico",
       "médica",
       "doctora"
-    ]
+    ],
+    "translation": "doctor",
+    "wordGlossary": {
+      "doctor": "doctor"
+    }
   },
   {
     "id": "es-he-17",
@@ -93,7 +139,15 @@
     ],
     "acceptedAnswers": [
       "Soy alérgica a la penicilina."
-    ]
+    ],
+    "translation": "I am allergic to penicillin.",
+    "wordGlossary": {
+      "soy": "I am",
+      "alérgico": "allergic",
+      "a": "to",
+      "la": "the",
+      "penicilina": "penicillin"
+    }
   },
   {
     "id": "es-he-18",
@@ -106,7 +160,15 @@
     ],
     "acceptedAnswers": [
       "¿Puede llamar a una ambulancia?"
-    ]
+    ],
+    "translation": "Can you call an ambulance?",
+    "wordGlossary": {
+      "puedes": "you can",
+      "llamar": "call",
+      "a": "to",
+      "una": "an",
+      "ambulancia": "ambulance"
+    }
   },
   {
     "id": "es-he-19",
@@ -117,7 +179,13 @@
     "hints": [
       "Short, clear phrase for emergencies."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "I need a doctor.",
+    "wordGlossary": {
+      "necesito": "I need",
+      "un": "a",
+      "médico": "doctor"
+    }
   },
   {
     "level": "a1",
@@ -128,7 +196,16 @@
       "Useful health question."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-he-a1-40"
+    "id": "es-he-a1-40",
+    "translation": "Where is the nearest pharmacy?",
+    "wordGlossary": {
+      "dónde": "where",
+      "está": "is",
+      "la": "the",
+      "farmacia": "pharmacy",
+      "más": "most",
+      "cercana": "near"
+    }
   },
   {
     "level": "a1",
@@ -139,7 +216,15 @@
       "Healthy habit statement."
     ],
     "exerciseType": "flashcard",
-    "id": "es-he-a1-41"
+    "id": "es-he-a1-41",
+    "translation": "I drink water every day.",
+    "wordGlossary": {
+      "bebo": "I drink",
+      "agua": "water",
+      "todos": "all",
+      "los": "the",
+      "días": "days"
+    }
   },
   {
     "id": "es-he-4",
@@ -153,7 +238,17 @@
     "acceptedAnswers": [
       "Hace tres días que me duele la garganta.",
       "He tenido dolor de garganta durante tres días."
-    ]
+    ],
+    "translation": "I have had a sore throat for three days.",
+    "wordGlossary": {
+      "llevo": "I have been",
+      "tres": "three",
+      "días": "days",
+      "con": "with",
+      "dolor": "pain",
+      "de": "of",
+      "garganta": "throat"
+    }
   },
   {
     "id": "es-he-5",
@@ -163,7 +258,18 @@
     "correctAnswer": "¿Puedo hacer una cita con el médico hoy?",
     "hints": [
       "Pay attention to the sentence structure."
-    ]
+    ],
+    "translation": "Can I make an appointment with the doctor today?",
+    "wordGlossary": {
+      "puedo": "I can",
+      "hacer": "make",
+      "una": "an",
+      "cita": "appointment",
+      "con": "with",
+      "el": "the",
+      "médico": "doctor",
+      "hoy": "today"
+    }
   },
   {
     "id": "es-he-6",
@@ -177,7 +283,18 @@
     "acceptedAnswers": [
       "Tengo que tomar estas pastillas dos veces al día.",
       "Necesito tomar estas pastillas dos veces al día."
-    ]
+    ],
+    "translation": "I need to take these tablets twice a day.",
+    "wordGlossary": {
+      "necesito": "I need",
+      "tomar": "to take",
+      "estas": "these",
+      "tabletas": "tablets",
+      "dos": "two",
+      "veces": "times",
+      "al": "per",
+      "día": "day"
+    }
   },
   {
     "id": "es-he-20",
@@ -192,7 +309,15 @@
       "Estoy mareada desde esta mañana.",
       "Me he sentido mareado desde esta mañana.",
       "Me he sentido mareada desde esta mañana."
-    ]
+    ],
+    "translation": "I have been dizzy since this morning.",
+    "wordGlossary": {
+      "estoy": "I am",
+      "mareado": "dizzy",
+      "desde": "since",
+      "esta": "this",
+      "mañana": "morning"
+    }
   },
   {
     "id": "es-he-21",
@@ -202,7 +327,18 @@
     "correctAnswer": "¿Cuáles son los efectos secundarios de este medicamento?",
     "hints": [
       "Use 'what are' to ask about multiple things."
-    ]
+    ],
+    "translation": "What are the side effects of this medication?",
+    "wordGlossary": {
+      "cuáles": "what",
+      "son": "are",
+      "los": "the",
+      "efectos": "effects",
+      "secundarios": "side",
+      "de": "of",
+      "este": "this",
+      "medicamento": "medication"
+    }
   },
   {
     "id": "es-he-22",
@@ -215,7 +351,16 @@
     ],
     "acceptedAnswers": [
       "Me torcí el tobillo mientras hacía senderismo."
-    ]
+    ],
+    "translation": "I twisted my ankle while hiking.",
+    "wordGlossary": {
+      "me": "myself",
+      "torcí": "I twisted",
+      "el": "my",
+      "tobillo": "ankle",
+      "haciendo": "doing",
+      "senderismo": "hiking"
+    }
   },
   {
     "id": "es-he-23",
@@ -225,7 +370,16 @@
     "correctAnswer": "¿Necesito una receta para este medicamento?",
     "hints": [
       "Yes/no question with 'do I need'."
-    ]
+    ],
+    "translation": "Do I need a prescription for this medication?",
+    "wordGlossary": {
+      "necesito": "I need",
+      "una": "a",
+      "receta": "prescription",
+      "para": "for",
+      "este": "this",
+      "medicamento": "medication"
+    }
   },
   {
     "id": "es-he-24",
@@ -235,7 +389,16 @@
     "correctAnswer": "Tengo una erupción en el brazo.",
     "hints": [
       "Describe the symptom and its location."
-    ]
+    ],
+    "translation": "I have a rash on my arm.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "una": "a",
+      "erupción": "rash",
+      "en": "on",
+      "el": "the",
+      "brazo": "arm"
+    }
   },
   {
     "id": "es-he-25",
@@ -246,7 +409,16 @@
     "hints": [
       "Use 'gets worse' to describe worsening symptoms."
     ],
-    "exerciseType": "build_sentence"
+    "exerciseType": "build_sentence",
+    "translation": "The pain gets worse when I move.",
+    "wordGlossary": {
+      "el": "the",
+      "dolor": "pain",
+      "empeora": "gets worse",
+      "cuando": "when",
+      "me": "myself",
+      "muevo": "I move"
+    }
   },
   {
     "id": "es-he-26",
@@ -256,7 +428,12 @@
     "correctAnswer": "¿Es contagioso?",
     "hints": [
       "Simple yes/no question with 'is this'."
-    ]
+    ],
+    "translation": "Is it contagious?",
+    "wordGlossary": {
+      "es": "is it",
+      "contagioso": "contagious"
+    }
   },
   {
     "level": "a2",
@@ -266,7 +443,16 @@
     "hints": [
       "Advice with 'should'."
     ],
-    "id": "es-he-a2-49"
+    "id": "es-he-a2-49",
+    "translation": "I should sleep more during the week.",
+    "wordGlossary": {
+      "debería": "I should",
+      "dormir": "sleep",
+      "más": "more",
+      "durante": "during",
+      "la": "the",
+      "semana": "week"
+    }
   },
   {
     "level": "a2",
@@ -277,7 +463,15 @@
       "Routine health question."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-he-a2-50"
+    "id": "es-he-a2-50",
+    "translation": "How often do you exercise?",
+    "wordGlossary": {
+      "con": "with",
+      "qué": "what",
+      "frecuencia": "frequency",
+      "haces": "you do",
+      "ejercicio": "exercise"
+    }
   },
   {
     "level": "a2",
@@ -298,7 +492,15 @@
     ],
     "acceptedAnswers": [
       "sanas"
-    ]
+    ],
+    "wordGlossary": {
+      "comencé": "I started",
+      "a": "to",
+      "cocinar": "cook",
+      "comidas": "meals",
+      "más": "more",
+      "saludables": "healthy"
+    }
   },
   {
     "id": "es-he-7",
@@ -312,7 +514,18 @@
     "acceptedAnswers": [
       "Tengo una enfermedad crónica que requiere medicación regular.",
       "Tengo una condición preexistente que requiere medicación regular."
-    ]
+    ],
+    "translation": "I have a prior condition that requires regular medication.",
+    "wordGlossary": {
+      "tengo": "I have",
+      "una": "a",
+      "enfermedad": "condition",
+      "previa": "prior",
+      "que": "that",
+      "requiere": "requires",
+      "medicación": "medication",
+      "regular": "regular"
+    }
   },
   {
     "id": "es-he-8",
@@ -325,7 +538,17 @@
     ],
     "acceptedAnswers": [
       "¿Sería seguro hacer ejercicio con esta condición?"
-    ]
+    ],
+    "translation": "Would it be safe to exercise with this condition?",
+    "wordGlossary": {
+      "sería": "would it be",
+      "seguro": "safe",
+      "hacer": "to do",
+      "ejercicio": "exercise",
+      "con": "with",
+      "esta": "this",
+      "enfermedad": "condition"
+    }
   },
   {
     "id": "es-he-9",
@@ -335,7 +558,19 @@
     "correctAnswer": "Quisiera una segunda opinión antes de decidir sobre cirugía.",
     "hints": [
       "'A second opinion' means consulting another doctor."
-    ]
+    ],
+    "translation": "I would like a second opinion before deciding on surgery.",
+    "wordGlossary": {
+      "quisiera": "I would like",
+      "una": "a",
+      "segunda": "second",
+      "opinión": "opinion",
+      "antes": "before",
+      "de": "before",
+      "decidir": "deciding",
+      "sobre": "on",
+      "cirugía": "surgery"
+    }
   },
   {
     "id": "es-he-27",
@@ -345,7 +580,18 @@
     "correctAnswer": "Los síntomas comenzaron gradualmente y han estado empeorando.",
     "hints": [
       "Use present perfect continuous for an ongoing trend."
-    ]
+    ],
+    "translation": "The symptoms started gradually and have been getting worse.",
+    "wordGlossary": {
+      "los": "the",
+      "síntomas": "symptoms",
+      "comenzaron": "started",
+      "gradualmente": "gradually",
+      "y": "and",
+      "han": "have",
+      "estado": "been",
+      "empeorando": "getting worse"
+    }
   },
   {
     "id": "es-he-28",
@@ -355,7 +601,22 @@
     "correctAnswer": "¿Cuánto tiempo debo esperar antes de que los antibióticos empiecen a funcionar?",
     "hints": [
       "Use 'should I' for advice-seeking questions."
-    ]
+    ],
+    "translation": "How long should I wait before the antibiotics start to work?",
+    "wordGlossary": {
+      "cuánto": "how much",
+      "tiempo": "time",
+      "debo": "I should",
+      "esperar": "wait",
+      "antes": "before",
+      "de": "before",
+      "que": "that",
+      "los": "the",
+      "antibióticos": "antibiotics",
+      "empiecen": "start",
+      "a": "to",
+      "funcionar": "work"
+    }
   },
   {
     "id": "es-he-29",
@@ -368,7 +629,21 @@
     ],
     "acceptedAnswers": [
       "He estado siguiendo una dieta baja en sodio por consejo de mi médico."
-    ]
+    ],
+    "translation": "I follow a low sodium diet on my doctor's advice.",
+    "wordGlossary": {
+      "sigo": "I follow",
+      "una": "a",
+      "dieta": "diet",
+      "baja": "low",
+      "en": "in",
+      "sodio": "sodium",
+      "por": "on",
+      "consejo": "advice",
+      "de": "of",
+      "mi": "my",
+      "médico": "doctor"
+    }
   },
   {
     "id": "es-he-30",
@@ -378,7 +653,19 @@
     "correctAnswer": "Me preocupa que mi presión arterial haya estado fluctuando.",
     "hints": [
       "Express worry with 'I am concerned that'."
-    ]
+    ],
+    "translation": "I am concerned that my blood pressure has been fluctuating.",
+    "wordGlossary": {
+      "me": "me",
+      "preocupa": "worries",
+      "que": "that",
+      "mi": "my",
+      "presión": "pressure",
+      "arterial": "blood",
+      "haya": "has",
+      "estado": "been",
+      "fluctuando": "fluctuating"
+    }
   },
   {
     "id": "es-he-31",
@@ -389,7 +676,22 @@
     "hints": [
       "Give specific detail and use 'lately' for recent changes."
     ],
-    "exerciseType": "roleplay"
+    "exerciseType": "roleplay",
+    "translation": "I normally sleep about six hours, but lately I wake up at night.",
+    "wordGlossary": {
+      "normalmente": "normally",
+      "duermo": "I sleep",
+      "unas": "about",
+      "seis": "six",
+      "horas": "hours",
+      "pero": "but",
+      "últimamente": "lately",
+      "me": "myself",
+      "despierto": "I wake up",
+      "por": "at",
+      "la": "the",
+      "noche": "night"
+    }
   },
   {
     "id": "es-he-32",
@@ -399,7 +701,19 @@
     "correctAnswer": "Actualmente estoy tomando medicamentos para la presión arterial alta.",
     "hints": [
       "'Actualmente' means 'currently' — not 'actually'."
-    ]
+    ],
+    "translation": "I am currently taking medications for high blood pressure.",
+    "wordGlossary": {
+      "actualmente": "currently",
+      "estoy": "I am",
+      "tomando": "taking",
+      "medicamentos": "medications",
+      "para": "for",
+      "la": "the",
+      "presión": "pressure",
+      "arterial": "blood",
+      "alta": "high"
+    }
   },
   {
     "id": "es-he-33",
@@ -409,7 +723,23 @@
     "correctAnswer": "¿Hay algún cambio de estilo de vida que debería hacer junto a este tratamiento?",
     "hints": [
       "Use 'alongside' to mean 'in addition to'."
-    ]
+    ],
+    "translation": "Are there any lifestyle changes I should make alongside this treatment?",
+    "wordGlossary": {
+      "hay": "are there",
+      "algún": "any",
+      "cambio": "change",
+      "de": "of",
+      "estilo": "style",
+      "vida": "life",
+      "que": "that",
+      "debería": "I should",
+      "hacer": "make",
+      "junto": "alongside",
+      "a": "to",
+      "este": "this",
+      "tratamiento": "treatment"
+    }
   },
   {
     "level": "b1",
@@ -419,7 +749,17 @@
     "hints": [
       "Health impact sentence."
     ],
-    "id": "es-he-b1-59"
+    "id": "es-he-b1-59",
+    "translation": "Stress affects my concentration at work.",
+    "wordGlossary": {
+      "el": "the",
+      "estrés": "stress",
+      "afecta": "affects",
+      "mi": "my",
+      "concentración": "concentration",
+      "en": "at",
+      "trabajo": "work"
+    }
   },
   {
     "level": "b1",
@@ -430,7 +770,20 @@
       "Coping strategy prompt."
     ],
     "exerciseType": "build_sentence",
-    "id": "es-he-b1-60"
+    "id": "es-he-b1-60",
+    "translation": "What helps you recover after a difficult week?",
+    "wordGlossary": {
+      "qué": "what",
+      "te": "you",
+      "ayuda": "helps",
+      "a": "to",
+      "recuperarte": "recover",
+      "después": "after",
+      "de": "after",
+      "una": "a",
+      "semana": "week",
+      "difícil": "difficult"
+    }
   },
   {
     "level": "b1",
@@ -448,7 +801,16 @@
       "mejoré",
       "mejora",
       "empeoró"
-    ]
+    ],
+    "wordGlossary": {
+      "reduje": "I reduced",
+      "el": "the",
+      "azúcar": "sugar",
+      "y": "and",
+      "mejoró": "improved",
+      "mi": "my",
+      "energía": "energy"
+    }
   },
   {
     "id": "es-he-10",
@@ -461,7 +823,22 @@
     ],
     "acceptedAnswers": [
       "Agradecería que me remitieran a un especialista para hacer más pruebas."
-    ]
+    ],
+    "translation": "I would appreciate it if you could refer me to a specialist to do more tests.",
+    "wordGlossary": {
+      "le": "you",
+      "agradecería": "would appreciate",
+      "que": "that",
+      "me": "me",
+      "derivara": "would refer",
+      "a": "to",
+      "un": "a",
+      "especialista": "specialist",
+      "para": "to",
+      "hacer": "do",
+      "más": "more",
+      "pruebas": "tests"
+    }
   },
   {
     "id": "es-he-11",
@@ -471,7 +848,22 @@
     "correctAnswer": "¿Cuáles son las implicaciones a largo plazo de dejar esto sin tratar?",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "What are the long-term implications of leaving this untreated?",
+    "wordGlossary": {
+      "cuáles": "what",
+      "son": "are",
+      "las": "the",
+      "implicaciones": "implications",
+      "a": "at",
+      "largo": "long",
+      "plazo": "term",
+      "de": "of",
+      "dejar": "leaving",
+      "esto": "this",
+      "sin": "without",
+      "tratar": "treating"
+    }
   },
   {
     "id": "es-he-12",
@@ -481,7 +873,22 @@
     "correctAnswer": "Me gustaría discutir los riesgos y beneficios antes de consentir el procedimiento.",
     "hints": [
       "Focus on natural phrasing and word order."
-    ]
+    ],
+    "translation": "I would like to discuss the risks and benefits before consenting to the procedure.",
+    "wordGlossary": {
+      "me": "I would like",
+      "gustaría": "I would like",
+      "discutir": "to discuss",
+      "los": "the",
+      "riesgos": "risks",
+      "y": "and",
+      "beneficios": "benefits",
+      "antes": "before",
+      "de": "before",
+      "consentir": "consenting",
+      "el": "the",
+      "procedimiento": "procedure"
+    }
   },
   {
     "id": "es-he-34",
@@ -491,7 +898,20 @@
     "correctAnswer": "La evidencia sugiere que la intervención temprana mejora significativamente los resultados.",
     "hints": [
       "Formal, evidence-based language typical of medical discussions."
-    ]
+    ],
+    "translation": "Evidence suggests that early intervention significantly improves outcomes.",
+    "wordGlossary": {
+      "la": "the",
+      "evidencia": "evidence",
+      "sugiere": "suggests",
+      "que": "that",
+      "intervención": "intervention",
+      "temprana": "early",
+      "mejora": "improves",
+      "significativamente": "significantly",
+      "los": "the",
+      "resultados": "outcomes"
+    }
   },
   {
     "id": "es-he-35",
@@ -501,7 +921,18 @@
     "correctAnswer": "¿Hay contraindicaciones con la medicación que ya tomo?",
     "hints": [
       "'Contraindications' are reasons a treatment should not be used."
-    ]
+    ],
+    "translation": "Are there any contraindications with the medication I already take?",
+    "wordGlossary": {
+      "hay": "are there",
+      "contraindicaciones": "contraindications",
+      "con": "with",
+      "la": "the",
+      "medicación": "medication",
+      "que": "that",
+      "ya": "already",
+      "tomo": "I take"
+    }
   },
   {
     "id": "es-he-36",
@@ -511,7 +942,21 @@
     "correctAnswer": "Quiero explorar alternativas no invasivas antes de decidirme por la cirugía.",
     "hints": [
       "'Non-invasive' means no cutting or entering the body."
-    ]
+    ],
+    "translation": "I want to explore non-invasive alternatives before deciding on surgery.",
+    "wordGlossary": {
+      "quiero": "I want",
+      "explorar": "to explore",
+      "alternativas": "alternatives",
+      "no": "non",
+      "invasivas": "invasive",
+      "antes": "before",
+      "de": "before",
+      "decidirme": "deciding",
+      "por": "on",
+      "la": "the",
+      "cirugía": "surgery"
+    }
   },
   {
     "id": "es-he-37",
@@ -521,7 +966,22 @@
     "correctAnswer": "El empeoramiento de mi estado parece estar relacionado con el aumento del estrés.",
     "hints": [
       "'Deterioration' means worsening; 'correlate with' means linked to."
-    ]
+    ],
+    "translation": "The worsening of my condition seems to be related to increased stress.",
+    "wordGlossary": {
+      "el": "the",
+      "empeoramiento": "worsening",
+      "de": "of",
+      "mi": "my",
+      "estado": "condition",
+      "parece": "seems",
+      "estar": "to be",
+      "relacionado": "related",
+      "con": "with",
+      "aumento": "increase",
+      "del": "of the",
+      "estrés": "stress"
+    }
   },
   {
     "id": "es-he-38",
@@ -531,7 +991,19 @@
     "correctAnswer": "¿Sería aconsejable un tratamiento preventivo dados mis antecedentes familiares?",
     "hints": [
       "'Preventive' means aimed at stopping a problem before it starts."
-    ]
+    ],
+    "translation": "Would a preventive treatment be advisable given my family history?",
+    "wordGlossary": {
+      "sería": "would be",
+      "aconsejable": "advisable",
+      "un": "a",
+      "tratamiento": "treatment",
+      "preventivo": "preventive",
+      "dados": "given",
+      "mis": "my",
+      "antecedentes": "history",
+      "familiares": "family"
+    }
   },
   {
     "level": "b2",
@@ -541,7 +1013,20 @@
     "hints": [
       "Advanced health framing."
     ],
-    "id": "es-he-b2-69"
+    "id": "es-he-b2-69",
+    "translation": "Preventive care is more effective than reactive treatment.",
+    "wordGlossary": {
+      "la": "the",
+      "atención": "care",
+      "preventiva": "preventive",
+      "es": "is",
+      "más": "more",
+      "eficaz": "effective",
+      "que": "than",
+      "el": "the",
+      "tratamiento": "treatment",
+      "reactivo": "reactive"
+    }
   },
   {
     "level": "b2",
@@ -559,7 +1044,21 @@
       "acceder",
       "accesible",
       "éxito"
-    ]
+    ],
+    "wordGlossary": {
+      "qué": "what",
+      "políticas": "policies",
+      "pueden": "can",
+      "mejorar": "improve",
+      "el": "the",
+      "acceso": "access",
+      "a": "to",
+      "la": "the",
+      "atención": "care",
+      "de": "of",
+      "salud": "health",
+      "mental": "mental"
+    }
   },
   {
     "level": "b2",
@@ -570,6 +1069,20 @@
       "Abstract comparison sentence."
     ],
     "exerciseType": "dialogue_turn",
-    "id": "es-he-b2-71"
+    "id": "es-he-b2-71",
+    "translation": "Sustainable routines matter more than short-term motivation.",
+    "wordGlossary": {
+      "las": "the",
+      "rutinas": "routines",
+      "sostenibles": "sustainable",
+      "importan": "matter",
+      "más": "more",
+      "que": "than",
+      "la": "the",
+      "motivación": "motivation",
+      "a": "in the",
+      "corto": "short",
+      "plazo": "term"
+    }
   }
 ]
