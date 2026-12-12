@@ -284,18 +284,44 @@ test("a wrong cloze pick explains what the gap needs", async () => {
   expect(screen.getByText("Je … desto: the more … the more.", { selector: ".feedback span" })).toBeInTheDocument();
 });
 
-test("a learner can report an exercise from the wrong-answer panel", async () => {
+test("a learner can report an exercise with a comment before answering it", async () => {
   const user = userEvent.setup();
   const report = vi.spyOn(api, "reportContent").mockResolvedValue({ ok: true });
   render(<SessionPlayer session={clozeSession()} onBack={() => {}} onFinish={() => {}} onSnapshot={() => {}} />);
 
-  await user.click(screen.getByRole("button", { name: "dann" }));
-  await user.click(screen.getByRole("button", { name: "Check" }));
   await user.click(screen.getByRole("button", { name: "Report a problem" }));
-  await user.click(screen.getByRole("button", { name: "More than one answer fits" }));
+  const send = screen.getByRole("button", { name: "Send report" });
+  expect(send).toBeDisabled();
 
-  expect(report).toHaveBeenCalledWith({ language: "german", itemId: "cl1", reason: "several-answers" });
+  await user.click(screen.getByRole("radio", { name: "My answer should be accepted" }));
+  // Typing in the comment must not trigger the exercise's keyboard shortcuts.
+  await user.type(screen.getByRole("textbox", { name: "Comment (optional)" }), "1 dann fits too");
+  await user.click(send);
+
+  expect(report).toHaveBeenCalledWith({
+    language: "german",
+    itemId: "cl1",
+    reason: "several-answers",
+    comment: "1 dann fits too"
+  });
   expect(await screen.findByText("Thanks. We'll take a look at this exercise.")).toBeInTheDocument();
+  expect(screen.queryByText("Incorrect. Try again before moving on.")).not.toBeInTheDocument();
+  report.mockRestore();
+});
+
+test("the report panel closes without sending on cancel", async () => {
+  const user = userEvent.setup();
+  const report = vi.spyOn(api, "reportContent").mockResolvedValue({ ok: true });
+  render(<SessionPlayer session={clozeSession()} onBack={() => {}} onFinish={() => {}} onSnapshot={() => {}} />);
+
+  await user.click(screen.getByRole("button", { name: "Report a problem" }));
+  await user.click(screen.getByRole("radio", { name: "Typo or grammar mistake" }));
+  await user.click(screen.getByRole("button", { name: "Cancel" }));
+
+  await waitFor(() => {
+    expect(screen.queryByRole("button", { name: "Send report" })).not.toBeInTheDocument();
+  });
+  expect(report).not.toHaveBeenCalled();
   report.mockRestore();
 });
 

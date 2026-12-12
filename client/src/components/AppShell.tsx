@@ -150,9 +150,15 @@ export function AppShell() {
     courseLanguages,
     bookmarks,
     pendingContributionCount,
+    openReportCount,
     activeLanguageLabel,
     switchCourseLanguage
   } = useCourse();
+  const adminTitle = [
+    pendingContributionCount > 0 ? `${pendingContributionCount} pending` : "",
+    openReportCount > 0 ? `${openReportCount} reported` : ""
+  ].filter(Boolean).join(", ");
+  const adminBadgeCount = pendingContributionCount + openReportCount;
   const {
     activeCourseLanguage,
     activeSession,
@@ -243,7 +249,7 @@ export function AppShell() {
               <button
                 className={`icon-btn${activePage === "admin" ? " active" : ""}`}
                 type="button"
-                title={`Admin${pendingContributionCount > 0 ? ` (${pendingContributionCount} pending)` : ""}`}
+                title={`Admin${adminTitle ? ` (${adminTitle})` : ""}`}
                 aria-label="Admin"
                 onClick={() => navigateToPage("admin")}
               >
@@ -251,8 +257,8 @@ export function AppShell() {
                   <rect x="1.5" y="1.5" width="13" height="13" rx="1.5"/>
                   <path d="M1.5 5.5h13M5.5 5.5v9"/>
                 </svg>
-                {pendingContributionCount > 0 ? (
-                  <span className="badge">{pendingContributionCount > 99 ? "99+" : pendingContributionCount}</span>
+                {adminBadgeCount > 0 ? (
+                  <span className="badge">{adminBadgeCount > 99 ? "99+" : adminBadgeCount}</span>
                 ) : null}
               </button>
             ) : null}

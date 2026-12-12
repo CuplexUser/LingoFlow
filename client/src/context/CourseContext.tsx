@@ -26,6 +26,9 @@ export type CourseContextValue = {
   bookmarksLoading: boolean;
   bookmarksError: string;
   pendingContributionCount: number;
+  // Exercises with open learner reports, for the admin badge and Reports tab.
+  openReportCount: number;
+  setOpenReportCount: (count: number) => void;
   activeLanguageLabel: string;
   setDraftSettings: React.Dispatch<React.SetStateAction<LearnerSettings>>;
   switchCourseLanguage: (lang: string) => Promise<void>;

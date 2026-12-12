@@ -8,6 +8,7 @@ import {
   MatchingPanel,
   MultipleChoicePanel,
   PracticeWordsPanel,
+  ReportProblemPanel,
   SourceTextWithHints,
   SpeedPicker,
   SPEED_OPTIONS,
@@ -126,6 +127,9 @@ export function SessionPlayer({ session, onBack, onFinish, onSnapshot }: Session
   });
   const [speakingDisabled, setSpeakingDisabled] = useState(() => resumeState.speakingDisabled || false);
   const [bookmarkedIds, setBookmarkedIds] = useState<Set<string>>(new Set());
+  // The exercise whose report panel is open, and the ones reported this session.
+  const [reportingId, setReportingId] = useState<string | null>(null);
+  const [reportedIds, setReportedIds] = useState<Set<string>>(new Set());
   const draggedWordIndexRef = useRef<number | null>(null);
   const builtWordDropHandledRef = useRef(false);
 
@@ -538,6 +542,11 @@ export function SessionPlayer({ session, onBack, onFinish, onSnapshot }: Session
     speakText("answer" in question ? String(question.answer || "") : "", listenSpeed);
   }
 
+  // Every exercise comes from the course content except the generated word-matching round.
+  const canReport = question.type !== "practice_words";
+  // The panel belongs to one exercise, so it closes when the session moves on.
+  const reportOpen = canReport && reportingId === question.id;
+
   return (
     <section className="panel lesson-player">
       <div className="lesson-header">
@@ -577,7 +586,38 @@ export function SessionPlayer({ session, onBack, onFinish, onSnapshot }: Session
             <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
           </svg>
         </button>
+        {canReport ? (
+          <button
+            type="button"
+            className={`report-btn${reportedIds.has(question.id) ? " reported" : ""}${reportOpen ? " active" : ""}`}
+            onClick={() => setReportingId(reportOpen ? null : question.id)}
+            title={reportedIds.has(question.id) ? "Reported" : "Report a problem"}
+            aria-label="Report a problem"
+            aria-expanded={reportOpen}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill={reportedIds.has(question.id) ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 22V4" />
+              <path d="M4 4h12l-2 4 2 4H4" />
+            </svg>
+          </button>
+        ) : null}
       </div>
+
+      {reportOpen ? (
+        <ReportProblemPanel
+          key={`report-${question.id}`}
+          onSend={async (reason, comment) => {
+            await api.reportContent({
+              language: session.language,
+              itemId: question.id,
+              reason,
+              ...(comment ? { comment } : {})
+            });
+          }}
+          onSent={() => setReportedIds((prev) => new Set(prev).add(question.id))}
+          onClose={() => setReportingId(null)}
+        />
+      ) : null}
 
       <div key={question.id} className="question-body">
         <h2>{isReversed ? "Translate to English" : question.type === "cloze_sentence" ? "Fill in the blank" : question.prompt}</h2>
@@ -807,9 +847,6 @@ export function SessionPlayer({ session, onBack, onFinish, onSnapshot }: Session
           feedback={feedback}
           builtWords={builtWords}
           onReveal={revealAnswer}
-          onReport={async (reason) => {
-            await api.reportContent({ language: session.language, itemId: question.id, reason });
-          }}
         />
 
         {question.type !== "practice_words" && question.type !== "flashcard" ? (

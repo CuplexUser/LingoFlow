@@ -574,9 +574,81 @@ test("learners report an exercise and admins see the reports with the item", asy
   const listed = await fetch(`${adminSrv.base}/api/admin/content-reports`, { headers: learner });
   assert.equal(listed.status, 200);
   const { reports } = await listed.json() as any;
-  const entry = reports.find((row: any) => row.itemId === "es-fo-a2-51" && row.reason === "several-answers");
+  const entry = reports.find((row: any) => row.itemId === "es-fo-a2-51");
   assert.ok(entry, "expected the report in the list");
   assert.equal(entry.reports, 1);
+  assert.deepEqual(entry.reasons, { "several-answers": 1 });
+  assert.equal(entry.status, "open");
   assert.equal(entry.category, "food_cooking");
   assert.equal(entry.correctAnswer, "Comimos");
+});
+
+test("admins resolve reported exercises, and a new report reopens them", async (t) => {
+  const previous = process.env.CONTRIBUTION_REVIEWER_EMAILS;
+  const srv = await TestServer.start();
+  t.after(() => {
+    srv.close();
+    process.env.CONTRIBUTION_REVIEWER_EMAILS = previous;
+  });
+  const learner = await createAuthHeaders(srv.base, "report-lifecycle-learner");
+  const admin = await createAuthHeaders(srv.base, "report-lifecycle-admin");
+  process.env.CONTRIBUTION_REVIEWER_EMAILS = admin.email;
+  const adminSrv = await TestServer.start();
+  t.after(() => adminSrv.close());
+
+  const itemId = "es-fo-a1-39";
+  const report = (body: Record<string, string>) => fetch(`${adminSrv.base}/api/content/report`, {
+    method: "POST",
+    headers: learner,
+    body: JSON.stringify({ language: "spanish", itemId, ...body })
+  });
+  const list = async (status: string) => {
+    const res = await fetch(`${adminSrv.base}/api/admin/content-reports?status=${status}`, { headers: admin });
+    assert.equal(res.status, 200);
+    return ((await res.json()) as any).reports.find((row: any) => row.itemId === itemId);
+  };
+  const openCount = async (headers: any) =>
+    ((await (await fetch(`${adminSrv.base}/api/admin/content-reports/count`, { headers })).json()) as any).count;
+  const setStatus = (status: string) => fetch(`${adminSrv.base}/api/admin/content-reports`, {
+    method: "PATCH",
+    headers: admin,
+    body: JSON.stringify({ language: "spanish", itemId, status })
+  });
+
+  assert.equal((await report({ reason: "hint", comment: "  'tiempo' shows as weather  " })).status, 201);
+  assert.equal((await report({ reason: "typo" })).status, 201);
+
+  const open = await list("open");
+  assert.equal(open.reports, 1, "one learner, counted once across reasons");
+  assert.deepEqual(open.reasons, { hint: 1, typo: 1 });
+  assert.deepEqual(open.comments.map((c: any) => c.text), ["'tiempo' shows as weather"]);
+  assert.ok(await openCount(admin) >= 1);
+  assert.equal(await openCount(learner), 0, "learners never see the count");
+
+  assert.equal((await fetch(`${adminSrv.base}/api/admin/content-reports`, {
+    method: "PATCH",
+    headers: learner,
+    body: JSON.stringify({ language: "spanish", itemId, status: "resolved" })
+  })).status, 403);
+  assert.equal((await setStatus("fixed")).status, 400);
+  assert.equal((await fetch(`${adminSrv.base}/api/admin/content-reports?status=fixed`, { headers: admin })).status, 400);
+
+  const countBefore = await openCount(admin);
+  assert.equal((await setStatus("in_progress")).status, 200);
+  assert.equal(await list("open"), undefined);
+  assert.equal((await list("in_progress")).resolvedAt, null);
+  assert.equal(await openCount(admin), countBefore - 1, "in-progress reports leave the badge");
+
+  const resolved = await setStatus("resolved");
+  assert.equal(resolved.status, 200);
+  assert.equal(((await resolved.json()) as any).updated, 2);
+  assert.equal(await list("open"), undefined);
+  assert.ok((await list("resolved")).resolvedAt, "resolved reports keep when they were resolved");
+
+  // The learner hits the same problem again: it was not fixed after all.
+  assert.equal((await report({ reason: "hint" })).status, 201);
+  const reopened = await list("open");
+  assert.deepEqual(reopened.reasons, { hint: 1 });
+  assert.deepEqual(reopened.comments.map((c: any) => c.text), ["'tiempo' shows as weather"]);
+  assert.deepEqual((await list("resolved")).reasons, { typo: 1 });
 });

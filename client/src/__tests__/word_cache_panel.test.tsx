@@ -30,6 +30,9 @@ function renderWordCache() {
       courseCategories={[]}
       onLoadContributions={async () => ({ items: [], total: 0 }) as never}
       onUpdateContributionStatus={async () => ({})}
+      pendingContributionCount={0}
+      openReportCount={0}
+      onOpenReportCountChange={() => {}}
     />
   );
   fireEvent.click(screen.getByRole("button", { name: "Word Cache" }));

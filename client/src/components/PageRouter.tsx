@@ -34,7 +34,10 @@ export function PageRouter() {
     removeBookmark,
     submitContribution,
     loadContributions,
-    updateContributionStatus
+    updateContributionStatus,
+    pendingContributionCount,
+    openReportCount,
+    setOpenReportCount
   } = useCourse();
   const {
     activeCourseLanguage,
@@ -168,6 +171,9 @@ export function PageRouter() {
         courseCategories={courseCategories}
         onLoadContributions={loadContributions}
         onUpdateContributionStatus={updateContributionStatus}
+        pendingContributionCount={pendingContributionCount}
+        openReportCount={openReportCount}
+        onOpenReportCountChange={setOpenReportCount}
       />
     );
   }

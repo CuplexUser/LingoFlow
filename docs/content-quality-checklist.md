@@ -26,9 +26,10 @@ Use this checklist before merging content-heavy updates.
   tag. A skill must belong to the item's unit and level (`skill-unknown`, `skill-wrong-unit`), and
   a skill with fewer than 3 items in a course is too thin for an exam (`skill-thin`). The
   `skills` test fails on any item left without a skill.
-- Learners can report an exercise from the wrong-answer panel. Admins see the reports, most
-  reported first, under "Learner reports" on the content stats page
-  (`GET /api/admin/content-reports`); review those items first.
+- Learners can report any exercise from the flag button next to the bookmark, with a reason and
+  an optional comment. Admins review them on the Admin → Reports tab
+  (`GET /api/admin/content-reports`), most reported first, and move each exercise to in
+  progress, resolved or dismissed; a new report reopens it. Review open reports first.
 
 ## AI review through work orders
 

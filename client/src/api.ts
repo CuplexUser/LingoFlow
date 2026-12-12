@@ -288,16 +288,28 @@ export type ContentStoryStats = {
   sentences: number;
 };
 
-// An exercise learners flagged from the wrong-answer panel, with how many did.
+export type ContentReportReason = "several-answers" | "wrong-answer" | "hint" | "typo" | "other";
+export type ContentReportStatus = "open" | "in_progress" | "resolved" | "dismissed";
+
+// An exercise learners reported, with how many did, for which reasons, and what they wrote.
 export type ContentReport = {
   language: string;
   itemId: string;
-  reason: "several-answers" | "wrong-answer" | "other";
+  status: ContentReportStatus;
   reports: number;
+  reasons: Partial<Record<ContentReportReason, number>>;
+  comments: { text: string; reason: ContentReportReason; createdAt: string }[];
   lastReportedAt: string;
+  resolvedAt: string | null;
   category: string;
+  level: string;
+  exerciseType: string;
   prompt: string;
   correctAnswer: string;
+  acceptedAnswers: string[];
+  translation: string;
+  // The exercise is no longer in the content (its id changed or it was removed).
+  missing: boolean;
 };
 
 export type ContentStatsData = {
@@ -626,7 +638,12 @@ export const api = {
   completeSession: (payload: SessionCompletePayload) =>
     request<CompleteSessionResponse>("/session/complete", { method: "POST", body: JSON.stringify(payload) }),
   getAchievements: () => request<Achievement[]>("/user/achievements"),
-  reportContent: (payload: { language: string; itemId: string; reason: "several-answers" | "wrong-answer" | "other" }) =>
+  reportContent: (payload: {
+    language: string;
+    itemId: string;
+    reason: ContentReportReason;
+    comment?: string;
+  }) =>
     request<{ ok: boolean }>("/content/report", { method: "POST", body: JSON.stringify(payload) }),
   getCommunityContributions: (params: {
     scope?: "mine" | "all";
@@ -703,7 +720,14 @@ export const api = {
       { method: "DELETE" }
     ),
   getContentStats: () => request<ContentStatsData>("/admin/content-stats"),
-  getContentReports: () => request<{ reports: ContentReport[] }>("/admin/content-reports"),
+  getContentReports: (status: ContentReportStatus = "open") =>
+    request<{ reports: ContentReport[] }>(`/admin/content-reports?status=${status}`),
+  getOpenContentReportCount: () => request<{ count: number }>("/admin/content-reports/count"),
+  updateContentReportStatus: (payload: { language: string; itemId: string; status: ContentReportStatus }) =>
+    request<{ ok: boolean; updated: number; openCount: number }>("/admin/content-reports", {
+      method: "PATCH",
+      body: JSON.stringify(payload)
+    }),
   fetchWordTranslations: (lang: string, words: string[]): Promise<Record<string, string>> => {
     if (!words.length) return Promise.resolve({});
     const params = new URLSearchParams({ lang, words: words.join(",") });

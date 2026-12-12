@@ -6,6 +6,15 @@ original roadmap.
 
 ---
 
+## Report a problem (learner feedback) — completed steps (2026-12-12)
+
+- [x] "Report a problem" flag next to the bookmark on every exercise (not only after a wrong
+      answer), with reasons (my answer should be accepted / the answer is wrong / a translation
+      or word hint is wrong / typo / other) and an optional comment.
+- [x] Admin → Reports tab: one card per reported exercise with its prompt, answer, reasons and
+      comments; statuses `open`, `in_progress`, `resolved`, `dismissed` with a filter for each;
+      a new report on a closed exercise reopens it. Open reports count toward the Admin badge.
+
 ## Phase 13: Content file restructuring — completed steps
 
 **Step 1 — Restructure content files** (directory-per-language, file-per-category)

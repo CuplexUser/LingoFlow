@@ -3814,7 +3814,11 @@ async function getUserGrowthStats({
 }
 
 // Problems learners report with an exercise ("more than one answer fits"). One row per
-// learner, item and reason, so reporting twice counts once.
+// learner, item and reason, so reporting twice counts once. A report is `open` until an
+// admin moves the exercise to `in_progress` (being looked at), `resolved` (fixed) or
+// `dismissed` (nothing wrong). Only open reports count toward the admin badge.
+type ContentReportStatus = "open" | "in_progress" | "resolved" | "dismissed";
+
 async function createContentReportsTable(): Promise<void> {
   await db.exec(`
     CREATE TABLE IF NOT EXISTS content_reports (
@@ -3827,37 +3831,114 @@ async function createContentReportsTable(): Promise<void> {
       UNIQUE(user_id, language, item_id, reason)
     );
   `);
+  const names = new Set((await db.columnInfo("content_reports")).map((column) => column.name));
+  if (!names.has("status")) {
+    await db.exec("ALTER TABLE content_reports ADD COLUMN status TEXT NOT NULL DEFAULT 'open'");
+  }
+  if (!names.has("comment")) {
+    await db.exec("ALTER TABLE content_reports ADD COLUMN comment TEXT NOT NULL DEFAULT ''");
+  }
+  if (!names.has("resolved_at")) {
+    await db.exec("ALTER TABLE content_reports ADD COLUMN resolved_at TEXT");
+  }
+  await db.exec(`
+    CREATE INDEX IF NOT EXISTS idx_content_reports_status
+    ON content_reports(status, language, item_id);
+  `);
 }
 
-async function reportContent({ userId, language, itemId, reason }: {
+// Reporting the same problem again reopens it (the exercise may have been marked fixed
+// when it wasn't) and replaces the comment when a new one is given.
+async function reportContent({ userId, language, itemId, reason, comment = "" }: {
   userId: number;
   language: string;
   itemId: string;
   reason: string;
+  comment?: string;
 }) {
   await db.prepare(`
-    INSERT INTO content_reports (user_id, language, item_id, reason)
-    VALUES (?, ?, ?, ?)
-    ON CONFLICT(user_id, language, item_id, reason) DO NOTHING
-  `).run(userId, language, itemId, reason);
+    INSERT INTO content_reports (user_id, language, item_id, reason, comment, created_at)
+    VALUES (?, ?, ?, ?, ?, ?)
+    ON CONFLICT(user_id, language, item_id, reason) DO UPDATE SET
+      status = 'open',
+      resolved_at = NULL,
+      created_at = excluded.created_at,
+      comment = CASE WHEN excluded.comment <> '' THEN excluded.comment ELSE content_reports.comment END
+  `).run(userId, language, itemId, reason, comment, new Date().toISOString());
 }
 
-// Reported items, most reported first.
-async function listContentReports() {
+// Reported exercises with the given status, one entry per exercise: how many learners
+// reported it, for which reasons, and what they wrote. Most reported first.
+async function listContentReports(status: ContentReportStatus = "open") {
   const rows = await db.prepare(`
-    SELECT language, item_id, reason, COUNT(*) AS reports, MAX(created_at) AS last_reported_at
+    SELECT user_id, language, item_id, reason, comment, created_at, resolved_at
     FROM content_reports
-    GROUP BY language, item_id, reason
-    ORDER BY reports DESC, last_reported_at DESC
-    LIMIT 500
-  `).all();
-  return rows.map((row: any) => ({
-    language: row.language,
-    itemId: row.item_id,
-    reason: row.reason,
-    reports: Number(row.reports) || 0,
-    lastReportedAt: row.last_reported_at
-  }));
+    WHERE status = ?
+    ORDER BY created_at DESC
+    LIMIT 2000
+  `).all(status);
+
+  const byItem = new Map<string, {
+    language: string;
+    itemId: string;
+    status: ContentReportStatus;
+    reporters: Set<number>;
+    reasons: Record<string, number>;
+    comments: { text: string; reason: string; createdAt: string }[];
+    lastReportedAt: string;
+    resolvedAt: string | null;
+  }>();
+  for (const row of rows as any[]) {
+    const key = `${row.language}\u0000${row.item_id}`;
+    let entry = byItem.get(key);
+    if (!entry) {
+      entry = {
+        language: row.language,
+        itemId: row.item_id,
+        status,
+        reporters: new Set(),
+        reasons: {},
+        comments: [],
+        // Rows come newest first, so the first one seen is the latest report.
+        lastReportedAt: String(row.created_at || ""),
+        resolvedAt: row.resolved_at || null
+      };
+      byItem.set(key, entry);
+    }
+    entry.reporters.add(Number(row.user_id));
+    entry.reasons[row.reason] = (entry.reasons[row.reason] || 0) + 1;
+    const text = String(row.comment || "").trim();
+    if (text) entry.comments.push({ text, reason: row.reason, createdAt: String(row.created_at || "") });
+  }
+
+  return [...byItem.values()]
+    .map(({ reporters, ...entry }) => ({ ...entry, reports: reporters.size }))
+    .sort((a, b) => b.reports - a.reports || b.lastReportedAt.localeCompare(a.lastReportedAt))
+    .slice(0, 500);
+}
+
+// Marks every report on an exercise with the new status; returns how many rows changed.
+async function setContentReportStatus({ language, itemId, status }: {
+  language: string;
+  itemId: string;
+  status: ContentReportStatus;
+}): Promise<number> {
+  const resolvedAt = status === "resolved" || status === "dismissed" ? new Date().toISOString() : null;
+  const result = await db.prepare(`
+    UPDATE content_reports SET status = ?, resolved_at = ?
+    WHERE language = ? AND item_id = ? AND status <> ?
+  `).run(status, resolvedAt, language, itemId, status);
+  return Number(result?.changes) || 0;
+}
+
+// Exercises with at least one open report, for the admin badge.
+async function countOpenContentReports(): Promise<number> {
+  const row = await db.prepare(`
+    SELECT COUNT(*) AS count FROM (
+      SELECT DISTINCT language, item_id FROM content_reports WHERE status = 'open'
+    ) AS open_items
+  `).get();
+  return Number(row?.count) || 0;
 }
 
 // Learning path. A unit is one category at one CEFR level; path_units counts the lessons
@@ -4076,7 +4157,7 @@ let schemaReady: Promise<void> | null = null;
 // connection) instead of re-confirming a schema that hasn't changed since the last deploy.
 // Forgetting to bump this after a real schema change means that change silently never runs
 // against an already-deployed database.
-const SCHEMA_VERSION = 7;
+const SCHEMA_VERSION = 8;
 
 async function isSchemaCurrent(): Promise<boolean> {
   if (!(await db.tableExists("schema_meta"))) return false;
@@ -4260,6 +4341,8 @@ module.exports = {
   setSelfRatedLevel,
   createPathSession,
   reportContent,
+  setContentReportStatus,
+  countOpenContentReports,
   listContentReports,
   getPathSession
 };

@@ -97,6 +97,7 @@ export function AppProvider({ children }: AppProviderProps) {
   const [bookmarksLoading, setBookmarksLoading] = useState(false);
   const [bookmarksError, setBookmarksError] = useState("");
   const [pendingContributionCount, setPendingContributionCount] = useState(0);
+  const [openReportCount, setOpenReportCount] = useState(0);
 
   // ===== Computed values =====
   const activeSession = activeCourseLanguage ? activeSessionsByLanguage[activeCourseLanguage] || null : null;
@@ -261,11 +262,15 @@ export function AppProvider({ children }: AppProviderProps) {
   useEffect(() => {
     if (!authUser?.canModerateCommunityExercises) {
       setPendingContributionCount(0);
+      setOpenReportCount(0);
       return;
     }
     let cancelled = false;
     api.getPendingContributionCount()
       .then((data) => { if (!cancelled) setPendingContributionCount(data.count); })
+      .catch(() => { /* silently ignore */ });
+    api.getOpenContentReportCount()
+      .then((data) => { if (!cancelled) setOpenReportCount(data.count); })
       .catch(() => { /* silently ignore */ });
     return () => { cancelled = true; };
   }, [authUser]);
@@ -425,6 +430,7 @@ export function AppProvider({ children }: AppProviderProps) {
     setBookmarksError("");
     setBookmarksLoading(false);
     setPendingContributionCount(0);
+    setOpenReportCount(0);
   }, [resetAuthenticatedAppData, clearAllActiveSessions]);
 
   const deleteAccount = useCallback(async (form: { password?: string; confirmEmail?: string; confirmDelete: boolean }) => {
@@ -799,6 +805,8 @@ export function AppProvider({ children }: AppProviderProps) {
     bookmarksLoading,
     bookmarksError,
     pendingContributionCount,
+    openReportCount,
+    setOpenReportCount,
     activeLanguageLabel,
     setDraftSettings,
     switchCourseLanguage,
@@ -809,7 +817,7 @@ export function AppProvider({ children }: AppProviderProps) {
     removeBookmark
   }), [languages, courseLanguages, settings, draftSettings, progress, progressOverview,
     statsData, courseCategories, knowledge, bookmarks, bookmarksLoading, bookmarksError,
-    pendingContributionCount, activeLanguageLabel, setDraftSettings,
+    pendingContributionCount, openReportCount, activeLanguageLabel, setDraftSettings,
     switchCourseLanguage, saveSetup, submitContribution, loadContributions,
     updateContributionStatus, removeBookmark]);
 

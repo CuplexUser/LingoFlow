@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type DragEvent, type ReactNode } from "react";
-import { api } from "../../api";
+import { api, type ContentReportReason } from "../../api";
+import { CONTENT_REPORT_REASONS } from "../../constants";
 import type {
   BuildSentenceQuestion,
   ClozeSentenceQuestion,
@@ -587,49 +588,83 @@ export function SourceTextWithHints({ sourceText, hints, wordGlossary, language 
   );
 }
 
-export type ContentReportReason = "several-answers" | "wrong-answer" | "other";
+const REPORT_COMMENT_MAX = 500;
 
-const REPORT_REASONS: Array<{ id: ContentReportReason; label: string }> = [
-  { id: "several-answers", label: "More than one answer fits" },
-  { id: "wrong-answer", label: "The answer is wrong" },
-  { id: "other", label: "Something else" }
-];
+type ReportProblemPanelProps = {
+  onSend: (reason: ContentReportReason, comment: string) => Promise<void>;
+  onClose: () => void;
+  onSent: () => void;
+};
 
-// "Report a problem" under a wrong answer: the learner picks what is wrong, and the report
-// goes to the content review.
-function ReportProblem({ onReport }: { onReport: (reason: ContentReportReason) => Promise<void> }) {
-  const [state, setState] = useState<"closed" | "choosing" | "sending" | "sent" | "failed">("closed");
+// "Report a problem" for the exercise on screen: the learner picks what is wrong and can
+// add a comment, and the report goes to the admin Reports tab.
+export function ReportProblemPanel({ onSend, onClose, onSent }: ReportProblemPanelProps) {
+  const [reason, setReason] = useState<ContentReportReason | null>(null);
+  const [comment, setComment] = useState("");
+  const [state, setState] = useState<"editing" | "sending" | "sent" | "failed">("editing");
 
-  if (state === "sent") return <span>{"Thanks. We'll take a look at this exercise."}</span>;
-  if (state === "closed") {
+  if (state === "sent") {
     return (
-      <button type="button" className="ghost-button report-problem" onClick={() => setState("choosing")}>
-        Report a problem
-      </button>
+      <div className="report-panel" role="status">
+        <span>{"Thanks. We'll take a look at this exercise."}</span>
+        <button type="button" className="ghost-button" onClick={onClose}>Close</button>
+      </div>
     );
   }
+
+  async function send() {
+    if (!reason) return;
+    setState("sending");
+    try {
+      await onSend(reason, comment.trim());
+      setState("sent");
+      onSent();
+    } catch (_error) {
+      setState("failed");
+    }
+  }
+
   return (
-    <div className="report-reasons" role="group" aria-label="What's wrong with this exercise?">
-      {REPORT_REASONS.map((reason) => (
+    <div className="report-panel">
+      <strong id="report-panel-title">{"What's wrong with this exercise?"}</strong>
+      <div className="report-reasons" role="radiogroup" aria-labelledby="report-panel-title">
+        {CONTENT_REPORT_REASONS.map((option) => (
+          <button
+            key={option.id}
+            type="button"
+            role="radio"
+            aria-checked={reason === option.id}
+            className={`report-reason${reason === option.id ? " selected" : ""}`}
+            disabled={state === "sending"}
+            onClick={() => setReason(option.id)}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+      <textarea
+        className="report-comment"
+        value={comment}
+        onChange={(event) => setComment(event.target.value.slice(0, REPORT_COMMENT_MAX))}
+        placeholder="Optional: what should it say?"
+        aria-label="Comment (optional)"
+        rows={2}
+        disabled={state === "sending"}
+      />
+      <div className="report-actions">
         <button
-          key={reason.id}
           type="button"
-          className="ghost-button"
-          disabled={state === "sending"}
-          onClick={async () => {
-            setState("sending");
-            try {
-              await onReport(reason.id);
-              setState("sent");
-            } catch (_error) {
-              setState("failed");
-            }
-          }}
+          className="primary-button"
+          disabled={!reason || state === "sending"}
+          onClick={send}
         >
-          {reason.label}
+          {state === "sending" ? "Sending…" : "Send report"}
         </button>
-      ))}
-      {state === "failed" ? <span>{"Couldn't send the report. Try again."}</span> : null}
+        <button type="button" className="ghost-button" onClick={onClose} disabled={state === "sending"}>
+          Cancel
+        </button>
+        {state === "failed" ? <span>{"Couldn't send the report. Try again."}</span> : null}
+      </div>
     </div>
   );
 }
@@ -638,11 +673,9 @@ type FeedbackPanelProps = {
   feedback: SessionFeedback | null;
   builtWords: string[];
   onReveal: () => void;
-  // Shown under a wrong answer when set.
-  onReport?: (reason: ContentReportReason) => Promise<void>;
 };
 
-export function FeedbackPanel({ feedback, builtWords, onReveal, onReport }: FeedbackPanelProps) {
+export function FeedbackPanel({ feedback, builtWords, onReveal }: FeedbackPanelProps) {
   if (!feedback) return null;
 
   return (
@@ -675,7 +708,6 @@ export function FeedbackPanel({ feedback, builtWords, onReveal, onReport }: Feed
           Reveal Answer
         </button>
       ) : null}
-      {feedback.type === "error" && onReport ? <ReportProblem onReport={onReport} /> : null}
     </div>
   );
 }

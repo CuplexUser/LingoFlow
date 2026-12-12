@@ -575,6 +575,9 @@ server/content/
 | --- | --- | --- |
 | `GET` | `/api/visitors/stats` | Sign-in page visits |
 | `GET` | `/api/admin/content-stats` | Exercise counts by language, category and level |
+| `GET` | `/api/admin/content-reports?status=` | Reported exercises by status (`open`, `in_progress`, `resolved`, `dismissed`) |
+| `GET` | `/api/admin/content-reports/count` | Exercises with open reports |
+| `PATCH` | `/api/admin/content-reports` | Move an exercise's reports to another status |
 | `GET` | `/api/admin/word-translations/counts` | Cached word translations per language |
 | `POST` | `/api/admin/word-translations/rebuild` | Rebuild the word translation cache |
 

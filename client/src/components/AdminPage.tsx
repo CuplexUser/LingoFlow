@@ -10,10 +10,11 @@ import { api, ApiError } from "../api";
 import type { CourseCategory, LanguageOption } from "../types/course";
 import type { ContributionModerationStatus } from "../types/contribution";
 import { AdminUsersPanel } from "./AdminUsersPanel";
+import { ContentReportsPanel } from "./ContentReportsPanel";
 import { ContentStatsPage } from "./ContentStatsPage";
 import { ContributionInbox } from "./ContributionInbox";
 
-type AdminTab = "coverage" | "moderation" | "users" | "word-cache";
+type AdminTab = "coverage" | "moderation" | "reports" | "users" | "word-cache";
 
 type Props = {
   canModerate: boolean;
@@ -27,6 +28,9 @@ type Props = {
     limit?: number;
   }) => Promise<CommunityContributionListResponse>;
   onUpdateContributionStatus: (id: number, payload: CommunityContributionUpdatePayload) => Promise<{ message?: string }>;
+  pendingContributionCount: number;
+  openReportCount: number;
+  onOpenReportCountChange: (count: number) => void;
 };
 
 export function AdminPage({
@@ -34,9 +38,15 @@ export function AdminPage({
   activeCourseLanguage,
   courseCategories,
   onLoadContributions,
-  onUpdateContributionStatus
+  onUpdateContributionStatus,
+  pendingContributionCount,
+  openReportCount,
+  onOpenReportCountChange
 }: Props) {
-  const [activeTab, setActiveTab] = useState<AdminTab>("moderation");
+  // Opens on whatever is waiting: contributions first, then learner reports.
+  const [activeTab, setActiveTab] = useState<AdminTab>(
+    pendingContributionCount === 0 && openReportCount > 0 ? "reports" : "moderation"
+  );
 
   if (!canModerate) {
     return <div className="panel"><p>Access denied.</p></div>;
@@ -50,7 +60,14 @@ export function AdminPage({
           type="button"
           onClick={() => setActiveTab("moderation")}
         >
-          Moderation
+          Moderation{pendingContributionCount > 0 ? ` (${pendingContributionCount})` : ""}
+        </button>
+        <button
+          className={`admin-tab-btn${activeTab === "reports" ? " active" : ""}`}
+          type="button"
+          onClick={() => setActiveTab("reports")}
+        >
+          Reports{openReportCount > 0 ? ` (${openReportCount})` : ""}
         </button>
         <button
           className={`admin-tab-btn${activeTab === "users" ? " active" : ""}`}
@@ -82,6 +99,11 @@ export function AdminPage({
           canModerate={true}
           onLoad={onLoadContributions}
           onUpdateStatus={onUpdateContributionStatus}
+        />
+      ) : activeTab === "reports" ? (
+        <ContentReportsPanel
+          openReportCount={openReportCount}
+          onOpenReportCountChange={onOpenReportCountChange}
         />
       ) : activeTab === "users" ? (
         <AdminUsersPanel />

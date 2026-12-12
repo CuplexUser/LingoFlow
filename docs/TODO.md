@@ -77,10 +77,8 @@ The first review pass, the numbers_math rewrite and the lint warnings are done (
 
 **Report a problem (learner feedback)**
 
-- [ ] "Report a problem" on each exercise and on the feedback screen, with reason chips (my answer
-  should be accepted / the answer is wrong / typo / audio / other) and an optional comment. Store
-  the learner's submitted answer, the item id, language, and the content file hash in a
-  `content_reports` table (one report per user per item).
+- [ ] Store the learner's submitted answer and the content file hash with each report (reasons,
+  comments and statuses are done; see `docs/Completed.md`).
 - [ ] Filter the noise before anyone reads it: aggregate reports per item, surface an item only when
   several distinct users report it (or its report rate is high relative to its attempts), weight
   reporters by their accuracy at that level, and drop reports on items whose content has changed
@@ -88,8 +86,8 @@ The first review pass, the numbers_math rewrite and the lint warnings are done (
 - [ ] Triage: add surfaced items and their reports to the review work orders so the AI classifies
   each report as valid or not and proposes a fix; "my answer should be accepted" reports become
   `acceptedAnswers` candidates. Moderators confirm in the existing contributions moderation UI.
-- [ ] Close the loop: mark reports resolved when the item's fix ships, and optionally tell the
-  reporter.
+- [ ] Close the loop: resolve reports automatically when the item's fix ships, and optionally tell
+  the reporter. (Admins already set the status by hand.)
 
 ### Phase 16: Test coverage expansion
 

@@ -270,9 +270,11 @@ function registerCourseRoutes(app: any, deps: any): void {
     res.json(getContentMetrics({ language }));
   });
 
-  // Learners can flag an exercise from the wrong-answer panel; admins see the reports, with
-  // the item they point at, on the content page.
-  const REPORT_REASONS = new Set(["several-answers", "wrong-answer", "other"]);
+  // Learners can flag any exercise from the session; admins review the reports, with the
+  // item they point at, on the admin Reports tab and mark each exercise resolved or dismissed.
+  const REPORT_REASONS = new Set(["several-answers", "wrong-answer", "hint", "typo", "other"]);
+  const REPORT_COMMENT_MAX = 500;
+  const REPORT_STATUSES = new Set(["open", "in_progress", "resolved", "dismissed"]);
 
   function findCourseItem(language: string, itemId: string): { category: string; item: any } | null {
     for (const [category, items] of Object.entries(COURSE[language] || {})) {
@@ -292,7 +294,8 @@ function registerCourseRoutes(app: any, deps: any): void {
     if (!findCourseItem(language, itemId)) {
       return res.status(404).json({ error: "No such exercise" });
     }
-    await database.reportContent({ userId: req.authUserId, language, itemId, reason });
+    const comment = String(req.body?.comment ?? "").trim().slice(0, REPORT_COMMENT_MAX);
+    await database.reportContent({ userId: req.authUserId, language, itemId, reason, comment });
     return res.status(201).json({ ok: true });
   });
 
@@ -300,16 +303,54 @@ function registerCourseRoutes(app: any, deps: any): void {
     if (!await canAccessAdminRoutes(req.authUserId)) {
       return res.status(403).json({ error: "Admin access required" });
     }
-    const reports = (await database.listContentReports()).map((report: any) => {
+    const status = String(req.query.status || "open");
+    if (!REPORT_STATUSES.has(status)) {
+      return res.status(400).json({ error: `status must be one of ${[...REPORT_STATUSES].join(", ")}` });
+    }
+    const reports = (await database.listContentReports(status)).map((report: any) => {
       const found = findCourseItem(report.language, report.itemId);
       return {
         ...report,
         category: found?.category || "",
+        level: String(found?.item.level || found?.item.difficulty || ""),
+        exerciseType: String(found?.item.exerciseType || ""),
         prompt: String(found?.item.prompt || ""),
-        correctAnswer: String(found?.item.correctAnswer || found?.item.target || "")
+        correctAnswer: String(found?.item.correctAnswer || found?.item.target || ""),
+        acceptedAnswers: Array.isArray(found?.item.acceptedAnswers)
+          ? found.item.acceptedAnswers.map(String)
+          : [],
+        translation: String(found?.item.translation || ""),
+        missing: !found
       };
     });
     return res.json({ reports });
+  });
+
+  // Exercises with open reports, for the badge on the admin button.
+  app.get("/api/admin/content-reports/count", requireAuth, async (req: any, res: any) => {
+    if (!await canAccessAdminRoutes(req.authUserId)) {
+      return res.json({ count: 0 });
+    }
+    return res.json({ count: await database.countOpenContentReports() });
+  });
+
+  // Moves every report on one exercise to a status: open, in_progress (being looked at),
+  // resolved (fixed) or dismissed (nothing wrong).
+  app.patch("/api/admin/content-reports", requireAuth, async (req: any, res: any) => {
+    if (!await canAccessAdminRoutes(req.authUserId)) {
+      return res.status(403).json({ error: "Admin access required" });
+    }
+    const language = String(req.body?.language || "").trim().toLowerCase();
+    const itemId = String(req.body?.itemId || "").trim();
+    const status = String(req.body?.status || "");
+    if (!language || !itemId) {
+      return res.status(400).json({ error: "language and itemId are required" });
+    }
+    if (!REPORT_STATUSES.has(status)) {
+      return res.status(400).json({ error: `status must be one of ${[...REPORT_STATUSES].join(", ")}` });
+    }
+    const updated = await database.setContentReportStatus({ language, itemId, status });
+    return res.json({ ok: true, updated, openCount: await database.countOpenContentReports() });
   });
 
   app.get("/api/admin/content-stats", requireAuth, async (req: any, res: any) => {

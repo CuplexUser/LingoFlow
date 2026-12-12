@@ -36,3 +36,20 @@ export const DEFAULT_DRAFT = {
 } as const;
 
 export type ThemeMode = "auto" | "light" | "dark";
+
+// What a learner can say is wrong with an exercise, shared by the session's report panel
+// and the admin Reports tab.
+export const CONTENT_REPORT_REASONS = [
+  { id: "several-answers", label: "My answer should be accepted" },
+  { id: "wrong-answer", label: "The answer is wrong" },
+  { id: "hint", label: "A translation or word hint is wrong" },
+  { id: "typo", label: "Typo or grammar mistake" },
+  { id: "other", label: "Something else" }
+] as const;
+
+export const CONTENT_REPORT_STATUSES = [
+  { id: "open", label: "Open" },
+  { id: "in_progress", label: "In progress" },
+  { id: "resolved", label: "Resolved" },
+  { id: "dismissed", label: "Dismissed" }
+] as const;
