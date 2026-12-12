@@ -8,13 +8,42 @@ const {
   countWords,
   normalizeComparableText,
   isLatinScript,
-  firstAlternative
+  firstAlternative,
+  isRoleplayLikeItem
 } = require("./itemText.ts");
 
 // Marks a word from another unit, added to a session's pool only as a distractor for words.
 const COURSE_WORD = Symbol("courseWord");
 
-function pickLevelAwareDistractors(pool, item, count, randomFn, language = "") {
+// True when two sentences are the same but for one word in the same place: "Me llamo
+// Carlos." and "Me llamo María.".
+function differsByOneWord(left: string, right: string): boolean {
+  const words = (text: string) => normalizeComparableText(text).split(/\s+/).filter(Boolean);
+  const a = words(left);
+  const b = words(right);
+  if (a.length < 2 || a.length !== b.length) return false;
+  return a.filter((word, index) => word !== b[index]).length === 1;
+}
+
+// Whether a sentence is a question, by its closing mark ("¿Dónde está?", "Où est-il ?").
+function isQuestionText(text: string): boolean {
+  return /\?\s*["»”’)]*\s*$/.test(String(text || "").trim());
+}
+
+type DistractorOptions = {
+  // Prefer sentences of the answer's kind (question or not), so the options read alike
+  // without rewriting their punctuation. Multiple choice asks for this.
+  matchKind?: boolean;
+};
+
+function pickLevelAwareDistractors(
+  pool,
+  item,
+  count,
+  randomFn,
+  language = "",
+  { matchKind = false }: DistractorOptions = {}
+) {
   const answer = resolveAnswer(item);
   const normalizedAnswer = normalizeComparableText(answer);
   const answerWordCount = countWords(answer);
@@ -29,6 +58,11 @@ function pickLevelAwareDistractors(pool, item, count, randomFn, language = "") {
   // them as a distractor source in non-English courses (in an English course they ARE the target).
   const excludeMultipleChoice = String(language || "").trim().toLowerCase() !== "english";
   const answerIsLatin = isLatinScript(answer);
+  // A roleplay prompt describes a situation ("Someone asks your name") rather than the
+  // sentence to say, so another sentence that differs from the answer in one word may answer
+  // it just as well: "Me llamo María." is as right as "Me llamo Carlos.". Such sentences are
+  // never offered as wrong there.
+  const situational = isRoleplayLikeItem(item);
   // A candidate offers its first alternative, like the answer does (see firstAlternative).
   const optionOf = (candidate) => firstAlternative(resolveAnswer(candidate));
   const allCandidates = pool.filter((candidate) => {
@@ -38,6 +72,7 @@ function pickLevelAwareDistractors(pool, item, count, randomFn, language = "") {
     }
     const candidateAnswer = optionOf(candidate);
     if (normalizeComparableText(candidateAnswer) === normalizedAnswer) return false;
+    if (situational && differsByOneWord(candidateAnswer, answer)) return false;
     return isLatinScript(candidateAnswer) === answerIsLatin;
   });
 
@@ -80,30 +115,52 @@ function pickLevelAwareDistractors(pool, item, count, randomFn, language = "") {
     seenAnswers.add(normalizedCandidate);
     uniqueDistractors.push(candidateAnswer);
   };
-  shuffle(filtered, randomFn).forEach(take);
+  const fallback = (candidate) => {
+    if (uniqueDistractors.length >= count) return;
+    if (enforceSentenceLike && candidateWordCount(candidate) < 3) return;
+    take(candidate);
+  };
 
-  if (uniqueDistractors.length < count) {
-    shuffle(allCandidates, randomFn).forEach((candidate) => {
-      if (uniqueDistractors.length >= count) return;
-      if (enforceSentenceLike && candidateWordCount(candidate) < 3) return;
-      take(candidate);
-    });
+  // Each step runs only while options are missing, so the random draws stay as they were
+  // for callers that don't match kinds.
+  const fill = (candidates, pick) => {
+    if (uniqueDistractors.length < count) shuffle(candidates, randomFn).forEach(pick);
+  };
+
+  if (matchKind) {
+    // Same kind first, from the best-fitting candidates and then from all of them; other
+    // sentences only when there aren't enough.
+    const answerIsQuestion = isQuestionText(answer);
+    const sameKind = (candidate) => isQuestionText(optionOf(candidate)) === answerIsQuestion;
+    fill(filtered.filter(sameKind), take);
+    fill(allCandidates.filter(sameKind), fallback);
   }
+  fill(filtered, take);
+  fill(allCandidates, fallback);
   return uniqueDistractors.slice(0, count);
 }
 
-// Every option takes the answer's opening and closing marks, so neither gives the answer
-// away, and a Spanish question never keeps its "¿" with a full stop ("¿Es vegetariano.").
+// Statements and exclamations take the answer's closing mark (and its "¡"), so a full stop
+// or an exclamation mark doesn't single the answer out. A question is never turned into a
+// statement or the other way round: that garbles it ("Excusez-moi, où est la sortie.",
+// "Merci de votre patience ?"). Multiple choice picks options of the answer's kind instead
+// (pickLevelAwareDistractors' matchKind). A sentence with a "¿" or "¡" inside it ("Bueno,
+// ¡vamos!") keeps its own marks, which belong to that inner clause.
 function unifyOptionPunctuation(options: string[], correctAnswer: string): string[] {
-  // The space French puts before "?" and "!" goes with the mark, so "lentement ?" does not
-  // become "lentement ." when the answer ends in a full stop.
-  const terminalPunct = /\s*[.!?¿¡]+$/;
-  const openingPunct = /^[¿¡]+/;
+  if (isQuestionText(correctAnswer)) return options;
+  // The space French puts before "!" goes with the mark.
+  const terminalPunct = /\s*[.!]+$/;
+  const openingPunct = /^¡+/;
   const match = correctAnswer.match(terminalPunct);
   if (!match) return options;
   const terminal = match[0];
   const opening = correctAnswer.match(openingPunct)?.[0] || "";
-  return options.map((opt) => opening + opt.replace(terminalPunct, "").replace(openingPunct, "") + terminal);
+  return options.map((option) => {
+    if (isQuestionText(option)) return option;
+    const body = option.replace(/\s*[.!]+$/, "").replace(openingPunct, "");
+    if (/[¿¡]/.test(body)) return option;
+    return opening + body + terminal;
+  });
 }
 
 module.exports = {

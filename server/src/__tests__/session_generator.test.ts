@@ -565,13 +565,60 @@ test("a fill-in-the-blank hint that names the missing word is left out", () => {
   assert.ok(question.hints.every((hint: string) => !/\bett\b/i.test(hint)));
 });
 
-test("options take the answer's opening and closing marks, so a question stays well formed", () => {
+test("options even out full stops and exclamation marks but never turn a question into a statement", () => {
   const statement = { id: "es-pu-1", level: "a1", difficulty: "a1", prompt: "Say: I do not eat meat.", correctAnswer: "No como carne.", exerciseType: "mc_sentence", options: ["No como carne.", "¿Es vegetariano?", "¡Qué rico!"] };
   const question = { id: "es-pu-2", level: "a1", difficulty: "a1", prompt: "Ask: Is this vegetarian?", correctAnswer: "¿Es vegetariano?", exerciseType: "mc_sentence", options: ["¿Es vegetariano?", "No como carne.", "¡Qué rico!"] };
   const questions = generateFor([statement, question]).questions;
   const optionsOf = (id: string) => [...questions.find((q: any) => q.id === id).options].sort();
-  assert.deepEqual(optionsOf("es-pu-1"), ["Es vegetariano.", "No como carne.", "Qué rico."]);
-  assert.deepEqual(optionsOf("es-pu-2"), ["¿Es vegetariano?", "¿No como carne?", "¿Qué rico?"]);
+  assert.deepEqual(optionsOf("es-pu-1"), ["No como carne.", "Qué rico.", "¿Es vegetariano?"]);
+  assert.deepEqual(optionsOf("es-pu-2"), ["No como carne.", "¡Qué rico!", "¿Es vegetariano?"]);
+});
+
+test("option punctuation leaves inner marks, questions and French spacing alone", () => {
+  const { unifyOptionPunctuation } = require("../data/session/distractors.ts");
+  assert.deepEqual(
+    unifyOptionPunctuation(
+      ["Gracias.", "Disculpe, ¿dónde está el baño?", "Bueno, ¡vamos!", "¡Qué rico!", "tarjeta de débito"],
+      "Gracias."
+    ),
+    ["Gracias.", "Disculpe, ¿dónde está el baño?", "Bueno, ¡vamos!", "Qué rico.", "tarjeta de débito."]
+  );
+  assert.deepEqual(
+    unifyOptionPunctuation(["Hola, ¿cómo estás?", "De nada.", "Merci de votre patience."], "Hola, ¿cómo estás?"),
+    ["Hola, ¿cómo estás?", "De nada.", "Merci de votre patience."]
+  );
+  assert.deepEqual(
+    unifyOptionPunctuation(["C'est génial !", "Je comprends.", "Où est la sortie ?"], "C'est génial !"),
+    ["C'est génial !", "Je comprends !", "Où est la sortie ?"]
+  );
+});
+
+test("multiple choice offers questions for a question and statements for a statement", () => {
+  const { createQuestion } = require("../data/session/questions.ts");
+  const pool = [
+    { id: "q1", level: "a1", prompt: "Ask: Where is the bathroom?", correctAnswer: "¿Dónde está el baño?" },
+    { id: "q2", level: "a1", prompt: "Ask: How much is the ticket?", correctAnswer: "¿Cuánto cuesta el billete?" },
+    { id: "q3", level: "a1", prompt: "Ask: Do you have cold water?", correctAnswer: "¿Tiene agua fría?" },
+    { id: "q4", level: "a1", prompt: "Ask: What time is it?", correctAnswer: "¿Qué hora es?" },
+    { id: "s1", level: "a1", prompt: "Say: I am tired.", correctAnswer: "Estoy cansado." },
+    { id: "s2", level: "a1", prompt: "Say: I like coffee.", correctAnswer: "Me gusta el café." },
+    { id: "s3", level: "a1", prompt: "Say: It is cold.", correctAnswer: "Hace frío." },
+    { id: "s4", level: "a1", prompt: "Say: I live here.", correctAnswer: "Vivo aquí." }
+  ];
+  const isQuestion = (text: string) => text.trim().endsWith("?");
+  for (let seed = 0; seed < 20; seed++) {
+    const context = {
+      pool,
+      category: "travel",
+      language: "spanish",
+      englishRoleplayAnswerByPrompt: new Map(),
+      randomFn: () => (seed * 0.049) % 1
+    };
+    const asked = createQuestion(pool[0], "mc_sentence", context);
+    assert.ok(asked.options.every(isQuestion), `seed ${seed}: ${asked.options}`);
+    const said = createQuestion(pool[4], "mc_sentence", context);
+    assert.ok(said.options.every((option: string) => !isQuestion(option)), `seed ${seed}: ${said.options}`);
+  }
 });
 
 test("only items authored as cloze become fill-in-the-blank", () => {
@@ -672,4 +719,85 @@ test("questions carry the sentence's translation and word meanings, but a revers
   const reverse = createQuestion(item, "build_sentence", context, true);
   assert.equal(reverse.direction, "reverse");
   assert.equal(reverse.translation, undefined);
+});
+
+test("a roleplay never offers as wrong a sentence that differs from its answer in one word", () => {
+  const { createQuestion } = require("../data/session/questions.ts");
+  const item = {
+    id: "es-rp-name",
+    level: "a1",
+    difficulty: "a1",
+    prompt: "Choose the best response. Someone says '¿Cómo te llamas?'",
+    correctAnswer: "Me llamo Carlos.",
+    exerciseType: "roleplay"
+  };
+  const pool = [
+    item,
+    { id: "es-name-2", level: "a1", prompt: "Say: My name is María.", correctAnswer: "Me llamo María." },
+    { id: "es-p1", level: "a1", prompt: "Say: Nice to meet you.", correctAnswer: "Mucho gusto." },
+    { id: "es-p2", level: "a1", prompt: "Say: Goodbye.", correctAnswer: "Adiós." },
+    { id: "es-p3", level: "a1", prompt: "Say: You're welcome.", correctAnswer: "De nada." },
+    { id: "es-p4", level: "a1", prompt: "Say: Yes, please.", correctAnswer: "Sí, por favor." }
+  ];
+
+  for (let seed = 0; seed < 20; seed++) {
+    const question = createQuestion(item, "roleplay", {
+      pool,
+      category: "essentials",
+      language: "spanish",
+      englishRoleplayAnswerByPrompt: new Map(),
+      randomFn: () => (seed * 0.049) % 1
+    });
+    assert.ok(question.options.includes("Me llamo Carlos."));
+    assert.ok(!question.options.includes("Me llamo María."), `seed ${seed}: ${question.options}`);
+  }
+
+  // Where the prompt names the sentence, the near-identical one stays a fair distractor.
+  const named = { ...pool[1], id: "es-name-3", correctAnswer: "Me llamo Carlos.", prompt: "Say: My name is Carlos." };
+  const options = new Set<string>();
+  for (let seed = 0; seed < 20; seed++) {
+    const question = createQuestion(named, "dialogue_turn", {
+      pool,
+      category: "essentials",
+      language: "spanish",
+      englishRoleplayAnswerByPrompt: new Map(),
+      randomFn: () => (seed * 0.049) % 1
+    });
+    question.options.forEach((option: string) => options.add(option));
+  }
+  assert.ok(options.has("Me llamo María."));
+});
+
+test("a reverse word bank never adds words from the item's own translation as noise", () => {
+  const { createQuestion } = require("../data/session/questions.ts");
+  const item = {
+    id: "ru-enjoy",
+    level: "b1",
+    difficulty: "b1",
+    prompt: "Say: I used to think Russian was very difficult, but now I enjoy it.",
+    correctAnswer: "Раньше я думал, что русский язык очень сложный, но теперь он мне нравится.",
+    translation: "I used to think the Russian language was very difficult, but now I like it."
+  };
+  const pool = [
+    item,
+    { id: "ru-p1", level: "b1", prompt: "Say: I like this book.", correctAnswer: "Мне нравится эта книга." },
+    { id: "ru-p2", level: "b1", prompt: "Say: The language is beautiful.", correctAnswer: "Язык красивый." },
+    { id: "ru-p3", level: "b1", prompt: "Say: Walking every morning helps.", correctAnswer: "Прогулки каждое утро помогают." }
+  ];
+
+  for (let seed = 0; seed < 20; seed++) {
+    const question = createQuestion(item, "build_sentence", {
+      pool,
+      category: "essentials",
+      language: "russian",
+      englishRoleplayAnswerByPrompt: new Map(),
+      randomFn: () => (seed * 0.049) % 1
+    }, true);
+    assert.equal(question.direction, "reverse");
+    const words = question.tokens.map((token: string) => token.toLowerCase().replace(/[.?!]+$/, ""));
+    assert.ok(words.includes("enjoy"));
+    for (const word of ["like", "language"]) {
+      assert.ok(!words.includes(word), `seed ${seed}: "${word}" in ${question.tokens}`);
+    }
+  }
 });

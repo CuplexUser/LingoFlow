@@ -149,19 +149,21 @@
     "level": "a1",
     "difficulty": "a1",
     "prompt": "Ask: Can I have a receipt, please?",
-    "correctAnswer": "¿Me da el recibo, por favor?",
+    "correctAnswer": "¿Me da un recibo, por favor?",
     "hints": [
       "A receipt is proof that you paid."
     ],
     "acceptedAnswers": [
+      "¿Me da el recibo, por favor?",
       "¿Me puede dar un recibo, por favor?",
+      "¿Me da un tique, por favor?",
       "¿Me da el tique, por favor?"
     ],
-    "translation": "Can I have the receipt, please?",
+    "translation": "Can I have a receipt, please?",
     "wordGlossary": {
       "me": "to me",
       "da": "you give",
-      "el": "the",
+      "un": "a",
       "recibo": "receipt",
       "por": "please",
       "favor": "please"

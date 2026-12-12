@@ -251,7 +251,14 @@ function multipleChoiceQuestion(base, item, answer, context: QuestionContext, re
   }
   const single = singleAnswerOf(String(item.prompt || ""), answer);
   const shown = single.answer;
-  const distractors = pickLevelAwareDistractors(pool, { ...item, target: shown }, 3, randomFn, language);
+  const distractors = pickLevelAwareDistractors(
+    pool,
+    { ...item, target: shown },
+    3,
+    randomFn,
+    language,
+    { matchKind: true }
+  );
   return {
     ...base,
     ...(shown !== answer
@@ -302,12 +309,22 @@ function buildSentenceQuestion(base, item, answer, context: QuestionContext, rev
     const englishAnswer = resolveEnglishFromPrompt(item);
     const engTokens = answerTokensOf(englishAnswer);
     const engTokenSet = new Set(engTokens.map(bareToken));
+    // The item's own translation is another right way to say it in English, so its words
+    // are never noise: with "like" from "…but now I like it" next to the answer's "…but now
+    // I enjoy it", the learner could build a right sentence that is marked wrong.
+    const translationWords = new Set(
+      tokenizeBuildWords(String(item?.translation || "")).map(bareToken)
+    );
     const engTokenPool = pool
       .flatMap((entry) => {
         const eng = resolveEnglishDistractorText(entry);
         return eng ? tokenizeBuildWords(eng) : [];
       })
-      .filter((token) => token.length > 2 && !engTokenSet.has(token.toLowerCase()));
+      .filter((token) =>
+        token.length > 2 &&
+        !engTokenSet.has(token.toLowerCase()) &&
+        !translationWords.has(bareToken(token))
+      );
     const engNoise = shuffle(engTokenPool, randomFn).slice(0, 3);
     return {
       ...base,
